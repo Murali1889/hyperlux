@@ -70,6 +70,8 @@ export const blog31: BlogPost = {
       <li><strong>SOC 2 Type II + no-training clause:</strong> mandatory for financial data.</li>
     </ol>
 
+    <p>For a scored version of the first test, with seven metrics and a script, see <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>.</p>
+
     <h2>How much should AP OCR software cost?</h2>
 <p>There is no single price. Some tools have a free tier, suites charge per invoice, per user or by quote, and enterprise platforms add implementation costs, so ask each vendor for the all-in cost per invoice. On the builder path you pay per page: AWS Textract's AnalyzeExpense lists $0.01 per page and DocsAPI starts from $0.02 per page. Multiply by the pages in a typical invoice, then add the engineering time to build the layers on top.</p>
 <h2>Accounts payable OCR software or an OCR API: which do you need?</h2>

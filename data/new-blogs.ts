@@ -51,6 +51,7 @@ import { blog49 } from "./new-blogs/49-bank-statement-ocr-errors-balance-check"
 import { blog50 } from "./new-blogs/50-extract-invoice-data-to-excel"
 import { blog51 } from "./new-blogs/51-split-loan-packet-pdf"
 import { blog52 } from "./new-blogs/52-detect-edited-bank-statement-pdf"
+import { blog53 } from "./new-blogs/53-invoice-ocr-test-accounts-payable"
 
 // Invoice/AP-OCR cluster (topic 1 of 3, 21 posts) — see
 // docs/superpowers/specs/2026-08-07-invoice-ap-ocr-cluster-design.md
@@ -249,6 +250,7 @@ export const newBlogs: BlogPost[] = [
   blog50,
   blog51,
   blog52,
+  blog53,
   blogAp01,
   blogAp02,
   blogAp03,
