@@ -6,109 +6,94 @@ export const blog09: BlogPost = {
   title: "Context Engineering for Document AI (Beyond RAG, 2026)",
   slug: "context-engineering-document-ai",
   excerpt:
-    "My first RAG demo for invoice Q&A failed in front of the CFO. The fix was better context engineering, not better embeddings.",
+    "For questions that sum or list across many documents, extract fields into a table and query it. In a synthetic test, top-k chunk retrieval recovered 18 of 66 matching invoices at k=20.",
   description:
-    "Context engineering for document AI, why RAG alone falls short, the four-layer context stack that works, and the patterns that scale.",
+    "Context engineering for document AI: why chunk retrieval misses sums across invoices, with test numbers, and how a table-first setup answers exactly.",
   metaTag: "Context Engineering for Document AI: Beyond Plain RAG",
   content: `
-    <p>My first RAG demo for invoice Q&A failed in front of the CFO. We had embeddings, we had retrieval, we had a great LLM. The CFO asked "what did we spend on AWS in March?" The system returned a paragraph from an unrelated vendor contract. The CFO laughed politely. The deal did not happen.</p>
-    <p>The fix turned out not to be better embeddings or a smarter model. It was better <strong>context engineering</strong>. This guide is what I have learned since, written so a kid could follow along but with enough depth for anyone building document AI in 2026.</p>
+    <p>Context engineering for document AI means deciding what the model sees before it answers. For questions that need a sum, a list or a date range across many documents, that means extracting the fields into a table first and querying the table, not retrieving text chunks. In a small test with 2,400 synthetic invoices, top-k chunk retrieval recovered a fraction of a March total that a table query returned exactly.</p>
 
-    <h2>What "Context Engineering" Actually Means</h2>
-    <p>Context engineering is the practice of carefully choosing what information to put in front of an AI model so it can answer correctly. Sounds simple. It is not.</p>
-    <p>When you ask a question to an AI assistant about a document, the model sees a few pages of context, your question, some relevant text chunks, maybe a system prompt. Everything else from the document is invisible. The model only knows what you put in front of it. If you put the wrong context, the model gives the wrong answer. If you put no context, the model hallucinates.</p>
-    <p>RAG (Retrieval-Augmented Generation) is one approach. The idea: take a question, search a database of document chunks for relevant ones, paste them in front of the model, and let the model answer using those chunks. RAG is great for "what does the FAQ say about returns?" It is bad for "what did we spend on AWS in March?", because the answer requires understanding multiple line items across multiple invoices, not retrieving one paragraph.</p>
-    <p>Context engineering is the broader discipline that includes RAG plus everything else you put in front of the model.</p>
-    <p>If you are brand new to OCR and document AI, our <a href="/resources/blogs/optical-character-reader-2026">optical character reader 2026 piece</a> is the simpler starting point.</p>
+    <p>Anthropic defines context engineering as the set of strategies for curating and maintaining the best set of tokens during model inference. In a 2025 post it also notes that recall from a context window declines as the window grows, so more text is not a fix. Read the <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" rel="nofollow noopener" target="_blank">Anthropic engineering post</a> for the full definition.</p>
 
-    <h2>Why RAG Alone Falls Short</h2>
-    <p>RAG works beautifully when these three things are true:</p>
+    <h2>What does RAG do, and where is it a good fit?</h2>
+
+    <p>Retrieval-augmented generation pairs a language model with an external index. The <a href="https://arxiv.org/abs/2005.11401" rel="nofollow noopener" target="_blank">original 2020 paper</a> used a dense vector index of Wikipedia and a neural retriever. In document work the usual version splits files into chunks, finds the chunks closest to the question and pastes them into the prompt.</p>
+
+    <p>That works when the answer sits in one or two chunks. "What does the contract say about late fees?" is that kind of question. The retriever finds the clause and the model reads it. Trouble starts when the answer is spread over many documents.</p>
+
+    <h2>Which questions break chunk retrieval?</h2>
+
+    <p>Four kinds, all common in finance and lending files.</p>
+
     <ol>
-      <li>The answer to the question lives in one chunk of one document.</li>
-      <li>That chunk contains everything needed to answer.</li>
-      <li>The right chunk can be reliably found via similarity search.</li>
+      <li>Aggregates: "What did we spend on AWS in March?" The answer is a sum over every matching invoice, and no chunk holds it.</li>
+      <li>Lists with a filter: "Which vendors billed us over $10,000 this quarter?" The answer is a table, and retrieval returns paragraphs.</li>
+      <li>Trends: "How has the monthly spend changed since January?" Chunks carry no time axis to group by.</li>
+      <li>Exact lookups: "What is the due date on invoice 1187?" Similarity search ranks by meaning, and one invoice number looks much like another.</li>
     </ol>
-    <p>For document AI, those three are usually <em>not</em> all true. Here is when RAG breaks:</p>
 
-    <h3>1. Cross-Document Questions</h3>
-    <p>"What did we spend on AWS in March?" requires summing line items across many invoices. No single chunk contains the answer. RAG retrieves one or two AWS invoices, the model sums them, and reports a confidently wrong number that excludes the other 12.</p>
+    <h2>What happens when you test it on invoices?</h2>
 
-    <h3>2. Structured Data Questions</h3>
-    <p>"List all our vendors over $10K this quarter." The answer is a table, not a paragraph. RAG retrieves paragraphs. The model fabricates a table that may or may not reflect reality.</p>
+    <p>A small script in plain Python shows the aggregate failure directly. The data is synthetic. Every invoice is generated, with a vendor, a month, one to four line items and a total, and each invoice is one chunk. Retrieval is TF-IDF cosine similarity in plain Python, a keyword method, not neural embeddings. Neural embeddings may rank differently, so treat the numbers as an illustration, not a benchmark. The question was "what did we spend on Amazon Web Services in March."</p>
 
-    <h3>3. Temporal Questions</h3>
-    <p>"How has our AWS spending changed since January?" Requires structured data over time, not chunks of text. RAG fails because chunks have no inherent time structure.</p>
+    <p>With 240 invoices, 8 were AWS invoices from March, totalling 10,448.11. Here is what a model would have been given at each top-k.</p>
 
-    <h3>4. Schema-Sensitive Questions</h3>
-    <p>"What is the late fee on this contract?" There may be a section labeled "Late Fee" or buried in a Payment Terms paragraph. RAG retrieves the most semantically similar chunk, which may or may not be the right one.</p>
-
-    <p>The shared problem: RAG assumes the answer is a paragraph. Real document AI questions usually require structure, not paragraphs.</p>
-
-    <h2>The Four-Layer Context Stack That Works</h2>
-    <p>After rebuilding our invoice Q&A three times, here is the stack we ship today. Use it as a template.</p>
-
-    <h3>Layer 1: Extracted Structured Data</h3>
-    <p>For every document in your system, you extract structured data at ingestion time, vendor, amounts, dates, line items, as JSON. This is the unsexy work that nobody wants to do, and it is what makes everything else possible. (See our <a href="/resources/blogs/data-normalization-extracted-documents">data normalization piece</a>.)</p>
-    <p>When a question comes in, you query the structured data first. "AWS spending in March" → SQL-like query against your vendor and date columns. Returns an exact number. No hallucination possible.</p>
-
-    <h3>Layer 2: Document Metadata</h3>
-    <p>Title, date, vendor, document type, page count, classification. All extracted at ingestion. The model can use metadata to filter relevant documents before retrieval.</p>
-    <p>"What did we agree to with Acme in 2025?", filter to documents tagged vendor=Acme, year=2025, type=contract. Then retrieve within that subset. Massive reduction in noise.</p>
-
-    <h3>Layer 3: Document Chunks With Position</h3>
-    <p>Classic RAG, but with position info preserved. Not just "this chunk is similar to the query" but "this chunk is from page 7, section 3.2, of the Acme contract". Position lets the model cite sources accurately and lets you verify.</p>
-
-    <h3>Layer 4: System Context</h3>
-    <p>What kind of question is this? Is it asking for a number, a list, a paragraph? Is it asking about one document or many? Route different question types through different context stacks.</p>
-    <p>"What is the late fee?" → fetch the contract, run structured extraction for fee fields, return as JSON.</p>
-    <p>"Summarize the Acme contract" → fetch the contract, run RAG over its chunks, return a synthesis.</p>
-    <p>"Total AWS spending in March" → run structured query against the database, skip RAG entirely.</p>
-
-    <h2>The Pattern That Killed Our First RAG</h2>
-    <p>The first version of our system used one context stack for all questions. Every question went through RAG. Numeric questions got paragraph answers. List questions got prose. Cross-document questions got cherry-picked single chunks.</p>
-    <p>The fix was routing. We added a classifier upstream that identified the question type and routed it through the right context stack. Numeric questions go to structured data. Definitional questions go to RAG. Cross-document questions go to a hybrid that queries structured data first and uses RAG for any narrative explanation needed.</p>
-    <p>Our accuracy on a 200-question benchmark went from 47% to 89% in two weeks. The model did not change. The retrieval did not change. The context stack changed.</p>
-
-    <h2>The Three Mistakes I See Teams Make Constantly</h2>
-
-    <h3>Mistake 1: Trusting Embeddings Too Much</h3>
-    <p>Embeddings are great at "semantically similar". They are bad at "exactly this number" or "this specific clause". If your question requires precision, do not rely on similarity search.</p>
-
-    <h3>Mistake 2: Skipping Structured Extraction</h3>
-    <p>Teams often skip the structured-extraction step because "RAG will figure it out". RAG will not figure it out for structured questions. Pay the upfront cost to extract structured data; you will recover it many times over in answer accuracy.</p>
-
-    <h3>Mistake 3: One Context Stack for Everything</h3>
-    <p>Different questions need different context. Route by question type. The classifier can be small, a 1B-parameter model or even a simple rule-based router. The accuracy lift is enormous.</p>
-
-    <h2>The "Context of Context" Problem</h2>
-    <p>This is the meta-problem nobody warns you about. As your document set grows, the context you can fit in front of the model stays roughly constant (current LLMs handle 200K-2M tokens, but practical context is much smaller). The ratio of available context to total knowledge keeps shrinking. The model sees less and less of the picture.</p>
-    <p>Solutions:</p>
     <ul>
-      <li><strong>Better metadata.</strong> Filter aggressively before retrieval. Most documents in your system are irrelevant to any given question.</li>
-      <li><strong>Hierarchical retrieval.</strong> First retrieve relevant documents, then retrieve relevant sections within them, then retrieve relevant chunks within sections.</li>
-      <li><strong>Pre-computed summaries.</strong> Index document summaries alongside chunks. Use summaries for first-pass retrieval, then drill into chunks.</li>
-      <li><strong>Structured data as ground truth.</strong> The structured layer scales with database size, not context window. Use it whenever possible.</li>
+      <li>Top 3 chunks: 3 of 8 invoices, sum 2,438.91.</li>
+      <li>Top 5: 5 of 8, sum 4,560.35.</li>
+      <li>Top 10: 7 of 8, sum 8,268.28, plus 3 unrelated chunks.</li>
+      <li>Top 20: 8 of 8, the correct 10,448.11, but 12 of the 20 chunks were unrelated.</li>
     </ul>
 
-    <h2>The Way I Explain Context Engineering to Non-Engineers</h2>
-    <p>Imagine you have a brilliant assistant who can read very fast but can only hold a few pages at a time. You give her a stack of files and a question. The question is "what did we spend on AWS in March?".</p>
-    <p>Bad context: you hand her the top three files and hope. Sometimes the right file is on top. Often it isn't. She gives you a confident answer based on whatever is in front of her.</p>
-    <p>Good context: you have already gone through every file and made a spreadsheet of vendor, date, amount. You hand her the spreadsheet first. She filters by vendor=AWS, sums by month, gives you the right number.</p>
-    <p>Context engineering is the work of preparing what the assistant sees. The smarter your preparation, the better the answer. The model is the easy part. The context is the hard part.</p>
+    <p>Raising k worked here only because the answer needed 8 invoices and we knew it. At 2,400 invoices the true count was 66 and the total was 71,290.47.</p>
 
-    <h2>What I'd Do Today</h2>
-    <p>If you are starting a document AI project: do structured extraction first. Build the JSON index of your documents before you build the chat interface. The chat interface is glamorous; the JSON index is what answers questions correctly.</p>
-    <p>If you already have a RAG system that disappoints: add a question router. Classify questions by type, route to different context stacks. The accuracy lift is dramatic and the engineering is small.</p>
-    <p>If you are evaluating vendors: ask them what their context stack looks like for cross-document questions. If the answer is "we use RAG", expect failures on anything beyond definitional questions. The good vendors have hybrid stacks. (<a href="/author/nupura-ughade">I write about these patterns a lot</a>.)</p>
+    <ul>
+      <li>Top 5: 5 of 66 invoices, sum 1,871.31.</li>
+      <li>Top 20: 18 of 66, sum 7,913.02.</li>
+      <li>Top 50: 42 of 66, sum 29,207.34.</li>
+      <li>Top 100: 53 of 66, sum 45,440.60, with 47 of the 100 chunks unrelated.</li>
+    </ul>
+
+    <p>A model handed any of these would add up what it saw and report a number that looks fine. Nothing in the prompt says invoices are missing. Extracting vendor, month and total into rows and summing the matching rows gave 71,290.47, the exact answer, at every size.</p>
+
+    <h2>How do you build the table-first approach?</h2>
+
+    <p>Run extraction once when the document arrives, and store the result. Keep the fields you will filter and sum on: vendor, document type, dates, totals, tax, and line items. Then route each question by its shape.</p>
+
+    <ul>
+      <li>Sum, count, list or trend: translate the question into a query on the table, run it, and let the model only phrase the result.</li>
+      <li>Meaning questions about one document, such as a clause or a summary: filter to that document using its metadata, then retrieve chunks inside it.</li>
+      <li>Mixed questions: query the table for the numbers, then retrieve the passages that explain them.</li>
+    </ul>
+
+    <p>The router can start as a few rules on words like "total", "how many", "list" and "since". A small classifier can replace the rules once you have real questions to learn from.</p>
+
+    <h3>Keep the source position</h3>
+
+    <p>Store the page and region for every extracted value, and keep page numbers on chunks too. An answer that cites page 7 can be checked in seconds. One that cites nothing cannot be trusted with a ledger.</p>
+
+    <h2>Where does the table approach go wrong?</h2>
+
+    <p>It moves the risk from retrieval to extraction. If a total is misread, the sum is wrong and nothing flags it. So validate at ingestion: line items should add to the subtotal, and subtotal plus tax should equal the total. Send failures to a person. Our <a href="/resources/blogs/data-normalization-extracted-documents">data normalization guide</a> covers the cleanup that makes vendor and date columns safe to group on.</p>
+
+    <p>It also needs the right document type before extraction. An invoice read with a statement template gives junk fields. See <a href="/resources/blogs/document-detection-before-ocr">document detection before OCR</a>. If your files are scans, start with the <a href="/resources/blogs/optical-character-reader-2026">optical character reader guide</a>, because every layer above depends on the text being right.</p>
+
+    <h2>Do you need a bigger context window instead?</h2>
+
+    <p>A larger window helps when one long document must be read whole. It does not make a sum across 66 invoices correct, because the invoices still have to be found and loaded, and the Anthropic post above describes recall declining as context grows. A table query returns the answer without loading any invoice text.</p>
+
+    <h2>What accuracy should you expect from extraction?</h2>
+
+    <p>The table is only as good as the fields in it. In the DocsAPI team's 2026 benchmark of 1,700 real documents, invoice line items read at 93%, multi-page bank statement tables at 91% and clean typed English at 97 to 99%. Phone receipts read at 76% and handwriting at 78%, so budget review time for those. HyperVerge built DocsAPI, a document intelligence API for SMB lending and fintech. It runs at about 1.1 seconds per page from $0.02 a page, with a demo and a free 30-day trial for qualified lenders. It is an extraction service. The routing and querying described above sit on top of it and are yours to build.</p>
   `,
   image: "/images/intelligent-document-processing.png",
   featuredImage: "/images/intelligent-document-processing.png",
   category: "AI Document Intelligence",
   date: "June 17, 2026",
   datePublished: "2026-06-17T00:00:00.000Z",
-  dateModified: "2026-06-17T00:00:00.000Z",
-  last_updated: "June 17, 2026",
-  readTime: "10 min read",
+  dateModified: "2026-11-30T00:00:00.000Z",
+  last_updated: "November 30, 2026",
+  readTime: "6 min read",
   author: nupuraUghade,
   primary_keyword: "context engineering",
   secondary_keywords: [
@@ -124,34 +109,29 @@ export const blog09: BlogPost = {
   cluster: "ai-doc",
   faq: [
     {
-      question: "What is context engineering in AI?",
+      question: "What is context engineering in document AI?",
       answer:
-        "Context engineering is the practice of carefully choosing what information to put in front of an AI model so it can answer correctly. It includes RAG but extends to structured data, metadata, system prompts, and routing logic.",
+        "It is the practice of choosing what information the model sees before it answers. Anthropic defines it as curating and maintaining the best set of tokens during inference. For documents, that includes retrieved chunks, extracted fields, metadata and routing.",
     },
     {
-      question: "Why does RAG fail for some document questions?",
+      question: "Why does RAG miss answers that need a sum across invoices?",
       answer:
-        "RAG works when the answer fits in one paragraph semantically similar to the question. It fails for cross-document, structured, temporal, and schema-sensitive questions. Fix: hybrid context stacks that route question types through different strategies.",
+        "Top-k retrieval returns a fixed number of chunks. In a synthetic test with 66 matching invoices, the top 20 chunks held 18 of them, so a sum over them came out far below the true total.",
     },
     {
-      question: "What is the difference between RAG and context engineering?",
+      question: "How do you answer sum and list questions over documents?",
       answer:
-        "RAG is one technique within context engineering. Context engineering is the broader discipline including RAG, structured extraction, metadata filtering, question routing, and system context design.",
+        "Extract vendor, dates, totals and line items into a table when each document arrives, then query the table. The model only phrases the result. Validate totals at ingestion so extraction errors do not flow into the sums.",
     },
     {
-      question: "How do I improve a RAG system that gives wrong answers?",
+      question: "Does a larger context window fix this?",
       answer:
-        "Three steps. Add structured extraction so numeric/list questions query a database. Add a question router that classifies and uses different context stacks per type. Improve metadata so retrieval can filter relevant documents before similarity search.",
+        "Not for aggregates. The invoices still have to be found and loaded, and Anthropic notes that recall from a context window declines as it grows. A table query needs no invoice text at all.",
     },
     {
-      question: "Do I need an LLM with a million-token context window?",
+      question: "When is plain RAG still the right choice?",
       answer:
-        "Usually no. Large windows help single-document analysis but do not solve cross-document or structured-data questions, the harder failure modes. Smarter context engineering beats more context.",
-    },
-    {
-      question: "What does 'context of context' mean?",
-      answer:
-        "As your document set grows, the model sees a shrinking percentage of available knowledge. The 'context of context' problem is recognizing that what the model sees has its own context, manage it with metadata, summaries, and hierarchical retrieval.",
+        "When the answer sits in one or two chunks, such as a clause in a contract or a policy statement. Filter by document metadata first, then retrieve inside the filtered set.",
     },
   ],
 }
