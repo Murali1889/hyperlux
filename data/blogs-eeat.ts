@@ -164,9 +164,9 @@ export const eeatMetadataBySlug: Record<string, Partial<BlogPost>> = {
 
   "idp-vs-ocr-understanding-the-key-differences-for-automation-success": {
     summary:
-      "OCR turns an image of text into text. Intelligent document processing (IDP) adds classification, field extraction, validation and routing on top of OCR, so the output is checked data a system can use. Every IDP platform contains OCR; an OCR engine on its own does not do IDP.",
+      "OCR returns text. Intelligent document processing (IDP) reads with OCR first, then classifies the document, extracts named fields and runs checks, so the output is data a system can load. A test on generated invoices shows the raw OCR text, the extracted fields, and which bad reads arithmetic checks catch and which they miss.",
     description:
-      "OCR reads pixels. IDP runs a workflow. The 2026 comparison of accuracy, cost, and output type, plus when each wins and named vendors in every category.",
+      "OCR returns text, IDP returns checked fields. One invoice run through both with real output, the checks that catch bad reads, and when plain OCR is enough.",
     primary_keyword: "idp vs ocr",
     secondary_keywords: [
       "ocr vs idp",
@@ -179,40 +179,35 @@ export const eeatMetadataBySlug: Record<string, Partial<BlogPost>> = {
       "document automation",
     ],
     datePublished: "2025-05-27T00:00:00.000Z",
-    dateModified: "2026-10-22T00:00:00.000Z",
-    last_updated: "October 22, 2026",
+    dateModified: "2026-11-30T00:00:00.000Z",
+    last_updated: "November 30, 2026",
     tags: ["IDP", "OCR", "comparison", "document AI"],
     cluster: "ocr",
     faq: [
       {
-        question: "What's the difference between OCR and IDP?",
+        question: "What is the difference between OCR and IDP?",
         answer:
-          "OCR converts pixels into text and nothing more. IDP bundles OCR with classification (what type of document?), extraction (which values?), validation (do totals reconcile?), and routing (where does structured output go?). Every IDP platform contains OCR; no OCR API contains IDP.",
+          "OCR turns the image of a page into text. IDP starts with OCR, then works out the document type, pulls named fields, checks them and sends failures to a person. OCR gives you words; IDP gives you a record you can load into a system.",
       },
       {
-        question: "Is IDP just a rebrand of OCR?",
+        question: "Is IDP just OCR with a new name?",
         answer:
-          "No. IDP is a workflow layer built on top of OCR. OCR reads text; IDP classifies documents, extracts fields, validates business rules, and routes structured output to downstream systems. In production, the validation layer is what catches errors OCR alone can't.",
+          "No. OCR is one step inside IDP. In a test on a generated invoice, Tesseract returned every character correctly, but the quantity 12 was many lines from its price 8.50 and the total sat on a different line from its label. Extraction and checks are the added layers.",
       },
       {
-        question: "When should I pick OCR over IDP?",
+        question: "When is plain OCR enough?",
         answer:
-          "Pick pure OCR when documents are highly uniform (single template), downstream systems need only raw searchable text (archival, discovery), or you have engineering capacity to build the classification + validation + routing layers yourself and want to control every step. Pick OCR at 10K+ docs/month if unit economics matter, DIY often beats IDP at scale.",
+          "When the text is the goal (search, archive, copy and paste), when a person reads and fixes the output, when you control one fixed layout, or when a wrong value costs little. Move to IDP when layouts vary by sender and the values feed a ledger or a loan decision.",
       },
       {
-        question: "When should I pick IDP over OCR?",
+        question: "Do validation checks catch every OCR error?",
         answer:
-          "Pick IDP when document layouts vary, when you need structured field extraction into an ERP or workflow tool, or when you don't have engineering capacity to build the classification + validation + routing layers yourself. IDP is the right pick under 500 docs/month with multiple types, the engineering time to build the layers dwarfs the vendor fee.",
+          "No. On a 70 dpi read of a generated invoice, arithmetic checks flagged five failures, such as a unit price read as 850 instead of 8.50. They missed a line where price and amount both lost the decimal point, and a date read as 2026-08-14 instead of 2026-03-14. Lookups against your own records catch some of what arithmetic cannot.",
       },
       {
-        question: "What's the accuracy difference between OCR and IDP?",
+        question: "How should you test an IDP product before buying?",
         answer:
-          "OCR alone has no validation layer, so its errors reach downstream systems. IDP reconciles extracted totals against document totals, applies business rules, and routes low-confidence rows to a human review queue.",
-      },
-      {
-        question: "Which OCR and IDP vendors should I evaluate in 2026?",
-        answer:
-          "Raw OCR APIs: Tesseract (free), AWS Textract, Google Document AI, DocsAPI. IDP platforms: Bill.com and AvidXchange for AP, Ocrolus and Plaid CRA for lending, Mindee and Rossum for document AI, Basware and Coupa for enterprise procure-to-pay. Always trial on your real documents before signing, vendor demos use clean files.",
+          "Run about 50 of your own documents, including the worst scans. Count the fields that come out right, the wrong values that pass the checks and reach your system, and the documents sent to a person. Ask which checks run and which you can change.",
       },
     ],
   },

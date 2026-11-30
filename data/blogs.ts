@@ -243,76 +243,131 @@ def normalize(src, dst):
   },
   {
     id: "4",
-    title: "IDP vs OCR: What's the Real Difference in 2026?",
+    title: "IDP vs OCR: Which One Your Documents Need",
     slug: "idp-vs-ocr-understanding-the-key-differences-for-automation-success",
     excerpt:
-      "OCR reads text. IDP understands documents. The real 2026 difference, including which one your stack actually needs, with numbers from production.",
-    content: `<p>The first document AI project I shipped used OCR alone. It stalled on field-level accuracy. The next project used IDP, OCR wrapped with classification, extraction, validation, and routing, and hit 97%. Same OCR engine underneath, 15-point accuracy jump. That gap is the real difference between OCR and IDP: one reads pixels, one runs a workflow. This guide is the honest breakdown of when each wins, with numbers from production and a comparison table you can bring to a vendor meeting.</p>
+      "OCR returns text. IDP returns fields that have been checked. One generated invoice run through both, with the raw output, the checks that catch bad reads, and when plain OCR is enough.",
+    content: `<p>OCR returns text. IDP returns fields that have been checked. Every IDP product reads the page with OCR first. The difference is the output: a stream of words from OCR, and from IDP an invoice number, a date and a total that adds up.</p>
 
-    <h2>What's the difference between OCR and IDP?</h2>
+<p>Plain OCR is enough when the text is the goal (search, archive, copy and paste) or a person reads the result. You need IDP when the numbers go into a system without being retyped and a wrong one costs money. Below, one generated invoice goes through both, with the output of each. For what IDP adds stage by stage, see <a href="/resources/blogs/intelligent-document-processing-the-future-of-automated-data-extraction">what IDP fixes</a>.</p>
 
-    <p>OCR (optical character recognition) converts pixels into text, nothing more. IDP (intelligent document processing) bundles OCR with four additional layers: classification (what type of document is this?), field extraction (which values matter?), validation (do totals reconcile?), and routing (where does structured output go?). Every IDP platform contains OCR; no OCR API contains IDP. The practical distinction: OCR sells per-page and hands you raw text; IDP sells per-document or per-workflow and hands you structured, validated fields ready to feed into ERP, AP, or lending systems.</p>
+<h2>What does each one hand back?</h2>
 
-    <h2>How does OCR work on its own?</h2>
+<table>
+  <thead><tr><th>Question</th><th>OCR alone</th><th>IDP</th></tr></thead>
+  <tbody>
+    <tr><td>What comes out</td><td>Text, plus word positions in most engines</td><td>Named fields and table rows, usually with a confidence per value</td></tr>
+    <tr><td>Knows the document type</td><td>No</td><td>Yes, so the right fields are looked for</td></tr>
+    <tr><td>Knows which number is the total</td><td>No, that is your code</td><td>Yes</td></tr>
+    <tr><td>Checks the values</td><td>No</td><td>Arithmetic, formats, lookups against your records</td></tr>
+    <tr><td>Handles a failure</td><td>Passes the error on</td><td>Sends the document to a person</td></tr>
+  </tbody>
+</table>
 
-    <p>OCR runs a three-step pipeline: image pre-processing (deskew, rotate, adjust contrast), character recognition (a computer vision or neural model converts pixel regions into characters), and text assembly (characters are ordered into words and lines). Modern OCR engines like Tesseract, AWS Textract, and Google Document AI ship 95-99% character accuracy on clean printed documents. The output is a text stream, no field labels, no validation, no routing. What you do with that text is your problem to solve, which is where IDP starts.</p>
+<p>Products sold as IDP differ in how many of these rows they cover, so ask which checks run and which are left to you. The line between the two columns is the line between reading and understanding. The next section shows it on a real output.</p>
 
-    <h2>How does IDP extend OCR?</h2>
+<h2>What does one invoice look like through OCR?</h2>
 
-    <p>IDP extends OCR with four additional layers stacked on top. Classification decides "this is an invoice" or "this is a bank statement" so the right extraction template runs. Field extraction pulls specific values (vendor, PO number, total, due date) using layout-aware models tuned per document type. Normalization converts dates to ISO 8601, currency to decimal, vendor names to a master list. Validation reconciles extracted totals against document totals and business rules. Finally, routing pushes structured output to downstream systems with confidence scores, sending low-confidence rows to a human review queue.</p>
+<p>I generated two invoices as PDFs. Invoice A has three lines and 8% tax. Invoice B uses other labels, other column order and a date written "14 Mar 2026". I rendered each as a 200 dpi scan and read it with Tesseract 5.5.2 in its default mode. These are two made-up files, so read the results as an illustration, not a benchmark.</p>
 
-    <ol>
-      <li><strong>OCR:</strong> pixels → raw text</li>
-      <li><strong>Classification:</strong> what type of document is this?</li>
-      <li><strong>Field extraction:</strong> which values matter and where are they?</li>
-      <li><strong>Normalization:</strong> standardize format (dates, currency, names)</li>
-      <li><strong>Validation:</strong> do totals reconcile with document totals?</li>
-      <li><strong>Routing:</strong> structured output to ERP + confidence scores to review queue</li>
-    </ol>
+<p>This is the raw text for invoice A, all of it.</p>
 
-    <h2>OCR vs IDP comparison table (2026)</h2>
+<pre><code>Northwind Supply Co.
+INVOICE
+Bill to: Alder Lending LLC
+PO: PO-8812
+Description Qty
+Thermal paper rolls 12
+Label printer ribbon 4
+Shipping and handling 1
+Invoice No: INV-20417
+Date: 2026-03-14
+Due: 2026-04-13
+Unit price Amount
+8.50 102.00
+19.25 77.00
+15.00 15.00
+Subtotal 194.00
+Tax 8% 15.52
+Total due
+209.52</code></pre>
 
-    <p>The honest side-by-side across the axes that matter for finance, lending, AP, and KYC teams making the build-vs-buy decision:</p>
+<p>Every character is right, and you still cannot load it anywhere. The quantity 12 sits many lines away from its price 8.50. The total is on a different line from its label. Reading the PDF's own text layer with PyMuPDF gives the same exact words, one per line, with the same split. Perfect characters do not give you a record.</p>
 
-    <table>
-      <thead><tr><th>Axis</th><th>OCR</th><th>IDP</th></tr></thead>
-      <tbody>
-        <tr><td>Output</td><td>Raw text stream</td><td>Structured fields + confidence scores</td></tr>
-        <tr><td>Document types</td><td>Any (unlabeled)</td><td>Classified (invoice, statement, ID, etc.)</td></tr>
-        <tr><td>Field-level accuracy</td><td>N/A (no field labels)</td><td>91-99% depending on doc type (our 2026 benchmark)</td>
-</tr>
-        <tr><td>Validation</td><td>None</td><td>Totals reconcile, business rules apply</td></tr>
-        <tr><td>Pricing model</td><td>Per-page ($0.01-$0.05)</td><td>Per-document ($0.05-$0.50) or per-workflow</td></tr>
-        <tr><td>Setup effort</td><td>API call, done</td><td>Template config, ERP integration, review queue</td></tr>
-        <tr><td>Best for</td><td>Text digitization, search</td><td>Production workflows with structured downstream</td></tr>
-        <tr><td>Named examples</td><td>Tesseract, AWS Textract, Google Document AI, DocsAPI</td><td>Bill.com, Ocrolus, Mindee, Rossum, AvidXchange</td></tr>
-      </tbody>
-    </table>
+<h2>What does it take to get fields out?</h2>
 
-    <h2>When should you pick OCR over IDP?</h2>
+<p>I wrote a short script on top of Tesseract's word positions. It groups words that share a vertical position into rows, then reads each row by its label. That is the extraction layer, written by hand for these two layouts. On invoice A it returned this.</p>
 
-    <p>Pick pure OCR when documents are highly uniform (a single template you control), downstream systems just need raw searchable text (archival, discovery, compliance PDF search), or you have engineering capacity to build classification + validation + routing layers yourself and want to control every step. Pick OCR API + custom stack when your integration requirements don't match any IDP platform's supported ERP list, or when unit economics matter (10K+ documents/month often makes DIY cheaper).</p>
+<table>
+  <thead><tr><th>Field</th><th>Value</th></tr></thead>
+  <tbody>
+    <tr><td>invoice_no</td><td>INV-20417</td></tr>
+    <tr><td>po</td><td>PO-8812</td></tr>
+    <tr><td>date</td><td>2026-03-14</td></tr>
+    <tr><td>lines</td><td>12 x 8.50 = 102.00; 4 x 19.25 = 77.00; 1 x 15.00 = 15.00</td></tr>
+    <tr><td>subtotal, tax, total</td><td>194.00, 15.52, 209.52</td></tr>
+  </tbody>
+</table>
 
-    <h2>When should you pick IDP over OCR?</h2>
+<p>Invoice B needed new rules before it worked. Its subtotal is labelled "Net", its tax "VAT 8%", its total "Amount payable", and its price column comes before quantity. The date had to be parsed from "Issued 14 Mar 2026". That per-layout work is what you take on if you stay on OCR, and it is the work an IDP product exists to take over.</p>
 
-    <p>Pick IDP when document layouts vary (multiple vendors, multiple document types, unpredictable inputs), when you need structured field extraction that feeds directly into an ERP or workflow tool, or when you don't have engineering capacity to build the classification + validation + routing layers. Also pick IDP when compliance, audit trails, or human-in-the-loop review queues are non-negotiable, those are core IDP features that OCR APIs don't provide out of the box.</p>
+<h2>What do the checks catch?</h2>
 
-    <h2>How do OCR and IDP work together in production?</h2>
+<p>Extraction alone only moves the risk. The part that makes it safe is a set of checks that run before anything is saved. Mine are short.</p>
 
-    <p>In practice, most production document AI stacks use both. OCR is the reading layer at the bottom. Classification + extraction + validation + routing are the layers on top. Vendors like Ocrolus, Bill.com, and AvidXchange build IDP platforms with OCR (often AWS Textract or a proprietary engine) as one component. Builders assembling their own stack use raw OCR APIs (Tesseract, Textract, Google Document AI, DocsAPI) and write the four IDP layers themselves. The choice is not OCR-or-IDP; it's whether you buy the whole stack or build the layers on top of raw OCR.</p>
+<pre><code>def checks(f):
+    ok = []
+    for line in f["lines"]:
+        ok.append(line["qty"] * line["price"] == line["amount"])
+    ok.append(sum(l["amount"] for l in f["lines"]) == f["subtotal"])
+    ok.append(f["subtotal"] + f["tax"] == f["total"])
+    ok.append(round(f["subtotal"] * 0.08, 2) == f["tax"])
+    ok.append(f["po"] in open_purchase_orders)
+    return all(ok)</code></pre>
 
-    <p>For finance workflows specifically, see our <a href="/resources/blogs/ocr-finance">OCR in finance pillar</a>. For AP-specific pipelines, our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> covers the touchless-rate math. For the raw OCR engineering reality, our <a href="/resources/blogs/ocr-pdf-honest-guide">4M-pages-a-month production guide</a>.</p>
+<p>On both 200 dpi scans every check passed. Then I rendered invoice A again at 70 dpi, and ran the same script.</p>
 
-    <h2>What I'd do today</h2>
+<table>
+  <thead><tr><th>Field</th><th>True value</th><th>Read as</th><th>Caught?</th></tr></thead>
+  <tbody>
+    <tr><td>Unit price, line 1</td><td>8.50</td><td>850</td><td>Yes, 12 x 850 is not 102.00</td></tr>
+    <tr><td>Unit price, line 2</td><td>19.25</td><td>1925</td><td>Yes</td></tr>
+    <tr><td>Tax</td><td>15.52</td><td>1552</td><td>Yes, subtotal plus tax is not the total</td></tr>
+    <tr><td>Unit price and amount, line 3</td><td>15.00 and 15.00</td><td>1500 and 1500</td><td>No, both lost the point, so 1 x 1500 = 1500</td></tr>
+    <tr><td>Invoice date</td><td>2026-03-14</td><td>2026-08-14</td><td>No</td></tr>
+  </tbody>
+</table>
 
-    <p>Under 500 documents/month with multiple document types: buy IDP. The engineering time to build classification + validation + routing dwarfs the vendor fee. Between 500-10,000 documents/month, trial IDP vendors on your real documents, most win on time-to-value. Above 10,000/month, evaluate the DIY path seriously: OCR APIs at $0.01-$0.05/page plus a custom validation layer often beats IDP unit economics at scale, and you get flexibility IDP platforms don't offer. Single document type with uniform templates: pure OCR wins. Multi-type variable layouts with an existing ERP: IDP wins. (<a href="/author/nupura-ughade">More on build-vs-buy decisions here</a>.)</p>`,
+<p>Five checks failed, so this invoice would go to a person. Two wrong values got through the arithmetic. One was consistent with itself, and the other was a date, which no sum can test. Tesseract's default mode made different errors on that same 70 dpi image: it read the date as 2026-09-14 and the PO as PO-8B12. The PO lookup caught that one.</p>
+
+<p>So checks cut errors but do not remove them. Cross-checks against your own records catch what arithmetic cannot: a PO list, a vendor master, or a date that must fall after the PO date. Our <a href="/resources/blogs/3-way-match-invoice-automation">3-way match guide</a> covers that last step for invoices.</p>
+
+<h2>When is plain OCR enough?</h2>
+
+<p>OCR alone is the right tool in four cases.</p>
+<ul>
+  <li>The goal is searchable text or an archive, and nobody needs structured data.</li>
+  <li>A person reads the output and fixes it, as in a one-off conversion.</li>
+  <li>One layout that you control, where fixed positions work. Our <a href="/resources/blogs/what-is-zonal-ocr">zonal OCR test</a> shows where that breaks when scans shift or tilt.</li>
+  <li>Low stakes: a wrong value costs a few minutes, not a payment.</li>
+</ul>
+
+<p>Move to IDP, or to your own extraction and checks, when layouts vary by sender, the values feed a ledger or a loan decision, and the volume is too high for a person to look at every document. At that point the choice is whether to build the layers yourself or buy them. <a href="/resources/blogs/build-vs-buy-invoice-ocr">Build vs buy for invoice OCR</a> goes through that cost, and <a href="/resources/blogs/ocr-accounting">OCR for accounting</a> shows the same check ideas on bookkeeping documents.</p>
+
+<h2>What should you test before paying for IDP?</h2>
+
+<p>Take about 50 of your own documents, including the worst scans, and run them through the product. Count three things: how many fields come out right, how many wrong values pass the checks and reach your system, and how many documents go to a person. The middle number matters most, and a demo on clean files will not show it.</p>
+
+<p>Also ask the vendor to list the checks that run and which of them you can change. For raw OCR quality on bad scans, our <a href="/resources/blogs/ocr-pdf-honest-guide">OCR failure guide</a> shows what low resolution does to the output.</p>
+
+<p>HyperVerge built DocsAPI, a document intelligence API for SMB lending and fintech. Pricing starts at $0.02 per page, with classification and table extraction included and volume discounts above 100K pages a month. Access starts with a demo, and qualified lenders get a free 30-day trial. In its own 2026 benchmark on 1,700 real documents, DocsAPI scored 93% on invoice line items and took about 1.1 seconds per page, so try it on your own invoices before you decide.</p>`,
     image: "/images/idp-vs-ocr.png",
     featuredImage: "",
     category: "Industry Trends",
     date: "May 27, 2025",
-    readTime: "9 min read",
+    readTime: "6 min read",
     author: nupuraUghade,
-    metaTag: "IDP vs OCR: The Real Difference in 2026 (Comparison)",
+    metaTag: "IDP vs OCR: What Each Returns and When OCR Is Enough",
   },
 
   {
