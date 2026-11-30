@@ -20,7 +20,7 @@ export default function LegalDocsFAQ() {
     {
       question: "How is sensitive data protected?",
       answer:
-        "We implement multiple layers of security to protect sensitive data. All documents are encrypted both in transit and at rest using AES-256 encryption. Our platform includes automated PII detection and redaction capabilities that can be configured to your specific compliance requirements. Access controls allow you to define precisely who can view, process, or export different document types. Audit logs also record every time a document is opened or processed.",
+        "DocsAPI is SOC 2 Type II and ISO 27001 certified. Customer documents are not used to train models, and documents and extracted data are kept only for a short, configurable retention period and then deleted. Ask for the security review during your demo if you need details on encryption or access controls.",
     },
   ]
 

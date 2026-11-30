@@ -9,8 +9,8 @@ export default function SecurityCompliance() {
     },
     {
       icon: <Lock className="h-6 w-6 text-indigo-600" />,
-      title: "End-to-End Encryption",
-      description: "AES-256 encryption for all documents and extracted data, both in transit and at rest.",
+      title: "Certified Security",
+      description: "DocsAPI is SOC 2 Type II certified. Documents and extracted data are kept only for a short, configurable retention period and then deleted.",
     },
     {
       icon: <FileCheck className="h-6 w-6 text-indigo-600" />,

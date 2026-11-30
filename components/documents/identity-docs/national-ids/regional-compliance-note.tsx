@@ -39,8 +39,7 @@ export default function RegionalComplianceNote() {
             </CardHeader>
             <CardContent>
               <CardDescription className="text-center">
-                All ID data is encrypted in transit and at rest with AES-256 encryption and optional client-side
-                processing for maximum security.
+                DocsAPI is SOC 2 Type II and ISO 27001 certified. ID documents are not used to train models, and are kept only for a short, configurable retention period.
               </CardDescription>
             </CardContent>
           </Card>
@@ -63,9 +62,7 @@ export default function RegionalComplianceNote() {
 
         <div className="mt-10 max-w-3xl mx-auto text-center">
           <p className="text-gray-600">
-            Our platform is designed to meet the strictest global privacy standards, including GDPR, CCPA, and regional
-            regulations for handling sensitive identity documents. We provide flexible deployment options to meet your
-            specific compliance requirements.
+            Privacy rules for identity documents differ by country and state. Tell us which regions you serve and we will go through retention and handling requirements with you during the demo.
           </p>
         </div>
       </div>

@@ -29,7 +29,7 @@ export default function LoanFaq() {
     {
       question: "How is data privacy handled?",
       answer:
-        "We take data privacy extremely seriously. All documents are processed in a secure, SOC 2 Type II compliant environment. Personal and financial data is encrypted both in transit and at rest using AES-256 encryption. We maintain strict access controls and implement data minimization practices. Our system is designed to be compliant with GLBA, CCPA, GDPR, and other relevant privacy regulations. We do not store documents longer than necessary for processing, and all data handling follows industry best practices for financial information.",
+        "DocsAPI is SOC 2 Type II and ISO 27001 certified. Customer documents are not used to train models, and documents and extracted data are kept only for a short, configurable retention period and then deleted. If your compliance team needs specifics on GLBA or state privacy rules, ask for the security review during your demo.",
     },
     {
       question: "Can it integrate with loan origination systems?",

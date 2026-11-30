@@ -43,7 +43,7 @@ export default function IdProofingFaq() {
     {
       question: "What about privacy compliance?",
       answer:
-        "Our platform is designed with privacy by design principles and complies with major regulations including GDPR, CCPA, BIPA, and other biometric privacy laws. We provide detailed audit logs, data minimization controls, and configurable retention policies. Our system allows for easy implementation of user consent flows and right-to-erasure requests.",
+        "Customer documents are not used to train models, and documents and extracted data are kept only for a short, configurable retention period and then deleted. Rules such as BIPA, GDPR and CCPA depend on how you collect and use the data, so ask for the security review during your demo.",
     },
   ]
 

@@ -39,7 +39,7 @@ export default function ArchivingFaq() {
     {
       question: "How secure is the archived data?",
       answer:
-        "Security is a core component of our digital archiving solution. All data is encrypted both in transit and at rest using AES-256 encryption. Access controls are granular, allowing you to set permissions at the document, folder, or collection level. The system maintains detailed audit logs of all access and actions, and supports multi-factor authentication. We also offer compliance with major security standards including SOC 2, HIPAA, GDPR, and ISO 27001.",
+        "DocsAPI is SOC 2 Type II and ISO 27001 certified, and HIPAA-eligible with a BAA. Customer documents are not used to train models, and documents and extracted data are kept only for a short, configurable retention period and then deleted. DocsAPI extracts data from archives; it is not a document storage or permissions system, so folder-level access rules stay in your own archive.",
     },
     {
       question: "Does the solution integrate with popular document management systems?",

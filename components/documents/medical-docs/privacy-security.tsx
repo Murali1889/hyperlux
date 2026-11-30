@@ -12,9 +12,9 @@ export default function PrivacySecurity() {
     },
     {
       icon: <Lock className="h-10 w-10 text-indigo-700" />,
-      title: "Data Encryption",
+      title: "Retention and Training",
       description:
-        "AES-256 encryption for data at rest and TLS 1.3 for data in transit. Zero-knowledge architecture available.",
+        "Customer documents are not used to train models. Documents and extracted data are kept only for a short, configurable retention period and then deleted.",
     },
     {
       icon: <FileText className="h-10 w-10 text-indigo-700" />,

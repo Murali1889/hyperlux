@@ -15,7 +15,7 @@ export default function NationalIdFAQ() {
     {
       question: "What languages and scripts are supported for ID processing?",
       answer:
-        "Our system supports over 100 languages and multiple scripts including Latin, Cyrillic, Arabic, Chinese, Japanese, Korean, Thai, and Devanagari. For non-Latin scripts, we provide both the original text and romanized versions in the API response. Region-specific models handle local ID formats and layouts.",
+        "Multilingual reading is weaker than English. In our 2026 benchmark on 1,700 real documents, multilingual pages read at about 81%, against 97 to 99% for clean typed English. Ask for a test on your own ID types and countries during the demo before relying on a script or layout.",
     },
   ]
 

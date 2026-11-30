@@ -22,9 +22,9 @@ export default function ComplianceHighlight() {
               <div className="bg-indigo-100 p-4 rounded-full mb-4">
                 <Lock className="h-8 w-8 text-indigo-700" />
               </div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">End-to-End Encryption</h3>
+              <h3 className="text-lg font-semibold text-gray-900 mb-2">Certified Security</h3>
               <p className="text-gray-700">
-                All passport data is encrypted in transit and at rest using AES-256 encryption standards.
+                DocsAPI is SOC 2 Type II and ISO 27001 certified, and passport images are not used to train models.
               </p>
             </div>
 

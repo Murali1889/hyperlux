@@ -25,7 +25,7 @@ export default function ComplianceFAQ() {
     {
       question: "What encryption standards are used to protect sensitive data?",
       answer:
-        "We implement multiple layers of encryption: AES-256 for data at rest, TLS 1.3 for data in transit, and field-level encryption for PII. Encryption keys are managed through a FIPS 140-2 compliant HSM with regular key rotation. Customer-managed encryption keys (CMEK) are available for enterprises requiring complete control over encryption. All cryptographic implementations undergo annual review by independent security firms.",
+        "DocsAPI is SOC 2 Type II and ISO 27001 certified. Customer documents are not used to train models, and documents and extracted data are kept only for a short, configurable retention period and then deleted. Ask for the security review during your demo if you need details on encryption, key management or deployment options.",
     },
     {
       question: "What is your data retention policy for compliance documents?",
