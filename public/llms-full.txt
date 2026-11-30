@@ -102,18 +102,18 @@ DocsAPI provides production document intelligence as an HTTP API. Core capabilit
 
 ### OCR How-To guides (Cluster A)
 
-- [How to make a PDF searchable in 30 seconds](https://docsapi.co/resources/blogs/make-pdf-searchable): Three methods, four traps, simple explanation
+- [How to make a PDF searchable without Acrobat](https://docsapi.co/resources/blogs/make-pdf-searchable): Google Drive and Tesseract, with timings measured on generated pages
 - [Readable PDF vs image PDF](https://docsapi.co/resources/blogs/readable-pdf-vs-image-pdf): 390 PDFs of nine kinds (Tesseract 5.5.2, PyMuPDF 1.26.5); a file-level search passed all 50 mixed files whose page two was a scan; a per-page label got 50 of 50 on each kind; an agreement check caught 20 of 22 wrong OCR text layers with 0 of 178 good ones flagged; tested script included
-- [OCR a PDF: honest guide from 4M pages a month](https://docsapi.co/resources/blogs/ocr-pdf-honest-guide): Production failures and fixes
+- [Why OCR on a PDF fails and how to tell which cause](https://docsapi.co/resources/blogs/ocr-pdf-honest-guide): sideways pages, low resolution, faded scans and tables, each tested with Tesseract 5.5.2
 - [PDF text recognition: when Tesseract fails](https://docsapi.co/resources/blogs/pdf-text-recognition): Four document categories where Tesseract breaks
-- [Make a scanned PDF searchable on Mac, Windows, Linux](https://docsapi.co/resources/blogs/scanned-pdf-searchable): Cross-platform guide
+- [Make a scanned PDF searchable on Mac, Windows, Linux](https://docsapi.co/resources/blogs/scanned-pdf-searchable): OCRmyPDF install steps per operating system, batch folders and measured batch timings
 - [Free online OCR tools: I tested 11. Only 2 are worth using.](https://docsapi.co/resources/blogs/free-online-ocr-tools): Honest tool reviews
 - [PDF parser online: why most tools mangle tables](https://docsapi.co/resources/blogs/pdf-parser-online): Table parsing failures and fixes
 - [Optical character reader settings: which page mode fits](https://docsapi.co/resources/blogs/optical-character-reader-2026): 8 Tesseract page modes on 9 layouts (2,160 reads); the right mode read every layout at 0.0% error, the wrong one 37% to 100%; two columns need splitting, not a setting; single word mode needs a tight crop (Tesseract tests, not the DocsAPI benchmark)
 
 ### AI Document Intelligence (Cluster B)
 
-- [Context engineering for document AI](https://docsapi.co/resources/blogs/context-engineering-document-ai): Why RAG alone falls short
+- [Context engineering for document AI](https://docsapi.co/resources/blogs/context-engineering-document-ai): Chunk retrieval vs a table of extracted fields, tested on 240 and 2,400 generated invoices
 - [Document detection: the step everyone skips before OCR](https://docsapi.co/resources/blogs/document-detection-before-ocr): Pre-processing wins
 - [Docling vs LlamaParse vs DocsAPI: honest comparison](https://docsapi.co/resources/blogs/docling-vs-llamaparse-vs-docsapi): 1,200-document benchmark, LlamaParse credit prices, and a Docling run on a 3-page bank statement with code
 - [Data normalization for extracted documents](https://docsapi.co/resources/blogs/data-normalization-extracted-documents): Post-extraction step
