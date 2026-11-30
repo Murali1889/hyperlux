@@ -253,7 +253,7 @@ python3 ap_ocr_test.py run data --prep none --tag _plain
 python3 ap_ocr_test.py run data --prep cleanup --tag _cleanup
 python3 ap_ocr_test.py score data --tag _plain
 python3 ap_ocr_test.py score data --tag _cleanup --conf 75</code></pre>
-<p>Here is the whole script:</p>
+<p>Download the <a href="/downloads/invoice-ocr-test/ap_ocr_test.py">script</a>, or the per-invoice results of the <a href="/downloads/invoice-ocr-test/results_plain.csv">plain run</a> and the <a href="/downloads/invoice-ocr-test/results_cleanup.csv">cleaned run</a>. Each CSV has one row per invoice with the fields right, flags raised and seconds taken. Here is the whole script:</p>
 <pre><code>#!/usr/bin/env python3
 """Invoice OCR test harness for accounts payable: generate, extract, score.
 
