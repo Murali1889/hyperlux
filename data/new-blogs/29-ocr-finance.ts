@@ -97,7 +97,7 @@ export const blog29: BlogPost = {
       <li>Confirm the response includes a confidence score per field. Without it, the exception queue is guesswork.</li>
     </ol>
 
-    <p>Then price it at your real volume, not the headline "from" rate.</p>
+    <p>Then price it at your real volume, not the headline "from" rate. For a scored invoice test with a script, see <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>.</p>
 
     <h2>Which mistakes sink finance OCR projects?</h2>
 

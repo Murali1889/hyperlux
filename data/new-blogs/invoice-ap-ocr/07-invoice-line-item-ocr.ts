@@ -72,6 +72,8 @@ export const blogAp07: BlogPost = {
 
     <p>Keep the test set stable and re-run it whenever you evaluate a new vendor or a major model update from your current one, so comparisons stay apples to apples over time. A one-time accuracy test at initial vendor selection tells you almost nothing about whether performance holds up six months later on documents you have not seen yet, particularly if your vendor mix shifts toward more first-time, unfamiliar invoice layouts as your business grows.</p>
 
+    <p>For a scored version with a script and a baseline on 304 generated invoices, see <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>.</p>
+
     <h2>What I would check before trusting any line-item extraction number</h2>
 
     <p>Ask specifically what document set an accuracy claim was measured against, single-page or multi-page, clean or real-world messy, and whether the number is character-level (does the text match) or field-level (is the row structure correct). These are different measurements that produce very different-looking numbers from the same underlying engine, and a vendor citing the more favorable one without specifying which is not necessarily lying, but is not giving you the number you actually need to make a decision.</p>

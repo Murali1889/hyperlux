@@ -77,6 +77,8 @@ export const blogAp18: BlogPost = {
 
     <p>If you are weighing a local engine, <a href="/resources/blogs/bulk-and-high-volume-ocr-processing">bulk OCR processing</a> has measured Tesseract throughput on a 10-core machine, from 0.28 pages per second with one worker to 2.21 with ten, and a tested pipeline script.</p>
 
+    <p>If you build, you will also need a way to score your pipeline. our guide <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a> has seven metrics, a script and a baseline you can compare against.</p>
+
     <p>Sources: infrastructure and cost figures drawn from independent open-source OCR cost analysis. Written by <a href="/author/nupura-ughade">Nupura Ughade</a>.</p>
 
     <p>Related guides: <a href="/resources/blogs/smarter-invoice-processing-the-ocr-advantage-for-finance-departments">OCR for invoices, receipts and purchase orders</a> and <a href="/resources/blogs/best-ocr-software-for-accounts-payable">best OCR software for accounts payable</a>.</p>

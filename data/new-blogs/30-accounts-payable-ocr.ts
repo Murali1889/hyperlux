@@ -93,6 +93,9 @@ export const blog30: BlogPost = {
     </table>
     <p>Character accuracy is not field accuracy: one wrong digit in a 12-digit total is 99% character accuracy and a wrong payment. Measure fields, as our <a href="/resources/blogs/understanding-ocr-accuracy-metrics-challenges-and-improvement-strategies">OCR accuracy metrics guide</a> explains. The number that drives cost is the touchless rate, the share of invoices that pass every check with no human touch. Measure it on your own invoices, split by repeat and new vendors. Full results are in our <a href="/resources/blogs/ocr-accuracy-benchmark-2026">OCR accuracy benchmark</a>.</p>
 
+    <h2>Why do 97% of fields right not mean 97% of invoices pay on their own?</h2>
+    <p>Because errors cluster and every invoice needs all of its fields right. In a baseline test on 304 generated invoices, Tesseract with a plain parser read 97.2% of header fields correctly but only 52.0% of whole invoices, and 40.2% of the clean ones went through with no flag and correct data. If errors were independent, the same field accuracy would predict 8.6% whole-invoice accuracy; the measured figure was higher because the misses pile up on the same ugly layouts. That test is a baseline we built, not a vendor result, and the method, seven metrics and script are in <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>.</p>
+
     <h2>Which accounts payable OCR software should you consider?</h2>
     <p>There are three kinds: AP automation suites that include OCR, approvals and payments; capture features built into your ERP or accounting system; and OCR or document APIs you connect yourself. Suites are fastest to start, ERP features avoid another vendor, and APIs give the most control but need engineering work.</p>
     <table>
@@ -142,8 +145,8 @@ export const blog30: BlogPost = {
   category: "AI Document Intelligence",
   date: "July 1, 2026",
   datePublished: "2026-07-01T00:00:00.000Z",
-  dateModified: "2026-11-17T00:00:00.000Z",
-  last_updated: "November 17, 2026",
+  dateModified: "2026-12-01T00:00:00.000Z",
+  last_updated: "December 1, 2026",
   readTime: "12 min read",
   author: nupuraUghade,
   primary_keyword: "accounts payable ocr",

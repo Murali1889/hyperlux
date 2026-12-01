@@ -63,7 +63,7 @@ export const blog31: BlogPost = {
     <h3>The five-test evaluation checklist</h3>
 
     <ol>
-      <li><strong>Real invoice touchless rate:</strong> run 20 of your own repeat-vendor invoices and decide your pass bar in advance.</li>
+      <li><strong>Real invoice touchless rate:</strong> run 20 of your own invoices as a quick screen, then 200 or more on the finalists, and decide your pass bar in advance. Twenty invoices can only separate a bad tool from a good one; a result near 50% is a 32% to 73% guess at that size.</li>
       <li><strong>PO matching by vendor + PO number:</strong> not PO number alone, that enables duplicate payments.</li>
       <li><strong>Field-level confidence scores in the API response:</strong> without them, your exception queue is guesswork.</li>
       <li><strong>Native ERP connector:</strong> not "we support CSV export nightly." Nightly CSV = broken workflow.</li>
@@ -71,6 +71,10 @@ export const blog31: BlogPost = {
     </ol>
 
     <p>For a scored version of the first test, with seven metrics and a script, see <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>.</p>
+
+    <h2>What does a scored test show that a vendor page does not?</h2>
+    <p>It shows the gap between field accuracy and invoices that pay without a person. We ran a baseline on 304 generated invoices with known answers, using Tesseract and a plain regex parser we wrote for the test. It read 97.2% of header fields correctly, but only 52.0% of invoices were right in every field and row, and 40.2% of the invoices with no seeded defect went through with no flag and correct data. These are not vendor results and not a DocsAPI result. They show why a quoted accuracy figure and a touchless rate are different numbers, and why you should ask each finalist for the second one, measured on your files.</p>
+    <p>The full method, the seven metrics and the script are in <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>, and you can download the results from that page.</p>
 
     <h2>How much should AP OCR software cost?</h2>
 <p>There is no single price. Some tools have a free tier, suites charge per invoice, per user or by quote, and enterprise platforms add implementation costs, so ask each vendor for the all-in cost per invoice. On the builder path you pay per page: AWS Textract's AnalyzeExpense lists $0.01 per page and DocsAPI starts from $0.02 per page. Multiply by the pages in a typical invoice, then add the engineering time to build the layers on top.</p>
@@ -97,8 +101,8 @@ export const blog31: BlogPost = {
   category: "AI Document Intelligence",
   date: "July 4, 2026",
   datePublished: "2026-07-04T00:00:00.000Z",
-  dateModified: "2026-10-28T00:00:00.000Z",
-  last_updated: "October 22, 2026",
+  dateModified: "2026-12-01T00:00:00.000Z",
+  last_updated: "December 1, 2026",
   readTime: "11 min read",
   author: nupuraUghade,
   primary_keyword: "best ocr software for accounts payable",
