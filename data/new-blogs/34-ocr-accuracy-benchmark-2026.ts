@@ -108,6 +108,9 @@ export const blog34: BlogPost = {
     <p>The full per-category head-to-head write-ups, with the failure modes behind each number, are in the linked comparison guides above. If you want the methodology detail or the document-category breakdown for a specific engine, the individual comparison posts cover it.</p>
 
     <p>Related guide: <a href="/resources/blogs/how-to-measure-ocr-accuracy">how to measure OCR accuracy</a>.</p>
+
+    <p>For a test you can run on your own pages, see <a href="/resources/blogs/document-classification-accuracy-test">how to test document classification accuracy</a>, which covers the classification step that follows OCR.</p>
+
   `,
   image: "/images/ocr-accuracy-by-document-type-2026.png",
   featuredImage: "/images/ocr-accuracy-by-document-type-2026.png",

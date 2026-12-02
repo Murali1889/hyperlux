@@ -391,6 +391,8 @@ if __name__ == "__main__":
 <h2>Where does DocsAPI fit?</h2>
 <p>DocsAPI is HyperVerge's document intelligence API for SMB lending and fintech. Its classification identifies the type of each document, such as a bank statement, invoice, pay stub or ID, and it is included in the base per page price, which starts from $0.02 per page with volume discounts above 100,000 pages a month. On its own 2026 benchmark of 1,700 real documents it scored 91% on multi-page bank statement tables. That benchmark is separate from the tests in this guide, which use Tesseract, so the numbers are not comparable. Whichever classifier labels your pages, ours included, the rules and checks here still decide where each document starts and ends. Access starts with a demo, then a free 30 day trial for qualified lenders. Bring real documents to the demo, and see our <a href="/use-cases/loan-verification">loan verification</a> page for the rest of the workflow.</p>
 
+<p>Once the packet is split, <a href="/resources/blogs/document-classification-accuracy-test">how to test document classification accuracy</a> shows how to measure the classification step with a script and a confidence threshold sweep.</p>
+
   `,
   image: "/images/ocr-in-finance.png",
   featuredImage: "/images/ocr-in-finance.png",

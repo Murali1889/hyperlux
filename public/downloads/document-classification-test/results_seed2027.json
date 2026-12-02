@@ -1,0 +1,1325 @@
+{
+ "n_pages": 480,
+ "tesseract": "tesseract 5.5.2",
+ "numpy": "2.0.2",
+ "python": "3.9.6",
+ "folds": 5,
+ "class_counts": {
+  "invoice": 60,
+  "receipt": 60,
+  "bank_statement": 60,
+  "pay_stub": 60,
+  "tax_form": 60,
+  "id_card": 60,
+  "utility_bill": 60,
+  "other": 60
+ },
+ "overall": {
+  "rules": {
+   "correct": 417,
+   "n": 480,
+   "acc": 86.9,
+   "ci": [
+    83.6,
+    89.6
+   ]
+  },
+  "tfidf_lr": {
+   "correct": 457,
+   "n": 480,
+   "acc": 95.2,
+   "ci": [
+    92.9,
+    96.8
+   ]
+  },
+  "naive_bayes": {
+   "correct": 450,
+   "n": 480,
+   "acc": 93.8,
+   "ci": [
+    91.2,
+    95.6
+   ]
+  }
+ },
+ "per_class": {
+  "rules": {
+   "invoice": {
+    "n": 60,
+    "precision": 98.1,
+    "recall": 88.3,
+    "f1": 93.0
+   },
+   "receipt": {
+    "n": 60,
+    "precision": 88.6,
+    "recall": 65.0,
+    "f1": 75.0
+   },
+   "bank_statement": {
+    "n": 60,
+    "precision": 98.3,
+    "recall": 98.3,
+    "f1": 98.3
+   },
+   "pay_stub": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 86.7,
+    "f1": 92.9
+   },
+   "tax_form": {
+    "n": 60,
+    "precision": 98.0,
+    "recall": 83.3,
+    "f1": 90.1
+   },
+   "id_card": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 90.0,
+    "f1": 94.7
+   },
+   "utility_bill": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 95.0,
+    "f1": 97.4
+   },
+   "other": {
+    "n": 60,
+    "precision": 49.1,
+    "recall": 88.3,
+    "f1": 63.1
+   }
+  },
+  "tfidf_lr": {
+   "invoice": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 96.7,
+    "f1": 98.3
+   },
+   "receipt": {
+    "n": 60,
+    "precision": 75.6,
+    "recall": 98.3,
+    "f1": 85.5
+   },
+   "bank_statement": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 98.3,
+    "f1": 99.2
+   },
+   "pay_stub": {
+    "n": 60,
+    "precision": 98.1,
+    "recall": 88.3,
+    "f1": 93.0
+   },
+   "tax_form": {
+    "n": 60,
+    "precision": 94.9,
+    "recall": 93.3,
+    "f1": 94.1
+   },
+   "id_card": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 93.3,
+    "f1": 96.6
+   },
+   "utility_bill": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 95.0,
+    "f1": 97.4
+   },
+   "other": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 98.3,
+    "f1": 99.2
+   }
+  },
+  "naive_bayes": {
+   "invoice": {
+    "n": 60,
+    "precision": 73.2,
+    "recall": 100.0,
+    "f1": 84.5
+   },
+   "receipt": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 80.0,
+    "f1": 88.9
+   },
+   "bank_statement": {
+    "n": 60,
+    "precision": 98.3,
+    "recall": 98.3,
+    "f1": 98.3
+   },
+   "pay_stub": {
+    "n": 60,
+    "precision": 100.0,
+    "recall": 88.3,
+    "f1": 93.8
+   },
+   "tax_form": {
+    "n": 60,
+    "precision": 94.8,
+    "recall": 91.7,
+    "f1": 93.2
+   },
+   "id_card": {
+    "n": 60,
+    "precision": 96.7,
+    "recall": 96.7,
+    "f1": 96.7
+   },
+   "utility_bill": {
+    "n": 60,
+    "precision": 98.3,
+    "recall": 95.0,
+    "f1": 96.6
+   },
+   "other": {
+    "n": 60,
+    "precision": 98.4,
+    "recall": 100.0,
+    "f1": 99.2
+   }
+  }
+ },
+ "confusion": {
+  "rules": [
+   [
+    53,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   [
+    0,
+    39,
+    0,
+    0,
+    0,
+    0,
+    0,
+    21
+   ],
+   [
+    0,
+    0,
+    59,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    52,
+    0,
+    0,
+    0,
+    8
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    50,
+    0,
+    0,
+    10
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    54,
+    0,
+    6
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    57,
+    3
+   ],
+   [
+    1,
+    5,
+    0,
+    0,
+    1,
+    0,
+    0,
+    53
+   ]
+  ],
+  "tfidf_lr": [
+   [
+    58,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    59,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    59,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    7,
+    0,
+    53,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    4,
+    0,
+    0,
+    56,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    1,
+    56,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    57,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    59
+   ]
+  ],
+  "naive_bayes": [
+   [
+    60,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    9,
+    48,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    59,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    0,
+    0,
+    53,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    0,
+    0,
+    55,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    58,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    57,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60
+   ]
+  ]
+ },
+ "by_tier": {
+  "rules": {
+   "clean": {
+    "n": 120,
+    "acc": 100.0
+   },
+   "low": {
+    "n": 120,
+    "acc": 72.5
+   },
+   "noise": {
+    "n": 120,
+    "acc": 75.8
+   },
+   "skew": {
+    "n": 120,
+    "acc": 99.2
+   }
+  },
+  "tfidf_lr": {
+   "clean": {
+    "n": 120,
+    "acc": 100.0
+   },
+   "low": {
+    "n": 120,
+    "acc": 94.2
+   },
+   "noise": {
+    "n": 120,
+    "acc": 87.5
+   },
+   "skew": {
+    "n": 120,
+    "acc": 99.2
+   }
+  },
+  "naive_bayes": {
+   "clean": {
+    "n": 120,
+    "acc": 100.0
+   },
+   "low": {
+    "n": 120,
+    "acc": 95.0
+   },
+   "noise": {
+    "n": 120,
+    "acc": 80.0
+   },
+   "skew": {
+    "n": 120,
+    "acc": 100.0
+   }
+  }
+ },
+ "by_hard": {
+  "rules": {
+   "0": {
+    "n": 258,
+    "acc": 91.5
+   },
+   "1": {
+    "n": 132,
+    "acc": 86.4
+   },
+   "2": {
+    "n": 90,
+    "acc": 74.4
+   },
+   "_by_tier_hard": {
+    "clean|0": 100.0,
+    "clean|1": 100.0,
+    "clean|2": 100.0,
+    "low|0": 79.3,
+    "low|1": 78.8,
+    "low|2": 51.7,
+    "noise|0": 83.9,
+    "noise|1": 70.6,
+    "noise|2": 62.5,
+    "skew|0": 100.0,
+    "skew|1": 97.2,
+    "skew|2": 100.0
+   }
+  },
+  "tfidf_lr": {
+   "0": {
+    "n": 258,
+    "acc": 96.9
+   },
+   "1": {
+    "n": 132,
+    "acc": 94.7
+   },
+   "2": {
+    "n": 90,
+    "acc": 91.1
+   },
+   "_by_tier_hard": {
+    "clean|0": 100.0,
+    "clean|1": 100.0,
+    "clean|2": 100.0,
+    "low|0": 94.8,
+    "low|1": 93.9,
+    "low|2": 93.1,
+    "noise|0": 91.9,
+    "noise|1": 85.3,
+    "noise|2": 79.2,
+    "skew|0": 100.0,
+    "skew|1": 100.0,
+    "skew|2": 95.2
+   }
+  },
+  "naive_bayes": {
+   "0": {
+    "n": 258,
+    "acc": 95.3
+   },
+   "1": {
+    "n": 132,
+    "acc": 95.5
+   },
+   "2": {
+    "n": 90,
+    "acc": 86.7
+   },
+   "_by_tier_hard": {
+    "clean|0": 100.0,
+    "clean|1": 100.0,
+    "clean|2": 100.0,
+    "low|0": 94.8,
+    "low|1": 100.0,
+    "low|2": 89.7,
+    "noise|0": 85.5,
+    "noise|1": 82.4,
+    "noise|2": 62.5,
+    "skew|0": 100.0,
+    "skew|1": 100.0,
+    "skew|2": 100.0
+   }
+  }
+ },
+ "pairs": {
+  "rules": {
+   "invoice->receipt": 0,
+   "invoice->utility_bill": 0,
+   "pay_stub->bank_statement": 0,
+   "other->invoice": 1,
+   "other->bank_statement": 0,
+   "receipt->invoice": 0,
+   "utility_bill->invoice": 0,
+   "bank_statement->pay_stub": 0,
+   "invoice->other": 6,
+   "bank_statement->other": 1
+  },
+  "tfidf_lr": {
+   "invoice->receipt": 2,
+   "invoice->utility_bill": 0,
+   "pay_stub->bank_statement": 0,
+   "other->invoice": 0,
+   "other->bank_statement": 0,
+   "receipt->invoice": 0,
+   "utility_bill->invoice": 0,
+   "bank_statement->pay_stub": 0,
+   "invoice->other": 0,
+   "bank_statement->other": 0
+  },
+  "naive_bayes": {
+   "invoice->receipt": 0,
+   "invoice->utility_bill": 0,
+   "pay_stub->bank_statement": 0,
+   "other->invoice": 0,
+   "other->bank_statement": 0,
+   "receipt->invoice": 9,
+   "utility_bill->invoice": 0,
+   "bank_statement->pay_stub": 0,
+   "invoice->other": 0,
+   "bank_statement->other": 0
+  }
+ },
+ "ocr_token_recall": {
+  "clean": 99.9,
+  "low": 49.8,
+  "noise": 73.7,
+  "skew": 95.4,
+  "all": 79.7
+ },
+ "oracle": {
+  "rules": {
+   "acc": 98.8,
+   "n": 480,
+   "easy": 100.0,
+   "hard": 97.3,
+   "n_easy": 258,
+   "n_hard": 222,
+   "ocr_easy": 91.5,
+   "ocr_hard": 81.5
+  },
+  "tfidf_lr": {
+   "acc": 100.0,
+   "n": 480,
+   "easy": 100.0,
+   "hard": 100.0,
+   "n_easy": 258,
+   "n_hard": 222,
+   "ocr_easy": 96.9,
+   "ocr_hard": 93.2
+  },
+  "naive_bayes": {
+   "acc": 100.0,
+   "n": 480,
+   "easy": 100.0,
+   "hard": 100.0,
+   "n_easy": 258,
+   "n_hard": 222,
+   "ocr_easy": 95.3,
+   "ocr_hard": 91.9
+  }
+ },
+ "sweep": {
+  "rules": [
+   {
+    "threshold": 0.0,
+    "auto": 480,
+    "auto_pct": 100.0,
+    "review_pct": 0.0,
+    "errors_in_auto": 63,
+    "auto_error_pct": 13.1,
+    "auto_error_ci": [
+     10.4,
+     16.4
+    ],
+    "errors_caught_pct": 0.0,
+    "junk_accepted_as_class": 7
+   },
+   {
+    "threshold": 0.3,
+    "auto": 480,
+    "auto_pct": 100.0,
+    "review_pct": 0.0,
+    "errors_in_auto": 63,
+    "auto_error_pct": 13.1,
+    "auto_error_ci": [
+     10.4,
+     16.4
+    ],
+    "errors_caught_pct": 0.0,
+    "junk_accepted_as_class": 7
+   },
+   {
+    "threshold": 0.4,
+    "auto": 480,
+    "auto_pct": 100.0,
+    "review_pct": 0.0,
+    "errors_in_auto": 63,
+    "auto_error_pct": 13.1,
+    "auto_error_ci": [
+     10.4,
+     16.4
+    ],
+    "errors_caught_pct": 0.0,
+    "junk_accepted_as_class": 7
+   },
+   {
+    "threshold": 0.5,
+    "auto": 476,
+    "auto_pct": 99.2,
+    "review_pct": 0.8,
+    "errors_in_auto": 62,
+    "auto_error_pct": 13.0,
+    "auto_error_ci": [
+     10.3,
+     16.3
+    ],
+    "errors_caught_pct": 1.6,
+    "junk_accepted_as_class": 7
+   },
+   {
+    "threshold": 0.6,
+    "auto": 460,
+    "auto_pct": 95.8,
+    "review_pct": 4.2,
+    "errors_in_auto": 56,
+    "auto_error_pct": 12.2,
+    "auto_error_ci": [
+     9.5,
+     15.5
+    ],
+    "errors_caught_pct": 11.1,
+    "junk_accepted_as_class": 1
+   },
+   {
+    "threshold": 0.7,
+    "auto": 427,
+    "auto_pct": 89.0,
+    "review_pct": 11.0,
+    "errors_in_auto": 55,
+    "auto_error_pct": 12.9,
+    "auto_error_ci": [
+     10.0,
+     16.4
+    ],
+    "errors_caught_pct": 12.7,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.8,
+    "auto": 379,
+    "auto_pct": 79.0,
+    "review_pct": 21.0,
+    "errors_in_auto": 55,
+    "auto_error_pct": 14.5,
+    "auto_error_ci": [
+     11.3,
+     18.4
+    ],
+    "errors_caught_pct": 12.7,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.9,
+    "auto": 101,
+    "auto_pct": 21.0,
+    "review_pct": 79.0,
+    "errors_in_auto": 4,
+    "auto_error_pct": 4.0,
+    "auto_error_ci": [
+     1.6,
+     9.7
+    ],
+    "errors_caught_pct": 93.7,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.95,
+    "auto": 24,
+    "auto_pct": 5.0,
+    "review_pct": 95.0,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     13.8
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   }
+  ],
+  "tfidf_lr": [
+   {
+    "threshold": 0.0,
+    "auto": 480,
+    "auto_pct": 100.0,
+    "review_pct": 0.0,
+    "errors_in_auto": 23,
+    "auto_error_pct": 4.8,
+    "auto_error_ci": [
+     3.2,
+     7.1
+    ],
+    "errors_caught_pct": 0.0,
+    "junk_accepted_as_class": 1
+   },
+   {
+    "threshold": 0.3,
+    "auto": 464,
+    "auto_pct": 96.7,
+    "review_pct": 3.3,
+    "errors_in_auto": 13,
+    "auto_error_pct": 2.8,
+    "auto_error_ci": [
+     1.6,
+     4.7
+    ],
+    "errors_caught_pct": 43.5,
+    "junk_accepted_as_class": 1
+   },
+   {
+    "threshold": 0.4,
+    "auto": 448,
+    "auto_pct": 93.3,
+    "review_pct": 6.7,
+    "errors_in_auto": 1,
+    "auto_error_pct": 0.2,
+    "auto_error_ci": [
+     0.0,
+     1.3
+    ],
+    "errors_caught_pct": 95.7,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.5,
+    "auto": 441,
+    "auto_pct": 91.9,
+    "review_pct": 8.1,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.6,
+    "auto": 436,
+    "auto_pct": 90.8,
+    "review_pct": 9.2,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.7,
+    "auto": 426,
+    "auto_pct": 88.8,
+    "review_pct": 11.2,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.8,
+    "auto": 413,
+    "auto_pct": 86.0,
+    "review_pct": 14.0,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.9,
+    "auto": 401,
+    "auto_pct": 83.5,
+    "review_pct": 16.5,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.95,
+    "auto": 380,
+    "auto_pct": 79.2,
+    "review_pct": 20.8,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     1.0
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   }
+  ],
+  "naive_bayes": [
+   {
+    "threshold": 0.0,
+    "auto": 480,
+    "auto_pct": 100.0,
+    "review_pct": 0.0,
+    "errors_in_auto": 30,
+    "auto_error_pct": 6.2,
+    "auto_error_ci": [
+     4.4,
+     8.8
+    ],
+    "errors_caught_pct": 0.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.3,
+    "auto": 455,
+    "auto_pct": 94.8,
+    "review_pct": 5.2,
+    "errors_in_auto": 7,
+    "auto_error_pct": 1.5,
+    "auto_error_ci": [
+     0.7,
+     3.1
+    ],
+    "errors_caught_pct": 76.7,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.4,
+    "auto": 451,
+    "auto_pct": 94.0,
+    "review_pct": 6.0,
+    "errors_in_auto": 5,
+    "auto_error_pct": 1.1,
+    "auto_error_ci": [
+     0.5,
+     2.6
+    ],
+    "errors_caught_pct": 83.3,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.5,
+    "auto": 449,
+    "auto_pct": 93.5,
+    "review_pct": 6.5,
+    "errors_in_auto": 3,
+    "auto_error_pct": 0.7,
+    "auto_error_ci": [
+     0.2,
+     1.9
+    ],
+    "errors_caught_pct": 90.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.6,
+    "auto": 449,
+    "auto_pct": 93.5,
+    "review_pct": 6.5,
+    "errors_in_auto": 3,
+    "auto_error_pct": 0.7,
+    "auto_error_ci": [
+     0.2,
+     1.9
+    ],
+    "errors_caught_pct": 90.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.7,
+    "auto": 447,
+    "auto_pct": 93.1,
+    "review_pct": 6.9,
+    "errors_in_auto": 1,
+    "auto_error_pct": 0.2,
+    "auto_error_ci": [
+     0.0,
+     1.3
+    ],
+    "errors_caught_pct": 96.7,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.8,
+    "auto": 444,
+    "auto_pct": 92.5,
+    "review_pct": 7.5,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.9,
+    "auto": 442,
+    "auto_pct": 92.1,
+    "review_pct": 7.9,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   },
+   {
+    "threshold": 0.95,
+    "auto": 441,
+    "auto_pct": 91.9,
+    "review_pct": 8.1,
+    "errors_in_auto": 0,
+    "auto_error_pct": 0.0,
+    "auto_error_ci": [
+     0.0,
+     0.9
+    ],
+    "errors_caught_pct": 100.0,
+    "junk_accepted_as_class": 0
+   }
+  ]
+ },
+ "calibration": {
+  "rules": [
+   {
+    "bin": "0.0-0.3",
+    "n": 0,
+    "acc": null
+   },
+   {
+    "bin": "0.3-0.5",
+    "n": 4,
+    "acc": 75.0
+   },
+   {
+    "bin": "0.5-0.7",
+    "n": 49,
+    "acc": 85.7
+   },
+   {
+    "bin": "0.7-0.9",
+    "n": 326,
+    "acc": 84.4
+   },
+   {
+    "bin": "0.9-1.0",
+    "n": 101,
+    "acc": 96.0
+   }
+  ],
+  "tfidf_lr": [
+   {
+    "bin": "0.0-0.3",
+    "n": 16,
+    "acc": 37.5
+   },
+   {
+    "bin": "0.3-0.5",
+    "n": 23,
+    "acc": 43.5
+   },
+   {
+    "bin": "0.5-0.7",
+    "n": 15,
+    "acc": 100.0
+   },
+   {
+    "bin": "0.7-0.9",
+    "n": 25,
+    "acc": 100.0
+   },
+   {
+    "bin": "0.9-1.0",
+    "n": 401,
+    "acc": 100.0
+   }
+  ],
+  "naive_bayes": [
+   {
+    "bin": "0.0-0.3",
+    "n": 25,
+    "acc": 8.0
+   },
+   {
+    "bin": "0.3-0.5",
+    "n": 6,
+    "acc": 33.3
+   },
+   {
+    "bin": "0.5-0.7",
+    "n": 2,
+    "acc": 0.0
+   },
+   {
+    "bin": "0.7-0.9",
+    "n": 5,
+    "acc": 80.0
+   },
+   {
+    "bin": "0.9-1.0",
+    "n": 442,
+    "acc": 100.0
+   }
+  ]
+ },
+ "lr_tier_at": {
+  "0.7": {
+   "clean": {
+    "auto_pct": 100.0,
+    "auto_errors": 0,
+    "auto": 120
+   },
+   "low": {
+    "auto_pct": 76.7,
+    "auto_errors": 0,
+    "auto": 92
+   },
+   "noise": {
+    "auto_pct": 80.0,
+    "auto_errors": 0,
+    "auto": 96
+   },
+   "skew": {
+    "auto_pct": 98.3,
+    "auto_errors": 0,
+    "auto": 118
+   }
+  },
+  "0.9": {
+   "clean": {
+    "auto_pct": 100.0,
+    "auto_errors": 0,
+    "auto": 120
+   },
+   "low": {
+    "auto_pct": 56.7,
+    "auto_errors": 0,
+    "auto": 68
+   },
+   "noise": {
+    "auto_pct": 79.2,
+    "auto_errors": 0,
+    "auto": 95
+   },
+   "skew": {
+    "auto_pct": 98.3,
+    "auto_errors": 0,
+    "auto": 118
+   }
+  }
+ },
+ "learning_curve": {
+  "ks": [
+   2,
+   5,
+   10,
+   20,
+   40
+  ],
+  "reps": 3,
+  "tfidf_lr": {
+   "2": {
+    "acc": 83.1,
+    "worst_class_recall": 48.3,
+    "sd": 5.9
+   },
+   "5": {
+    "acc": 87.4,
+    "worst_class_recall": 59.4,
+    "sd": 3.0
+   },
+   "10": {
+    "acc": 91.3,
+    "worst_class_recall": 73.9,
+    "sd": 2.1
+   },
+   "20": {
+    "acc": 93.6,
+    "worst_class_recall": 80.0,
+    "sd": 1.6
+   },
+   "40": {
+    "acc": 94.9,
+    "worst_class_recall": 83.3,
+    "sd": 1.5
+   }
+  },
+  "naive_bayes": {
+   "2": {
+    "acc": 83.5,
+    "worst_class_recall": 45.6,
+    "sd": 4.7
+   },
+   "5": {
+    "acc": 87.5,
+    "worst_class_recall": 62.8,
+    "sd": 2.8
+   },
+   "10": {
+    "acc": 90.3,
+    "worst_class_recall": 70.6,
+    "sd": 1.4
+   },
+   "20": {
+    "acc": 92.3,
+    "worst_class_recall": 76.7,
+    "sd": 1.2
+   },
+   "40": {
+    "acc": 93.7,
+    "worst_class_recall": 79.4,
+    "sd": 1.4
+   }
+  }
+ },
+ "unseen_template": {
+  "tfidf_lr": {
+   "0": {
+    "acc": 85.0,
+    "n": 160
+   },
+   "1": {
+    "acc": 88.1,
+    "n": 160
+   },
+   "2": {
+    "acc": 78.1,
+    "n": 160
+   }
+  },
+  "naive_bayes": {
+   "0": {
+    "acc": 88.8,
+    "n": 160
+   },
+   "1": {
+    "acc": 87.5,
+    "n": 160
+   },
+   "2": {
+    "acc": 78.8,
+    "n": 160
+   }
+  },
+  "seen_same_size": {
+   "tfidf_lr_acc": 96.2,
+   "n_test": 160,
+   "n_train": 320
+  }
+ },
+ "packet": {
+  "page_acc": 95.2,
+  "len": 10,
+  "independent_formula": 61.2,
+  "mixed_tier_packets": 60.8,
+  "same_tier_packets": 68.2,
+  "draws": 20000,
+  "same_tier_independent_formula": 68.3
+ },
+ "few_words": {
+  "min_words": 10,
+  "n_pages": 38,
+  "rules": {
+   "errors_total": 63,
+   "errors_on_few_word_pages": 32,
+   "acc_on_few_word_pages": 15.8,
+   "errors_left_after_review_of_them": 31
+  },
+  "tfidf_lr": {
+   "errors_total": 23,
+   "errors_on_few_word_pages": 20,
+   "acc_on_few_word_pages": 47.4,
+   "errors_left_after_review_of_them": 3
+  },
+  "naive_bayes": {
+   "errors_total": 30,
+   "errors_on_few_word_pages": 28,
+   "acc_on_few_word_pages": 26.3,
+   "errors_left_after_review_of_them": 2
+  }
+ },
+ "ocr_seconds_per_page": {
+  "mean": 0.83,
+  "by_tier": {
+   "clean": 0.46,
+   "low": 0.24,
+   "noise": 2.14,
+   "skew": 0.46
+  }
+ },
+ "ocr_mean_conf": {
+  "clean": 95.4,
+  "low": 55.6,
+  "noise": 67.3,
+  "skew": 93.5
+ }
+}

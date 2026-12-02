@@ -127,6 +127,9 @@ export const blog26: BlogPost = {
     <p>If you process 100K+ per month: classification is non-negotiable. Build or buy, but you need it. Without it, your downstream accuracy will plateau no matter how good your OCR engine is. (<a href="/author/nupura-ughade">I write about pipeline architecture decisions often.</a>)</p>
 
     <p>Classification matters most at volume, when thousands of mixed files arrive together. See <a href="/resources/blogs/bulk-and-high-volume-ocr-processing">bulk OCR processing</a> for the throughput math, retries and review routing.</p>
+
+    <p>To measure how well a classifier does on your own pages, see <a href="/resources/blogs/document-classification-accuracy-test">how to test document classification accuracy</a>, which includes a script, a confidence threshold sweep and a learning curve.</p>
+
   `,
   image: "/images/intelligent-document-processing.png",
   featuredImage: "/images/intelligent-document-processing.png",

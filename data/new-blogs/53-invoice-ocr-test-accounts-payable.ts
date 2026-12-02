@@ -856,6 +856,8 @@ if __name__ == "__main__":
 <p>Pricing starts from $0.02 per page, with volume discounts above 100,000 pages a month. Classification and tables are included. Access starts with a demo, then a free 30 day trial for qualified lenders. DocsAPI is built mainly for lending and fintech document flows, so check that it fits an accounts payable workload before you test it. Our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR</a> guide covers what AP teams usually need.</p>
 </div>
 
+<p>The same scoring approach applied to document type classification is in <a href="/resources/blogs/document-classification-accuracy-test">how to test document classification accuracy</a>.</p>
+
   `,
   image: "/images/invoice-processing.png",
   featuredImage: "/images/invoice-processing.png",
