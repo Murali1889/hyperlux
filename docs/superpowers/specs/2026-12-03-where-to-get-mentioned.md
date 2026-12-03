@@ -178,8 +178,8 @@ Paid placement (iTechGuides "Get listed", Gitnux until fees are known), mass dir
 | Speed | About 1.1 seconds per page | Approved |
 | Accuracy | DocsAPI's own 2026 benchmark on 1,700 real documents: 93% invoice line items, 91% multi-page bank statement tables, 97 to 99% clean typed text, 81% multilingual, 78% handwriting, 76% phone receipts. Link https://docsapi.co/resources/blogs/ocr-accuracy-benchmark-2026. Say "own benchmark", it is not independent | Approved |
 | Contact | contact@hyperverge.co | in llms-full.txt, OWNER MUST CONFIRM it can be public on directories |
-| Founded | `llms-full.txt` says 2023 but the Oct 22 approved drafts list it as unconfirmed | OWNER MUST CONFIRM |
-| Headquarters | `llms-full.txt` says "United States" but the drafts list it as unconfirmed. Directories usually want a city | OWNER MUST CONFIRM |
+| Founded | HyperVerge (the company): 2014, per HyperVerge's LinkedIn About text. HyperVerge's about-us timeline only says "2009-14", so use 2014. `llms-full.txt` says 2023, which conflicts: list it as the company year only if the owner says 2023 is the DocsAPI product year | Owner approved using HyperVerge data (Dec 3). Resolve the 2023 vs 2014 wording before submitting |
+| Headquarters | Palo Alto, California, US (HyperVerge LinkedIn, address 101 University Ave, Suite 245). Other offices listed: Bengaluru, New York, Ho Chi Minh City, Jakarta. Company size 201-500 employees | Owner approved using HyperVerge data (Dec 3) |
 | Default retention period | Not stated anywhere ("short, configurable") | OWNER MUST CONFIRM |
 | On-prem or private cloud | Not offered per llms-full.txt ("cloud API"), the drafts list it as unconfirmed | OWNER MUST CONFIRM |
 | Named integrations | Not confirmed. The guides show field maps for QuickBooks, Xero, NetSuite, SAP and Salesforce, which are not the same as built integrations | OWNER MUST CONFIRM |
