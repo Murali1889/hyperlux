@@ -182,6 +182,7 @@ export const blog53: BlogPost = {
   </tbody>
 </table>
 <p>With no confidence rule, 162 invoices went straight through and 18 were leaks. At 75, only 117 went through, and the leaks fell from 18 to 12. The rule bought 6 fewer leaks at the price of 44 needless stops. Tesseract's confidence is a weak signal here. To remove the last leaks the threshold would have to stop most correct invoices too: at 90 there are 5 leaks and 79 needless stops. A threshold has to be set on your own data for your own engine, and the cost model below says what each kind of error is worth.</p>
+<p>The score itself is measured by field type and quality tier in <a href="/resources/blogs/ocr-confidence-score-accuracy">OCR confidence scores: how reliable are they</a>.</p>
 <p>What leaks now? In the preprocessed run, 9 of the 12 leaks were a misread vendor name, such as a capital I read as a lowercase l, and nothing in the rule set compares the vendor against a vendor master. That is a rule you would have in a real AP system, and the first lesson of the leak count is to ask which rule would have caught each leak.</p>
 
 <h2>Does the pipeline catch the invoices that should be stopped?</h2>

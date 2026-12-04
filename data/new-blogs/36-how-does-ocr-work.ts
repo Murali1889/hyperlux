@@ -243,6 +243,8 @@ local_bw = cv2.adaptiveThreshold(
 
     <p>Where you draw the line should come from your own data, not ours. Run 200 real documents, compare against the correct values, and count errors per confidence band. <a href="/resources/blogs/how-to-measure-ocr-accuracy">How to measure OCR accuracy</a> has the script, and <a href="/resources/blogs/understanding-ocr-accuracy-metrics-challenges-and-improvement-strategies">OCR accuracy metrics and improvement strategies</a> explains why 99 percent per character can still mean wrong fields. Other engines calibrate their scores differently, so repeat the exercise for any engine you evaluate.</p>
 
+    <p>A follow-up test splits this by field type and scan quality and draws the full review cost curve: <a href="/resources/blogs/ocr-confidence-score-accuracy">OCR confidence scores: how reliable are they</a>.</p>
+
     <h2>Step 6, output: three forms, three uses</h2>
 
     <ul>

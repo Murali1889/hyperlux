@@ -153,6 +153,7 @@ export const blog39: BlogPost = {
       <li><strong>Send it to a person.</strong> For high-value IDs with no rule, a human check on every one may cost less than a wrong one. Our <a href="/resources/blogs/bulk-and-high-volume-ocr-processing">bulk processing guide</a> works through what review time costs at volume.</li>
     </ul>
     <p>Confidence scores are a poor substitute for any of these. In the test behind <a href="/resources/blogs/how-does-ocr-work">our OCR guide</a>, 14% of word errors still carried a score of 95 or above, so a score alone cannot decide which fields to check.</p>
+    <p>We later measured this by field type, scan quality and review cutoff in <a href="/resources/blogs/ocr-confidence-score-accuracy">OCR confidence scores: how reliable are they</a>.</p>
 
     <h2>What is the workflow, and can I run it?</h2>
     <p>Read the field once, validate it, retry with changed settings only when validation fails, and route what is still failing to a person. This script does that for the IBAN case. It needs Tesseract, OpenCV and a cropped single-line image. We ran it on the 300 poor IBAN images and it produced the 277 right, 23 flagged and 0 wrong shown above.</p>
