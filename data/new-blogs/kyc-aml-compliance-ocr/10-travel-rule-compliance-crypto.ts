@@ -34,7 +34,7 @@ export const blogKa10: BlogPost = {
       </tbody>
     </table>
 
-    <p>A straightforward $500 transfer between two US-based, domestically regulated VASPs falls entirely outside any Travel Rule obligation whatsoever, sitting comfortably below the $3,000 floor that applies domestically. The identical $500 transfer, if either counterparty is covered under the EU's zero-threshold regime, carries a full Travel Rule obligation regardless of the amount. A pipeline built around a single, universal dollar threshold will apply the wrong rule to a meaningful share of cross-border transactions, since the correct threshold depends on which specific jurisdictions govern each side of the transfer, not a single number applied everywhere.</p>
+    <p>A straightforward $500 transfer between two US-based, domestically regulated VASPs falls entirely outside any Travel Rule obligation whatsoever, sitting comfortably below the $3,000 floor that applies domestically. The identical $500 transfer, if either counterparty is covered under the EU's zero-threshold regime, carries a full Travel Rule obligation regardless of the amount. A pipeline built around a single, universal dollar threshold will apply the wrong rule to a meaningful share of cross-border transactions, since the correct threshold depends on which specific jurisdictions govern each side of the transfer, not a single number applied everywhere. When a foreign partner has already done the customer checks, the question of relying on them is the subject of <a href="/resources/blogs/cross-border-kyc-compliance">cross-border KYC compliance</a>.</p>
 
     <h2>The VASP discovery problem: the harder question underneath the threshold</h2>
 

@@ -27,7 +27,7 @@ export const blog01: BlogPost = {
 
     <h2>Method 1: Google Drive, free, for short files</h2>
 
-    <p>Google documents the steps on its <a href="https://support.google.com/drive/answer/176692" rel="nofollow noopener" target="_blank">convert PDFs and images to text help page</a>.</p>
+    <p>Google documents the steps on its <a href="https://support.google.com/drive/answer/176692" rel="nofollow noopener" target="_blank">convert PDFs and images to text help page</a>. If you would rather try other browser tools first, we <a href="/resources/blogs/free-online-ocr-tools">ran 11 free online OCR tools on the same scanned document</a> and two held up.</p>
 
     <ol>
       <li>Upload the PDF to Google Drive.</li>

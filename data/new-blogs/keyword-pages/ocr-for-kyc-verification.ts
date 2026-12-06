@@ -19,7 +19,7 @@ export const post: BlogPost = {
 
     <p>They run each document through a fixed sequence of checks and send anything unusual to a person. The sequence is: confirm the image is usable, read the fields with OCR, test the values with math and rules, compare them with the application and other documents, match the face, screen the name, and log every result.</p>
 
-    <p>OCR for KYC verification is step two of that sequence. The Financial Action Task Force (FATF), the international anti-money laundering standard setter, lists similar actions as examples of identity proofing in its 2020 digital identity guidance: collect the evidence, validate that the document is authentic and its data accurate, de-duplicate, and verify the person with facial recognition and liveness detection.</p>
+    <p>OCR for KYC verification is step two of that sequence. The Financial Action Task Force (FATF), the international anti-money laundering standard setter, lists similar actions as examples of identity proofing in its 2020 digital identity guidance: collect the evidence, validate that the document is authentic and its data accurate, de-duplicate, and verify the person with facial recognition and liveness detection. If the identity check was done by another institution, possibly abroad, whether you can rely on it is a separate legal question, covered in <a href="/resources/blogs/cross-border-kyc-compliance">cross-border KYC reliance under FATF Recommendation 17</a>.</p>
 
     <p>The rule to hold onto: OCR (optical character recognition) reads the document, and verification is everything you do with what it read. That verification is the core of KYC, or know your customer. When a vendor says its OCR verifies IDs, ask which checks it runs and what each misses.</p>
 

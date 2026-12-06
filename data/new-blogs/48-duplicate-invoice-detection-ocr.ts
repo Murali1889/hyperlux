@@ -116,7 +116,7 @@ def is_duplicate(new, old, rule):
 
 <h2>What should you do about duplicate invoices?</h2>
 <p>Start with three steps that cost almost nothing. Normalize the number and the total before any comparison. Fold the letters that OCR confuses with digits. Hold on an exact match of the folded number and the total, and compare against the whole history for that vendor. Then, if you want a fuzzy rule as a second net, calibrate it: run a month of known good invoices through it, count the false alerts for each number length, and set the threshold above the point where good invoices start to flag. See also our posts on <a href="/resources/blogs/data-normalization-extracted-documents">normalizing extracted data</a> and on <a href="/resources/blogs/document-fraud-detection-api">document fraud detection</a>.</p>
-<p>DocsAPI returns invoice fields such as the vendor, the invoice number and the total as structured data, and flags low-confidence fields for review, so a check like the one above can run on its output. Pricing starts at $0.02 per page, and qualified lenders can start with a demo and a free 30-day trial.</p>
+<p>DocsAPI returns invoice fields such as the vendor, the invoice number and the total as structured data, and flags low-confidence fields for review, so a check like the one above can run on its output. Pricing starts at $0.02 per page, and qualified lenders can start with a demo and a free 30-day trial. For the wider invoice workflow, see the <a href="/use-cases/invoice-processing">invoice processing use case</a>.</p>
   `,
   image: "/images/ocr-process.png",
   featuredImage: "/images/ocr-process.png",

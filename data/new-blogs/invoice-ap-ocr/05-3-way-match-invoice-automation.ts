@@ -21,7 +21,7 @@ export const blogAp05: BlogPost = {
 
     <p>Oracle's Payables documentation sets out the same ladder. A 2-way match checks that quantity billed is not above quantity ordered and invoice price is not above PO price. A 3-way match adds that quantity billed is not above quantity received. A 4-way match adds quantity accepted after inspection. <a href="https://docs.oracle.com/cd/A60725_05/html/comnls/us/ap/point04.htm" target="_blank" rel="nofollow noopener">Oracle Payables: 2-, 3- and 4-way matching</a></p>
 
-    <p>Note what is not compared. Quantity comes from the receipt, and price comes from the PO. A common description says all three documents must agree on quantity, price and total, but the systems above split the work this way. The invoice is the only document that has to be read from a scan or a PDF of unknown quality, so it is where reading errors enter.</p>
+    <p>Note what is not compared. Quantity comes from the receipt, and price comes from the PO. A common description says all three documents must agree on quantity, price and total, but the systems above split the work this way. The invoice is the only document that has to be read from a scan or a PDF of unknown quality, so it is where reading errors enter. When one PO ships in several lots, each invoice has to be checked against what has already been billed, which <a href="/resources/blogs/partial-shipment-invoice-matching">partial shipment invoice matching</a> works through with an example.</p>
 
     <h2>How tolerances decide what becomes an exception</h2>
 

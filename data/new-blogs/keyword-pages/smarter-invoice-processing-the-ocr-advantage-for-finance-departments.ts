@@ -200,7 +200,7 @@ out_deg.txt | line rows read: 2 | ['lines sum to 416.70, subtotal says 431.70']<
       <li><strong>You have a paper backlog:</strong> follow the checklist above, and archive paid invoices as searchable PDFs instead of extracting every line.</li>
       <li><strong>Your problem is expense receipts:</strong> trial receipt capture on real phone photos from your staff, in your languages.</li>
       <li><strong>Customers email you purchase orders:</strong> extract the must-have fields (PO number, item codes, quantities, dates), build the code mapping, and route anything unmapped to a person.</li>
-      <li><strong>You are building your own pipeline:</strong> weigh <a href="/resources/blogs/build-vs-buy-invoice-ocr">build vs buy</a>, and measure on your own documents first. To try our API on invoices (disclosure: DocsAPI is our product), see the <a href="/use-cases/invoice-processing">invoice processing use case</a>.</li>
+      <li><strong>You are building your own pipeline:</strong> weigh <a href="/resources/blogs/build-vs-buy-invoice-ocr">build vs buy</a>, and measure on your own documents first. To try our API on invoices (disclosure: DocsAPI is our product), see the <a href="/use-cases/invoice-processing">invoice processing use case</a>. It starts from <a href="/pricing">$0.02 per page</a>, with classification and tables included.</li>
     </ul>
 
     <h2>Sources and how we checked this</h2>

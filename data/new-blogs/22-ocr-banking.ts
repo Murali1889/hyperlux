@@ -19,7 +19,7 @@ export const blog22: BlogPost = {
     <h2>What "OCR Technology in Banking" Actually Means</h2>
     <p>OCR (Optical Character Recognition) in banking is the use of software to read pictures of documents, bank statements, deposit slips, loan applications, KYC IDs, wire instructions, mortgage packets, and turn them into structured data your core banking or BSA system can use. The friendly description: a tireless junior employee who types extracted data into your systems for a small per-page cost and never gets bored.</p>
     <p>The unfriendly reality: banking is a regulated industry with audit trails, customer privacy obligations, and consequences for errors that other industries do not face. OCR that works for a marketing agency may not survive an OCC examination. This is the gap most vendor pitches paper over.</p>
-    <p>For a foundational explanation of OCR itself, our <a href="/resources/blogs/optical-character-reader-2026">optical character reader 2026 piece</a> is the simpler starting point. Come back here when you need the banking-specific lens.</p>
+    <p>For a foundational explanation of OCR itself, our <a href="/resources/blogs/optical-character-reader-2026">optical character reader 2026 piece</a> is the simpler starting point. Come back here when you need the banking-specific lens. For the same questions across lending, accounting and audit, <a href="/resources/blogs/ocr-finance">OCR in finance</a> covers document types, accuracy and cost.</p>
 
     <h2>The Five Banking Workflows OCR Actually Helps</h2>
 

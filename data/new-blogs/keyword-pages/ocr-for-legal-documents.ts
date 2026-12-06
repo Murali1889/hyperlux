@@ -96,6 +96,8 @@ export const post: BlogPost = {
       <li><a href="/resources/blogs/nda-clause-extraction">NDAs</a>: a residuals clause plus an independent-development carve-out can leave little protection.</li>
     </ul>
 
+    <p>Corporate paperwork has its own version of this problem: a cap table is built from board consents and stock purchase agreements, and <a href="/resources/blogs/cap-table-document-automation">cap table document automation</a> covers how it falls out of step with them.</p>
+
     <h3>OCR for court documents and transcripts</h3>
 
     <p>OCR for court documents has three trouble spots. First, filing rules: the Second Circuit says <a href="https://www.ca2.uscourts.gov/clerk/case_filing/electronic_filing/how_to_use_cmecf/text_searchable_pdfs.html">all PDFs submitted to the court must be text-searchable</a>, so scanned exhibits filed there need OCR first. Our <a href="/resources/blogs/court-docket-ocr">court docket OCR post</a> adds that a paperless order has no PDF, so a pipeline that only reacts to new PDFs never sees it.</p>

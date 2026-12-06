@@ -55,7 +55,7 @@ export const blog04: BlogPost = {
         <tr><td>Complex layouts</td><td>Layout-aware OCR (DocsAPI, Textract)</td><td>$0.02-$0.05 per page</td></tr>
       </tbody>
     </table>
-    <p>The realistic answer for most production teams: keep Tesseract for the easy documents and route the hard ones to a paid API. The split depends on your documents, so measure it on a sample. Hybrid is cheaper than running everything through a paid API and more reliable than running everything through Tesseract. Our <a href="/resources/blogs/paddleocr-vs-tesseract-vs-docsapi">PaddleOCR vs Tesseract vs DocsAPI</a> piece goes deeper on the open-source side.</p>
+    <p>The realistic answer for most production teams: keep Tesseract for the easy documents and route the hard ones to a paid API. The split depends on your documents, so measure it on a sample. Hybrid is cheaper than running everything through a paid API and more reliable than running everything through Tesseract. Our <a href="/resources/blogs/paddleocr-vs-tesseract-vs-docsapi">PaddleOCR vs Tesseract vs DocsAPI</a> piece goes deeper on the open-source side. If the tool you are replacing is desktop FineReader, <a href="/resources/blogs/abbyy-finereader-alternative">free and paid ABBYY FineReader alternatives</a> sorts the options by ABBYY product.</p>
 
     <h2>The Pre-Processing That Recovers Most Tesseract Failures</h2>
     <p>Before you give up on Tesseract, try these five steps in order. Each takes minutes to add and recovers measurable accuracy:</p>

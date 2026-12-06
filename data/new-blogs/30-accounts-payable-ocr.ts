@@ -50,7 +50,7 @@ export const blog30: BlogPost = {
         <tr><td>1. Duplicate</td><td>The same invoice paid twice, often after a resend</td><td>Look up vendor plus invoice number (normalized: no spaces, prefixes or leading zeros) and amount. See <a href="/resources/blogs/duplicate-invoice-detection">duplicate invoice detection</a>.</td></tr>
         <tr><td>2. Math</td><td>Misread digits, dropped lines</td><td>Line amounts plus tax plus shipping minus discounts must equal the total, within a small rounding tolerance</td></tr>
         <tr><td>3. Vendor</td><td>Wrong vendor, fake vendor, changed bank details</td><td>Match to a vendor ID, never a name string; flag new vendors and any change in remittance details. See <a href="/resources/blogs/invoice-fraud-detection">invoice fraud detection</a>.</td></tr>
-        <tr><td>4. Purchase order</td><td>Paying for goods not ordered or not received</td><td>2-way match: invoice against PO (price, quantity). 3-way match: also against the goods receipt. See <a href="/resources/blogs/3-way-match-invoice-automation">3-way match automation</a>.</td></tr>
+        <tr><td>4. Purchase order</td><td>Paying for goods not ordered or not received</td><td>2-way match: invoice against PO (price, quantity). 3-way match: also against the goods receipt. See <a href="/resources/blogs/3-way-match-invoice-automation">3-way match automation</a>, and <a href="/resources/blogs/partial-shipment-invoice-matching">matching split deliveries against one PO</a> when a PO ships in lots.</td></tr>
         <tr><td>5. Dates and terms</td><td>Late fees, missed early-payment discounts</td><td>Recompute the due date from the invoice date and terms (for example net 30); see <a href="/resources/blogs/early-payment-discount-capture">early payment discount capture</a></td></tr>
         <tr><td>6. Currency and tax</td><td>Wrong currency booked, wrong tax</td><td>Require a currency code; compare the tax rate with the vendor's usual rate. See <a href="/resources/blogs/multi-currency-invoice-ocr">multi-currency invoice OCR</a>.</td></tr>
         <tr><td>7. Confidence</td><td>Fields the engine was unsure about</td><td>Send any field below your threshold to review, even if the math passes</td></tr>
@@ -78,6 +78,8 @@ export const blog30: BlogPost = {
       <li><strong>OCR:</strong> 3,000 x 2 pages x $0.02 = $120. Review: 900 invoices x 3 minutes = 2,700 minutes = 45 hours, and 45 x $40 = $1,800. Total <strong>$1,920 a month</strong>.</li>
       <li><strong>Difference:</strong> $10,000 minus $1,920 = <strong>$8,080 a month</strong>, and 205 hours freed for exceptions, vendor questions and close.</li>
     </ul>
+
+    <p>For what those hours look like at the desk, see <a href="/resources/blogs/ap-clerk-day-before-after-ocr">one AP clerk's day, hour by hour</a>.</p>
     <p>Two things move this number most: the review share (30% in the example; Ardent reports an average exception rate of 18.4% across AP teams) and whether you pay a subscription or implementation fee on top. Our <a href="/resources/blogs/invoice-ocr-cfo-business-case">invoice OCR business case guide</a> covers how to present this to finance leadership, and our <a href="/resources/blogs/build-vs-buy-invoice-ocr">build vs buy guide</a> covers the engineering cost if you assemble it yourself.</p>
 
     <h2>How accurate is OCR for accounts payable?</h2>

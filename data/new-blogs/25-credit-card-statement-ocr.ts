@@ -17,7 +17,7 @@ export const blog25: BlogPost = {
 
     <h2>What does credit card statement OCR extract?</h2>
 
-    <p>It reads a card statement, as a PDF or a photo, and returns structured data: statement period, cardholder, account number, transactions, totals, fees, interest and due date. The output is JSON or CSV for an accounting tool, an expense system or an underwriting model.</p>
+    <p>It reads a card statement, as a PDF or a photo, and returns structured data: statement period, cardholder, account number, transactions, totals, fees, interest and due date. The output is JSON or CSV for an accounting tool, an expense system or an underwriting model. For the accounting side, <a href="/resources/blogs/ocr-accounting">OCR for accounting</a> covers which documents to automate first.</p>
 
     <p>US card statements carry a predictable set of items. Regulation Z, the rule behind them, requires a periodic statement to show the previous balance, each transaction and credit, interest charged and fees with their totals, the closing date and new balance, and the payment due date. You can read the list in <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/7/" rel="nofollow noopener" target="_blank">12 CFR 1026.7</a> at the CFPB. Layouts differ by issuer, but these items are always somewhere on the page.</p>
 

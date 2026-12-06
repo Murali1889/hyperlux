@@ -28,7 +28,7 @@ export const post: BlogPost = {
         <tr><td>Routing</td><td>Sends structured results to your loan origination system or CRM</td><td>Approvals, pricing and funding</td></tr>
       </tbody>
     </table>
-    <p>For the document-level detail, see our guides to <a href="/resources/blogs/ocr-bank-statement-technology-revolutionizing-financial-data-processing">bank statement OCR</a>, <a href="/resources/blogs/nsf-overdraft-detection-ocr">NSF and overdraft detection</a>, <a href="/resources/blogs/bank-statement-fraud-detection">bank statement fraud detection</a> and <a href="/resources/blogs/kyb-verification">KYB verification</a>.</p>
+    <p>For the document-level detail, see our guides to <a href="/resources/blogs/ocr-bank-statement-technology-revolutionizing-financial-data-processing">bank statement OCR</a>, <a href="/resources/blogs/nsf-overdraft-detection-ocr">NSF and overdraft detection</a>, <a href="/resources/blogs/bank-statement-fraud-detection">bank statement fraud detection</a>, <a href="/resources/blogs/detect-edited-bank-statement-pdf">how to detect an edited bank statement PDF</a> and <a href="/resources/blogs/kyb-verification">KYB verification</a>.</p>
 
     <h2>Which kind of SMB lending automation tool do you need?</h2>
     <p>The best SMB lending automation for document processing is the one that matches who will own the workflow. An underwriting platform suits lenders who want the vendor to run analysis and fraud checks with little engineering. A configurable document AI tool suits operations teams who want to set up their own document types and checks. A document API suits teams with developers who want full control of the workflow and pay per page.</p>

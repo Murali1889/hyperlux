@@ -52,7 +52,7 @@ export const blog15: BlogPost = {
     <p>For large or unusual transactions: what does the customer say the money came from, such as salary, sale proceeds, a gift or business income? This field often decides whether an alert becomes a report.</p>
 
     <h3>7. Risk indicators</h3>
-    <p>Record any flag that triggered extra review: a cross-border transfer, a high-risk jurisdiction, a politically exposed person match or an amount over your threshold. The audit trail should show why a document got special handling.</p>
+    <p>Record any flag that triggered extra review: a cross-border transfer, a high-risk jurisdiction, a politically exposed person match or an amount over your threshold. The audit trail should show why a document got special handling. If a partner in another country did the checks, <a href="/resources/blogs/cross-border-kyc-compliance">relying on a partner's due diligence</a> is not the same as outsourcing it.</p>
 
     <h2>Which record gaps show up first?</h2>
     <p>These are the gaps a mock audit of your own files is most likely to turn up. Treat them as a self-check list, not as a report of what any regulator found.</p>

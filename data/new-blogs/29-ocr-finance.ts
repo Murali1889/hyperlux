@@ -133,7 +133,7 @@ export const blog29: BlogPost = {
       <li>Tens of thousands a month and up: an OCR API for extraction, with your own validation rules and exception queue, since you control the logic that makes the data trustworthy.</li>
     </ul>
 
-    <p>Whatever the size, trial two or three options on 20 or so of your own documents, including the ugly ones. DocsAPI was built by HyperVerge as a document intelligence API for SMB lending and fintech, and processes about 4 million pages a month. Access starts with a demo, then a free 30-day trial for qualified lenders. For wider context, read the <a href="/resources/blogs/transforming-financial-services-the-complete-guide-to-document-automation">financial services document automation guide</a>, and for receipt testing see <a href="/resources/blogs/ocr-apis-the-secret-weapon-smart-finance-teams-are-using-right-now">OCR API for receipts</a>.</p>
+    <p>Whatever the size, trial two or three options on 20 or so of your own documents, including the ugly ones. DocsAPI was built by HyperVerge as a document intelligence API for SMB lending and fintech, and processes about 4 million pages a month. Access starts with <a href="/book-demo">a demo</a>, then a free 30-day trial for qualified lenders. For wider context, read the <a href="/resources/blogs/transforming-financial-services-the-complete-guide-to-document-automation">financial services document automation guide</a>, and for receipt testing see <a href="/resources/blogs/ocr-apis-the-secret-weapon-smart-finance-teams-are-using-right-now">OCR API for receipts</a>.</p>
   `,
   image: "/images/revolutionizing-finance.png",
   featuredImage: "/images/revolutionizing-finance.png",

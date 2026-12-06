@@ -124,7 +124,7 @@ export const blog19: BlogPost = {
     <p>Check your ABBYY contract's renewal date before you start, so the parallel run ends before the next term begins.</p>
 
     <h2>Where DocsAPI fits</h2>
-    <p>Disclosure: DocsAPI is our product and an ABBYY competitor for one use case. It is a cloud API that classifies documents such as bank statements, invoices, pay stubs and IDs and returns structured fields as JSON, including transaction tables joined across pages. It is a fit if you used FlexiCapture or FineReader Engine for financial or lending documents and can use a cloud service. It is not a replacement for desktop FineReader, PDF editing, air-gapped deployments or broad-language archives. For those, use the options above. For large enterprise scanning programs, see our <a href="/resources/blogs/enterprise-document-ocr">enterprise document OCR guide</a>.</p>
+    <p>Disclosure: DocsAPI is our product and an ABBYY competitor for one use case. It is a cloud API that classifies documents such as bank statements, invoices, pay stubs and IDs and returns structured fields as JSON, including transaction tables joined across pages. It is a fit if you used FlexiCapture or FineReader Engine for financial or lending documents and can use a cloud service. It starts from $0.02 per page, with volume discounts above 100,000 pages a month, and access begins with <a href="/book-demo">a demo</a>, then a free 30-day trial for qualified lenders. It is not a replacement for desktop FineReader, PDF editing, air-gapped deployments or broad-language archives. For those, use the options above. For large enterprise scanning programs, see our <a href="/resources/blogs/enterprise-document-ocr">enterprise document OCR guide</a>.</p>
 
     <h2>What to do next</h2>
     <ul>

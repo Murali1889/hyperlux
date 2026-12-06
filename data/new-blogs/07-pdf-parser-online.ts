@@ -65,7 +65,7 @@ export const blog07: BlogPost = {
     <p>Decent on simple tables, struggles on borderless and merged-cell tables. Layout preservation is the best in class. Expensive after the free trial. Best for one-off small jobs.</p>
 
     <h3>SmallPDF, ILovePDF, and the Aggregator Sites</h3>
-    <p>These mostly export the PDF as Word or Excel. The exports usually scramble tables in the same naive top-to-bottom way I described above. Fine for paragraphs. Bad for any document where columns matter.</p>
+    <p>These mostly export the PDF as Word or Excel. The exports usually scramble tables in the same naive top-to-bottom way I described above. Fine for paragraphs. Bad for any document where columns matter. Most of the free tools in our <a href="/resources/blogs/free-online-ocr-tools">test of 11 free online OCR tools</a> scrambled layouts too.</p>
 
     <h3>Camelot and Tabula (Open Source)</h3>
     <p>Good libraries for developers. Camelot uses computer vision to detect tables; Tabula uses a Java engine. Both work well on bordered tables and struggle on borderless ones. Free, but you need a developer to use them.</p>

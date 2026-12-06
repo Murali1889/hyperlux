@@ -29,7 +29,7 @@ export const blog23: BlogPost = {
     <p>The Machine-Readable Zone on a passport (or the encoded data on a US driver's license PDF417 barcode) contains checksums. Each character position is mathematically tied to its neighbors. Bad fakes do not bother matching the checksums; good fakes get it wrong because the math is non-trivial. A failed checksum is a flag.</p>
 
     <h3>3. Tampering Detection</h3>
-    <p>Computer vision models trained on millions of real and altered documents can spot subtle artifacts: copy-paste boundaries, font inconsistencies within the same field, JPEG compression patterns that suggest digital editing. These models are now table stakes; any vendor without them is behind.</p>
+    <p>Computer vision models trained on millions of real and altered documents can spot subtle artifacts: copy-paste boundaries, font inconsistencies within the same field, JPEG compression patterns that suggest digital editing. These models are now table stakes; any vendor without them is behind. For bank statement PDFs, the file's metadata, fonts and running balance give more signals, which <a href="/resources/blogs/detect-edited-bank-statement-pdf">our test of 980 bank statement PDFs for signs of editing</a> measured.</p>
 
     <h3>4. Cross-Field Consistency</h3>
     <p>A name on the document, a date of birth on the document, an issue date, an expiry date. These fields should all be internally consistent. Document says born in 2005 but issued at age 14 in 2010? Flag. Expiry before issue? Flag. Modern fraud increasingly uses real templates with altered fields; cross-field checks catch these.</p>
@@ -56,7 +56,7 @@ export const blog23: BlogPost = {
     <p>A good vendor catches all seven. A bad vendor catches three.</p>
 
     <h2>The Build vs. Buy Decision</h2>
-    <p>If you process under 10,000 documents per month: buy. The engineering cost of building, maintaining, and updating fraud models exceeds vendor fees.</p>
+    <p>If you process under 10,000 documents per month: buy. The engineering cost of building, maintaining, and updating fraud models exceeds vendor fees. If you are choosing a vendor, DocsAPI is built by HyperVerge as a document intelligence API for SMB lending and fintech, and a <a href="/book-demo">demo</a> comes first.</p>
     <p>If you process 10K-100K documents per month: hybrid. Use a vendor API for the five checks above. Build internal velocity, fraud database cross-reference, and behavioral signals because these depend on your unique data.</p>
     <p>If you process 100K+ documents per month: still hybrid. Vendors offer better template and tampering detection than you can build, but your fraud data is more valuable for vendor selection than vendor data is for yours.</p>
 

@@ -219,7 +219,7 @@ print(check_digit("G12345678"), check_digit("612345678"))  # G and 6 look the sa
       <li>US driver's licenses: decode the PDF417 first, compare with the printed text, and send a mismatch to review.</li>
       <li>National IDs and birth certificates: list the formats you actually receive, find out what machine-readable data each carries, and route unknown ones to a person.</li>
       <li>Choosing a tool: test on your own captures. Our <a href="/resources/blogs/ocr-for-kyc-verification">OCR for KYC verification guide</a> covers the wider onboarding flow.</li>
-      <li>To try extraction on these documents with our API, see <a href="/documents/identity-docs">identity document extraction</a>. DocsAPI is our product and our public manifest lists KYC document verification for passports, driver's licenses and IDs. We have not published an ID accuracy benchmark, so test it as you would any other tool.</li>
+      <li>To try extraction on these documents with our API, see <a href="/documents/identity-docs">identity document extraction</a>. DocsAPI is our product and our public manifest lists KYC document verification for passports, driver's licenses and IDs. We have not published an ID accuracy benchmark, so test it as you would any other tool. It was built by HyperVerge as a document intelligence API for SMB lending and fintech, and <a href="/pricing">pricing</a> starts from $0.02 per page.</li>
     </ul>
 
     <h2>Sources and specs</h2>
