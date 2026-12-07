@@ -1,12 +1,10 @@
 import { Button } from "@/components/ui/button"
 import { Search } from "lucide-react"
-import Image from "next/image"
 
 export default function BlogsHero() {
   return (
     <section className="relative bg-indigo-900 py-16 md:py-24">
       <div className="absolute inset-0 overflow-hidden">
-        <Image src="/classification-process.png" alt="Background pattern" fill className="object-cover opacity-10" />
       </div>
       <div className="container relative z-10 px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">

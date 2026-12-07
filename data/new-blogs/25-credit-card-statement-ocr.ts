@@ -88,8 +88,8 @@ export const blog25: BlogPost = {
 
     <p>DocsAPI, built by HyperVerge, starts at $0.02 per page with classification and tables included, and volume discounts above 100K pages a month. At that starting rate a 6-page statement costs about $0.12 to read. Qualified lenders can book a demo and then get a free 30-day trial.</p>
   `,
-  image: "/images/highlighted-bank-statement.png",
-  featuredImage: "/images/highlighted-bank-statement.png",
+  image: "/highlighted-bank-statement.png",
+  featuredImage: "/highlighted-bank-statement.png",
   category: "Industry Trends",
   date: "June 18, 2026",
   datePublished: "2026-06-18T00:00:00.000Z",

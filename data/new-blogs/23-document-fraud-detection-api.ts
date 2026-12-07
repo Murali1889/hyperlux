@@ -91,8 +91,8 @@ export const blog23: BlogPost = {
 
     <p>Related guides: <a href="/resources/blogs/ocr-for-kyc-verification">OCR for KYC verification</a> and <a href="/resources/blogs/real-time-document-validation-api">Real-time document validation API</a>.</p>
   `,
-  image: "/images/passport-mrz-highlight.png",
-  featuredImage: "/images/passport-mrz-highlight.png",
+  image: "/passport-mrz-highlight.png",
+  featuredImage: "/passport-mrz-highlight.png",
   category: "Compliance",
   date: "June 18, 2026",
   datePublished: "2026-06-18T00:00:00.000Z",

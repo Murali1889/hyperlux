@@ -113,8 +113,8 @@ export const blog17: BlogPost = {
     <p>Related guides: <a href="/resources/blogs/ocr-for-kyc-verification">OCR for KYC verification</a> and <a href="/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses">OCR for passports, ID cards and driver's licenses</a>.</p>
     <p>When the same person appears in several documents, the matching rule matters as much as the reading. Our test of 570 pairs is in <a href="/resources/blogs/transforming-financial-services-the-complete-guide-to-document-automation">document automation for financial services</a>.</p>
   `,
-  image: "/images/passport-mrz-highlight.png",
-  featuredImage: "/images/passport-mrz-highlight.png",
+  image: "/passport-mrz-highlight.png",
+  featuredImage: "/passport-mrz-highlight.png",
   category: "Compliance",
   date: "June 17, 2026",
   datePublished: "2026-06-17T00:00:00.000Z",
