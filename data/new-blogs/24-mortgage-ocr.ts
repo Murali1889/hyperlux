@@ -22,7 +22,7 @@ export const blog24: BlogPost = {
       <thead><tr><th>Document</th><th>What you extract</th><th>Why it is easy or hard</th></tr></thead>
       <tbody>
         <tr><td>Loan application (URLA, Form 1003)</td><td>Borrower, employment, income, assets, liabilities, property</td><td>Standard layout, so usually the easiest</td></tr>
-        <tr><td>Pay stubs</td><td>Gross and net pay, year-to-date totals, pay frequency, employer</td><td>Layouts differ by employer, but the key fields are few</td></tr>
+        <tr><td>Pay stubs</td><td>Gross and net pay, year-to-date totals, pay frequency, employer</td><td>Layouts differ by employer, but the key fields are few. We measured which ones fail first in <a href="/resources/blogs/pay-stub-ocr-accuracy-test">our pay stub test</a></td></tr>
         <tr><td>W-2s and 1099s</td><td>Wages, withholding, employer and payer details</td><td>Fixed IRS layouts. The harder job is matching each form to the right borrower and tax year</td></tr>
         <tr><td>Personal tax returns (Form 1040)</td><td>Income lines and the schedules behind them</td><td>Schedule C (self-employment), Schedule E (rental) and Schedule K-1 (partnerships) all vary</td></tr>
         <tr><td>Business tax returns (1120, 1120-S, 1065)</td><td>Entity income, deductions, owner shares</td><td>Long, dense and different by entity type. Plan human review</td></tr>

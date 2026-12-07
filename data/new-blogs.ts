@@ -55,6 +55,7 @@ import { blog53 } from "./new-blogs/53-invoice-ocr-test-accounts-payable"
 import { blog54 } from "./new-blogs/54-document-classification-accuracy-test"
 import { blog55 } from "./new-blogs/55-ocr-confidence-score-accuracy"
 import { blog56 } from "./new-blogs/56-ocr-validation-rules-invoice-math-checks"
+import { blog57 } from "./new-blogs/57-pay-stub-ocr-accuracy-test"
 
 // Invoice/AP-OCR cluster (topic 1 of 3, 21 posts) — see
 // docs/superpowers/specs/2026-08-07-invoice-ap-ocr-cluster-design.md
@@ -257,6 +258,7 @@ export const newBlogs: BlogPost[] = [
   blog54,
   blog55,
   blog56,
+  blog57,
   blogAp01,
   blogAp02,
   blogAp03,
