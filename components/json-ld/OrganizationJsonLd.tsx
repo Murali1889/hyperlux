@@ -18,6 +18,7 @@ export function OrganizationJsonLd() {
         "@type": "Organization",
         "@id": `${SITE_URL}/#organization`,
         name: SITE_NAME,
+        alternateName: `${SITE_NAME} by ${PARENT_ORG.name}`,
         url: SITE_URL,
         logo: {
           "@type": "ImageObject",
