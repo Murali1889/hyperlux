@@ -196,7 +196,7 @@ def read_iban(img):
 
     <h2>What do these tests not show?</h2>
     <p>Four things. First, the images are clean renders with added blur and noise, and real scans fail in worse ways (folds, stamps over digits, shadow). Second, we tested one engine, Tesseract; a modern layout and language model reads these fields differently and the swap table above would not carry over. Third, the fields were cropped and isolated, while a real page needs the field found first, which is a separate source of error covered in the <a href="/resources/blogs/ocr-layout-analysis-and-key-value-extraction">layout guide</a>. Fourth, we tested English-language Latin characters only, in four fonts.</p>
-    <p>Treat the percentages as a way to rank fixes on your own documents, not as expected accuracy. The ranking is the part we trust: validate first, retry second, whitelist where the field allows it, and never accept a format check as proof of a correct read.</p>
+    <p>Treat the percentages as a way to rank fixes on your own documents, not as expected accuracy. The ranking is the part we trust: validate first, retry second, whitelist where the field allows it, and never accept a format check as proof of a correct read. If the errors come from a phone photo and not a scan, check the page geometry first: <a href="/resources/blogs/phone-photo-vs-scan-ocr-accuracy">finding the page and flattening it</a> recovered most of the loss in our test of six upload types.</p>
 
     <p>For errors in table cells specifically, including wrong numbers that an arithmetic check can catch, see <a href="/resources/blogs/extract-tables-from-scanned-pdf">extracting tables from scanned PDFs</a>.</p>
 
