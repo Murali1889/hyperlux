@@ -58,6 +58,7 @@ import { blog56 } from "./new-blogs/56-ocr-validation-rules-invoice-math-checks"
 import { blog57 } from "./new-blogs/57-pay-stub-ocr-accuracy-test"
 import { blog58 } from "./new-blogs/58-phone-photo-vs-scan-ocr-accuracy"
 import { blog59 } from "./new-blogs/59-mrz-ocr-check-digit-accuracy-test"
+import { blog60 } from "./new-blogs/60-photocopy-of-a-photocopy-ocr-accuracy"
 
 // Invoice/AP-OCR cluster (topic 1 of 3, 21 posts) — see
 // docs/superpowers/specs/2026-08-07-invoice-ap-ocr-cluster-design.md
@@ -263,6 +264,7 @@ export const newBlogs: BlogPost[] = [
   blog57,
   blog58,
   blog59,
+  blog60,
   blogAp01,
   blogAp02,
   blogAp03,

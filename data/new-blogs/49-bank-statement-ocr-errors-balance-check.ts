@@ -18,6 +18,8 @@ export const blog49: BlogPost = {
 
 <h2>How do you find a wrong number on an OCR'd bank statement?</h2>
 <p>Use the arithmetic the statement already contains. A statement with a running balance column is a chain: each balance is the one before it, plus a credit or minus a debit. If OCR misreads any number in that chain, the sum stops matching at that row. You do not need to know what the right answer was, only that two numbers on the page cannot both be right.</p>
+
+<p>Photocopied statements add their own problem: commas and decimal points disappear first. See <a href="/resources/blogs/photocopy-of-a-photocopy-ocr-accuracy">photocopy of a photocopy: OCR accuracy by copy</a>.</p>
 <p>The guides we read describe this check in words. None of the three we read closely gave a measured count of how often it catches an error or raises a false alarm, and none tested a repair of a misread digit. We ran the test to get those numbers. If you only need the one-line version, the answer is yes, it works well, and the closing balance alone is not enough.</p>
 
 <h2>How did we test OCR errors on bank statements?</h2>
