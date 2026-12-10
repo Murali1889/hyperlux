@@ -167,6 +167,8 @@ def prep(a, noise_max=20, bg_max=40, min_height=7, max_angle=1.0):
 
 <p>A copy made from a copy loses the smallest marks first. We measured it in <a href="/resources/blogs/photocopy-of-a-photocopy-ocr-accuracy">photocopy of a photocopy: OCR accuracy by copy</a>.</p>
 
+<p>For contrast, colored backgrounds and reversed text specifically, with a threshold fix tested in both directions, see <a href="/resources/blogs/ocr-low-contrast-reversed-text-test">low contrast and reversed text: what OCR can still read</a>.</p>
+
 <h2>Where does DocsAPI fit?</h2>
 <p>DocsAPI was built by HyperVerge. It uses a layout aware engine with a vision language model fallback for complex pages, which is a different design from the classic engine in these tests. On its own 2026 benchmark of 1,700 documents it scored 97% to 99% on clean text, 93% on invoice line items, 91% on multi-page bank statements and 76% on phone receipts, at about 1.1 seconds per page. Those are DocsAPI benchmark results and are not comparable to the synthetic Tesseract tests in this guide. If you use any hosted engine, ask which cleanup it applies and test it on your own worst pages first. See the <a href="/resources/blogs/ocr-accuracy-benchmark-2026">OCR accuracy benchmark</a> and <a href="/resources/blogs/paddleocr-vs-tesseract-vs-docsapi">PaddleOCR vs Tesseract vs DocsAPI</a> for how we compare engines, and <a href="/resources/blogs/best-ocr-software-2026">best OCR software in 2026</a> for choosing one. Pricing starts from $0.02 per page, and access starts with a demo and then a free 30 day trial for qualified lenders.</p>
 

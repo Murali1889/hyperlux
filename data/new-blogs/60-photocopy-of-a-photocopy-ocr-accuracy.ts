@@ -119,6 +119,8 @@ export const blog60: BlogPost = {
 
 <p>The 7 point fine print was at 98.0% on the original, so it was already the weakest content at 200 DPI before any copying. We did not test a higher scan resolution. For what resolution and cleanup change on single scans, see our <a href="/resources/blogs/ocr-image-preprocessing-what-helps-what-hurts">image preprocessing test</a>, and for photos <a href="/resources/blogs/phone-photo-vs-scan-ocr-accuracy">phone photo versus scan</a>. For older fax paths, <a href="/resources/blogs/convert-fax-tiff-jpg-png-to-text">fax and TIFF conversion</a>.</p>
 
+<p>For colored and reversed text on a clean page, see <a href="/resources/blogs/ocr-low-contrast-reversed-text-test">low contrast and reversed text</a>.</p>
+
 <h2>What this does not tell you</h2>
 
 <p>The pages are generated and use one body font, one fine print font and a limited vocabulary, with no stamps, signatures, logos or tables with ruled lines. The engine is Tesseract 5.5.2 with its default English model, and a different engine, or one that does its own cleanup, will do better or worse. We did not test a cleanup step before reading, such as upscaling or adaptive thresholding, which might recover some of the digits. Each copy is perfectly aligned to the page and there are no folds, staple holes or edge shadows. The generation counts are not comparable across settings, since light, normal and dark differ in how destructive one copy is. And the numbers mean nothing about whether a document is genuine.</p>
