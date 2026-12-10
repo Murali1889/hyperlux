@@ -67,6 +67,7 @@ export const blogKa13: BlogPost = {
     <p>None of this argues against maintaining a large template library. International coverage genuinely requires one, and the alternative, rejecting every ID format without a recognized machine-readable standard, is not a real option for a global verification product. It is a reason to confirm your pipeline checks for a standardized payload first before falling back to visual classification, and to ask what actually happens on a low-confidence match, rather than assuming a large template count alone is evidence of a well-built verification pipeline. Written by <a href="/author/nupura-ughade">Nupura Ughade</a>.</p>
 
     <p>Related guides: <a href="/resources/blogs/ocr-for-kyc-verification">OCR for KYC verification</a> and <a href="/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses">OCR for passports, ID cards and driver's licenses</a>.</p>
+    <p>For the passport case specifically, see <a href="/resources/blogs/passport-ocr-revolutionizing-identity-verification-with-automated-data-extraction">passport OCR and accuracy by country</a>.</p>
   `,
   image: "/images/idp-vs-ocr.png",
   featuredImage: "/images/idp-vs-ocr.png",

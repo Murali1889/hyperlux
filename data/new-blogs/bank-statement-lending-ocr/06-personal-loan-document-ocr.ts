@@ -68,6 +68,7 @@ export const blogBl06: BlogPost = {
     <p>Document tampering detection and stacking detection are two different problems that happen to both live inside the same personal loan document pipeline. Sophisticated fraud detection on document authenticity says nothing about whether the applicant already has three other loans the credit bureau has not caught up to yet, and that gap is exactly where a well-built deposit-pattern scan on the bank statement earns its place. Written by <a href="/author/nupura-ughade">Nupura Ughade</a>.</p>
 
     <p>Related guide: <a href="/resources/blogs/ocr-for-lending-and-underwriting">OCR for lending and underwriting</a>.</p>
+    <p>Two related lending types are covered in <a href="/resources/blogs/hard-money-lender-document-ocr">hard money lender OCR</a> and <a href="/resources/blogs/student-loan-refinance-ocr">student loan refinance OCR</a>.</p>
   `,
   image: "/images/ocr-accuracy.png",
   featuredImage: "/images/ocr-accuracy.png",

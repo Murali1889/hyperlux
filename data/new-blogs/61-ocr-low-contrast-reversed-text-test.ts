@@ -127,6 +127,8 @@ export const blog61: BlogPost = {
 
 <p>For the other preprocessing steps we measured on single scans, see <a href="/resources/blogs/ocr-image-preprocessing-what-helps-what-hurts">image preprocessing: what helps and what hurts</a>, and for fixing a bad read in general, <a href="/resources/blogs/how-to-fix-ocr-errors">how to fix OCR errors</a>.</p>
 
+<p>For how a different kind of damage affects a form with amounts on it, see our <a href="/resources/blogs/pay-stub-ocr-accuracy-test">pay stub accuracy test</a>, and for how far to trust the engine's own confidence on a hard page, <a href="/resources/blogs/ocr-confidence-score-accuracy">OCR confidence scores</a>.</p>
+
 <h2>What this does not show</h2>
 
 <p>These are generated panels in one font, one size and clean layout, with no table lines, stamps or logos, and the noise is one level. A real colored form brings gradients, printed patterns, a scanner's color cast and smaller type, and our panels use flat fills. The color search is random, so a single ratio covers many hues and we have not split the results by hue. We tested one engine and one version, with its default English model, and did not test any cloud service or any model that reads the page as a whole. Our band fix and our polarity rule are simple on purpose, so a better region detector would do better than the numbers here.</p>

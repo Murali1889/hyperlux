@@ -84,6 +84,7 @@ export const blogLd11: BlogPost = {
     <p>None of these checks require a deal team to understand the classification architecture in depth. They require running the vendor's tool against a handful of real, previously reviewed documents and checking whether the flags it produces match what a human reviewer already found, before trusting it on the thousands of documents nobody has time to open by hand. Written by <a href="/author/nupura-ughade">Nupura Ughade</a>.</p>
 
     <p>Related guide: <a href="/resources/blogs/ocr-for-legal-documents">OCR for legal documents</a>.</p>
+    <p>Title records are one document type in a data room, covered in <a href="/resources/blogs/title-document-ocr">title document OCR</a>.</p>
   `,
   image: "/images/legal-document-automation.png",
   featuredImage: "/images/legal-document-automation.png",

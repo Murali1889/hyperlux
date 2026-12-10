@@ -88,6 +88,7 @@ export const blogLd16: BlogPost = {
     <p>A tool that can answer these specifically, with examples, is doing the structural work this post describes. A tool that answers in terms of "AI-powered deadline tracking" without addressing any of the five points above is very likely computing deadlines the naive way, adding a fixed number of days to a date and hoping nothing lands on a weekend. Written by <a href="/author/nupura-ughade">Nupura Ughade</a>.</p>
 
     <p>Related guide: <a href="/resources/blogs/ocr-for-legal-documents">OCR for legal documents</a>.</p>
+    <p>Another long legal document with its own line structure is covered in <a href="/resources/blogs/deposition-transcript-ocr">deposition transcript OCR</a>.</p>
   `,
   image: "/images/intelligent-document-processing.png",
   featuredImage: "/images/intelligent-document-processing.png",

@@ -18,7 +18,7 @@ export const blog03: BlogPost = {
 <h2>How do you tell which failure you have?</h2>
 
 <p>Look at three things for each bad page: whether text came out at all, the engine's confidence in each word, and whether Tesseract's orientation check finds a rotation. This table maps the signs to the likely cause. Every row except the last comes from the tests below.</p>
-<p>For how far a word level score can be trusted once the page is readable, see <a href="/resources/blogs/ocr-confidence-score-accuracy">OCR confidence scores: how reliable are they</a>.</p>
+<p>For how far a word level score can be trusted once the page is readable, see <a href="/resources/blogs/ocr-confidence-score-accuracy">OCR confidence scores: how reliable are they</a>. To organize PDFs once they are searchable, see <a href="/resources/blogs/revolutionizing-document-management-with-ocr-technology">OCR document management</a>.</p>
 
 <table>
   <thead><tr><th>What you see</th><th>Likely cause</th><th>Quick check</th></tr></thead>
