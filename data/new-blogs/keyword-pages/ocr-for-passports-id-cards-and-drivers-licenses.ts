@@ -18,6 +18,7 @@ export const post: BlogPost = {
     <h2>How does OCR read a passport, ID card or driver's license?</h2>
 
     <p>It reads the most reliable machine-readable part first: the MRZ on passports and most ID cards, the PDF417 barcode on US and Canadian licenses. It verifies that data with check digits or barcode error correction, then compares it with the printed text. Documents with neither fall back to printed text alone.</p>
+    <p>For measured numbers on how many wrong MRZ reads the check digits flag, and what slips through, see our <a href="/resources/blogs/mrz-ocr-check-digit-accuracy-test">MRZ OCR check digit test</a>.</p>
 
     <table>
       <thead><tr><th>Source</th><th>Found on</th><th>Built-in check</th></tr></thead>

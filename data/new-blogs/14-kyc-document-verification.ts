@@ -42,6 +42,7 @@ export const blog14: BlogPost = {
 
     <h3>2. Did You Verify Authenticity?</h3>
     <p>The auditor wants evidence that you checked whether the documents are real, not just that you stored them. Was the MRZ on the passport read correctly? Was the security feature check run? Was a facial similarity check performed if you required a selfie?</p>
+    <p>If you log MRZ results, our <a href="/resources/blogs/mrz-ocr-check-digit-accuracy-test">MRZ check digit test</a> shows what a pass does and does not prove: check digits flagged 96.4% of wrong second lines in the test, and nothing checks the name line.</p>
     <p>Common failure: documents collected and stored but no record of authenticity check. The auditor cannot tell whether you actually verified.</p>
 
     <h3>3. Are the Names, Dates, and Addresses Consistent?</h3>
