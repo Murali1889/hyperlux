@@ -160,7 +160,7 @@ print(" ".join(result[0]["rec_texts"]))</code></pre>
 
     <h2>What to do next</h2>
     <ul>
-      <li><strong>You just need text from a clean image or PDF right now:</strong> our <a href="/tools/free-ocr">free OCR tool</a> runs Tesseract in your browser with no upload and no signup.</li>
+      <li><strong>You just need text from a clean image or PDF right now:</strong> our <a href="/tools/free-ocr">free OCR tool</a> runs Tesseract in your browser with no upload and no signup. If the file is a scanned PDF that has to become searchable, see <a href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable</a>.</li>
       <li><strong>You are not sure which engine fits:</strong> the <a href="/tools/which-ocr">Which OCR should I use tool</a> asks six questions and is honest about when open source is the right call.</li>
       <li><strong>You are building on open source:</strong> copy the code above, run PaddleOCR, Tesseract and any API you are considering on 20 of your hardest documents, and count wrong amounts, not just character errors. Our <a href="/resources/blogs/pdf-text-recognition">PDF text recognition guide</a> covers when Tesseract alone is enough, and our <a href="/resources/blogs/ocr-pdf-honest-guide">OCR for PDFs guide</a> covers scanned PDFs.</li>
       <li><strong>You need fields from bank statements or invoices:</strong> compare the output on your own files in a <a href="/book-demo">DocsAPI trial</a>.</li>

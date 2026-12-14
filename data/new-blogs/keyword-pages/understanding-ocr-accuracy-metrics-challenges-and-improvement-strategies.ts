@@ -136,7 +136,7 @@ OCR output: Invoice INV-20458 dated 2026-03-14 total due $7,250.00 net 30 days</
     <p>Fix the image first (300 DPI, straight, cropped, high contrast), then the engine settings (language, dictionaries, an engine tested on your document type), then add checks on the fields that matter and send low-confidence results to a person. The 10 steps below follow that order.</p>
 
     <ol>
-      <li><strong>Check whether you need OCR at all.</strong> If the PDF has selectable text, extract it directly.</li>
+      <li><strong>Check whether you need OCR at all.</strong> If the PDF has selectable text, extract it directly. If it is a scan, see <a href="/resources/blogs/scanned-pdf-searchable">how to make a scanned PDF searchable</a>.</li>
       <li><strong>Send the original file.</strong> Amazon Textract's guidance is not to convert or downsample a supported file before upload.</li>
       <li><strong>Scan at 300 DPI or higher.</strong> Tesseract's documentation says it works best at 300 DPI or more, and the D-Lib article on newspaper digitization recommends the same.</li>
       <li><strong>Photograph flat and square-on, in even light.</strong> Fill the frame so small print is at least 15 pixels tall, and avoid flash glare and shadows.</li>
