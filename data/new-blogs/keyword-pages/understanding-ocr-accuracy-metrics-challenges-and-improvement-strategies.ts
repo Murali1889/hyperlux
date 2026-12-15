@@ -82,7 +82,7 @@ export const post: BlogPost = {
     <pre><code>Answer key: Invoice INV-20458 dated 2026-03-14 total due $1,250.00 net 30 days
 OCR output: Invoice INV-20458 dated 2026-03-14 total due $7,250.00 net 30 days</code></pre>
 
-    <p>One digit was misread (1 read as 7). We computed the scores with a short Python script using standard edit distance. The line is 98.48% right by character and 90% right by word, yet the amount is 5.8 times too large and would pass any check that only looks at format.</p>
+    <p>One digit was misread (1 read as 7). We computed the scores with a short Python script using standard edit distance. The line is 98.48% right by character and 90% right by word, yet the amount is 5.8 times too large and would pass any check that only looks at format. In <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR</a>, this is why totals are checked against line items and the purchase order before payment.</p>
 
     <p>Microsoft's OCR documentation defines word error rate as (S + D + I) / N: substituted, deleted and inserted words over the words in the reference. One scale rates 98-99% as good, 90-98% as average and below 90% as poor (Holley, D-Lib Magazine, 2009, on digitized newspapers), and her 45-page sample ranged from 71% to 98.02%.</p>
 

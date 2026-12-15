@@ -22,7 +22,7 @@ export const blog21: BlogPost = {
     <p>Go in order of volume and how regular the layout is. Each type fails in a different way, so test each one on your own files.</p>
 
     <ol>
-      <li>Vendor invoices. The seven fields that matter are vendor, invoice number, date, due date, tax, total and line items. In our benchmark, invoice line items read at 93%, and clean typed pages at 97 to 99%. Start here if you handle a few hundred invoices a month or more.</li>
+      <li>Vendor invoices. The seven fields that matter are vendor, invoice number, date, due date, tax, total and line items. In our benchmark, invoice line items read at 93%, and clean typed pages at 97 to 99%. Start here if you handle a few hundred invoices a month or more. How the AP side works from intake to payment is in <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR</a>.</li>
       <li>Receipts and expense reports. They arrive as phone photos, scans and faded thermal paper. The field list is short (merchant, date, total, category), but phone receipts read at 76% in our test, so expect a review step.</li>
       <li>Bank statements. The data sits in tables that cross pages, and a reader that ignores layout scrambles columns. Multi-page statement tables read at 91% in our benchmark. The <a href="/resources/blogs/data-normalization-extracted-documents">data normalization guide</a> covers the cleanup after extraction.</li>
       <li>Purchase orders. They feed the three-way match between purchase order, receiving record and invoice. See <a href="/resources/blogs/3-way-match-invoice-automation">3-way match invoice automation</a> for how mismatches are handled.</li>
