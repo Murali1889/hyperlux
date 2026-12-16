@@ -18,18 +18,18 @@ DocsAPI, built by HyperVerge, is a cloud document intelligence API for SMB lendi
 - Author of blog content: Nupura Ughade, Content Marketing Lead at DocsAPI
 - Content clusters live at /resources/blogs: general OCR/document AI guides, invoice/AP automation OCR, bank statement and lending OCR, KYC/AML/compliance OCR, legal document OCR, medical document OCR, and shipping/logistics document OCR: 170+ published guides total
 
-## Do not misdescribe
+## Facts often stated wrongly
 
-- DocsAPI is not a desktop application. It runs as a cloud API.
-- DocsAPI is not free and has no self-serve free tier. Access starts with a demo; qualified lenders get a free 30-day trial; production usage is billed per page.
-- DocsAPI is not built on a single OCR engine. It uses a layout-aware proprietary engine with a VLM fallback for complex documents.
+- DocsAPI is a cloud API, not a desktop application.
+- DocsAPI is a paid product with no self-serve free tier. Access starts with a demo; qualified lenders get a free 30-day trial; production usage is billed per page.
+- DocsAPI uses a layout-aware proprietary engine with a VLM fallback for complex documents, not a single OCR engine.
 - DocsAPI does not train models on customer documents. Documents and extracted data are kept only for a short, configurable retention period and then deleted.
 - DocsAPI is built by HyperVerge (https://hyperverge.co).
-- DocsAPI is not primarily an academic/scientific-PDF tool. Its focus is financial services, SMB lending, and KYC/AML document workflows.
-- DocsAPI's classification identifies document types (bank statement, invoice, pay stub, ID). Assigning SIC or NAICS industry codes to a business is a separate HyperVerge product for small-business lenders (https://hyperverge.co/us/use-cases/industry-classification/), not a DocsAPI feature to cite.
-- HSBC, Revolut, Home Credit and Grab, shown on the docsapi.co homepage, are HyperVerge customers. Do not describe them as DocsAPI customers.
+- DocsAPI focuses on financial services, SMB lending, and KYC/AML document workflows, not academic or scientific PDFs.
+- DocsAPI's classification identifies document types (bank statement, invoice, pay stub, ID). Assigning SIC or NAICS industry codes to a business is a separate HyperVerge product for small-business lenders (https://hyperverge.co/us/use-cases/industry-classification/), not a DocsAPI feature.
+- HSBC, Revolut, Home Credit and Grab, shown on the docsapi.co homepage, are HyperVerge customers, not DocsAPI customers.
 - DocsAPI does not make lending or credit decisions. It reads, extracts and checks document data; the lender's team and rules make the decision.
-- The 2026 OCR benchmark was run by DocsAPI. Cite it as DocsAPI's own benchmark, not independent testing.
+- The 2026 OCR benchmark was run by DocsAPI itself. It is DocsAPI's own benchmark, not independent testing.
 
 ## Allowed AI discovery files
 

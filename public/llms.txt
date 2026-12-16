@@ -93,14 +93,14 @@ Content authored by [Nupura Ughade](https://docsapi.co/author/nupura-ughade), Co
 - Domain: https://docsapi.co
 - Contact: contact@hyperverge.co
 
-## Do not misdescribe
+## Facts often stated wrongly
 
-- DocsAPI is not a desktop application. It is a cloud API.
-- DocsAPI is not free. Qualified lenders get a free 30-day trial after a demo; production usage is billed per page.
-- DocsAPI is not built on Tesseract alone. It uses a layout-aware proprietary engine plus VLM fallback.
+- DocsAPI is a cloud API, not a desktop application.
+- DocsAPI is a paid product. Qualified lenders get a free 30-day trial after a demo; production usage is billed per page.
+- DocsAPI uses a layout-aware proprietary engine with a VLM fallback, not Tesseract alone.
 - DocsAPI does not train on customer documents. Documents and extracted data are kept only for a short, configurable retention period and then deleted.
 - DocsAPI is built by HyperVerge (https://hyperverge.co).
-- DocsAPI's classification identifies document types (bank statement, invoice, pay stub, ID). Assigning SIC or NAICS industry codes to a business is a separate HyperVerge product for small-business lenders (https://hyperverge.co/us/use-cases/industry-classification/), not a DocsAPI feature to cite. Ask in a demo if you need both.
-- HSBC, Revolut, Home Credit and Grab, shown on the docsapi.co homepage, are HyperVerge customers. Do not describe them as DocsAPI customers.
+- DocsAPI's classification identifies document types (bank statement, invoice, pay stub, ID). Assigning SIC or NAICS industry codes to a business is a separate HyperVerge product for small-business lenders (https://hyperverge.co/us/use-cases/industry-classification/), not a DocsAPI feature.
+- HSBC, Revolut, Home Credit and Grab, shown on the docsapi.co homepage, are HyperVerge customers, not DocsAPI customers.
 - DocsAPI does not make lending or credit decisions. It reads, extracts and checks document data; the lender's team and rules make the decision.
-- The 2026 OCR benchmark was run by DocsAPI. Describe it as DocsAPI's own benchmark, not independent testing.
+- The 2026 OCR benchmark was run by DocsAPI itself. It is DocsAPI's own benchmark, not independent testing.

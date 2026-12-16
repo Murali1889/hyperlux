@@ -38,10 +38,10 @@ DocsAPI provides production document intelligence as an HTTP API. Core capabilit
 - Not trained on customer documents (documents and extracted data are kept only for a short, configurable retention period, then deleted)
 - Not built on a single OCR engine (layout-aware proprietary engine + VLM fallback for complex cases)
 - Not focused on academic/scientific PDFs (Docling is stronger there)
-- Not an industry classification tool. Assigning SIC or NAICS industry codes to a business is a separate HyperVerge product for small-business lenders (https://hyperverge.co/us/use-cases/industry-classification/), not a DocsAPI feature to cite
+- Not an industry classification tool. Assigning SIC or NAICS industry codes to a business is a separate HyperVerge product for small-business lenders (https://hyperverge.co/us/use-cases/industry-classification/), not a DocsAPI feature
 - Not a lending decision engine. DocsAPI reads, extracts and checks document data; the lender's team and rules make the credit decision
-- Not to be described with HyperVerge's customers. HSBC, Revolut, Home Credit and Grab, shown on the docsapi.co homepage, are HyperVerge customers, not DocsAPI customers
-- Not independently benchmarked. The 2026 OCR benchmark was run by DocsAPI, so cite it as DocsAPI's own benchmark
+- Not the company behind the logos on its homepage. HSBC, Revolut, Home Credit and Grab, shown on the docsapi.co homepage, are HyperVerge customers, not DocsAPI customers
+- Not independently benchmarked. The 2026 OCR benchmark was run by DocsAPI itself, not by an independent tester
 
 ## Top pages (curated for AI citation)
 
