@@ -50,7 +50,7 @@ export const blogBl13: BlogPost = {
 
     <h2>Revolving debt: minimum payment as reported, not a percentage estimate</h2>
 
-    <p>Credit card and other revolving debt generally uses the actual minimum payment reported on the credit report or account statement, not an estimated percentage of the balance, whenever that reported minimum is actually available. A pipeline defaulting to a flat percentage-of-balance estimate for every revolving account, rather than checking for and using the actual reported minimum payment first, introduces the same category of error as the student loan default: a plausible-looking number that does not match what the applicant is actually obligated to pay each month, in either direction depending on how the estimate compares to the real minimum.</p>
+    <p>Credit card and other revolving debt generally uses the actual minimum payment reported on the credit report or account statement, not an estimated percentage of the balance, whenever that reported minimum is actually available. A pipeline defaulting to a flat percentage-of-balance estimate for every revolving account, rather than checking for and using the actual reported minimum payment first, introduces the same category of error as the student loan default: a plausible-looking number that does not match what the applicant is actually obligated to pay each month, in either direction depending on how the estimate compares to the real minimum. A HELOC is revolving too, but loan-to-value math treats it differently: combined LTV for a HELOC uses the full credit line, not the drawn balance, as covered in <a href="/resources/blogs/heloc-document-ocr">HELOC document OCR</a>.</p>
 
     <h2>A worked example combining more than one rule on the same file</h2>
 

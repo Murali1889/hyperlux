@@ -89,7 +89,7 @@ export const blogLd02: BlogPost = {
 
     <h2>The EDRM stages most TAR content skips entirely</h2>
 
-    <p>The Electronic Discovery Reference Model (EDRM), first published in 2005, defines nine stages that structure how ESI moves from raw data to courtroom-ready production: Information Governance, Identification, Preservation, Collection, Processing, Review, Analysis, Production, and Presentation. Vendor content about TAR overwhelmingly concentrates on two of these nine: Review, where the classifier and reviewer interact, and occasionally Analysis, where privilege logs and issue coding happen. Identification, Preservation, and Collection get token mentions as compliance checkboxes. Processing is barely mentioned at all, treated as an invisible step that happens somewhere between Collection and Review.</p>
+    <p>The Electronic Discovery Reference Model (EDRM), first published in 2005, defines nine stages that structure how ESI moves from raw data to courtroom-ready production: Information Governance, Identification, Preservation, Collection, Processing, Review, Analysis, Production, and Presentation. Vendor content about TAR overwhelmingly concentrates on two of these nine: Review, where the classifier and reviewer interact, and occasionally Analysis, where privilege logs and issue coding happen. Identification, Preservation, and Collection get token mentions as compliance checkboxes, even though Collection is where the <a href="/resources/blogs/chain-of-custody-documentation">chain of custody record</a> for each file begins. Processing is barely mentioned at all, treated as an invisible step that happens somewhere between Collection and Review.</p>
 
     <table>
       <thead>

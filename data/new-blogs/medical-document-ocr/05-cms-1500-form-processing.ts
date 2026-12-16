@@ -30,7 +30,7 @@ export const blogMd05: BlogPost = {
         <tr><td>21</td><td>Up to 12 ICD-10-CM diagnosis codes, lettered A through L</td><td>Establishes the clinical justification for every service billed</td></tr>
         <tr><td>22-23</td><td>Resubmission code, prior authorization number</td><td>Links the claim to an existing authorization or a corrected claim</td></tr>
         <tr><td>24 A-J</td><td>Service line grid: dates of service, place of service, CPT/HCPCS code, modifiers, diagnosis pointers, charges, units, rendering provider NPI</td><td>The actual billable line items; this grid is the reimbursement core of the form</td></tr>
-        <tr><td>25-33</td><td>Federal tax ID, accept-assignment flag, total charge, amount paid, billing provider NPI and address</td><td>Determines who gets paid and where the payment routes</td></tr>
+        <tr><td>25-33</td><td>Federal tax ID, accept-assignment flag, total charge, amount paid, billing provider <a href="/resources/blogs/npi-verification-api">NPI</a> and address</td><td>Determines who gets paid and where the payment routes</td></tr>
       </tbody>
     </table>
     <p>Box 21 and Box 24 are where most of the extraction difficulty concentrates, and they are worth walking through in detail because they interact with each other in a way that trips up naive OCR.</p>

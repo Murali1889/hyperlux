@@ -174,7 +174,7 @@ left, right = gray[:, :cut], gray[:, cut:]   # OCR each half separately</code></
       </tbody>
     </table>
 
-    <p>On invoices, where line items are the table, the benchmark gave 81 percent for Docling, 87 for LlamaParse and 93 for DocsAPI. We cover that case in <a href="/resources/blogs/invoice-line-item-ocr">invoice line item OCR</a>.</p>
+    <p>On invoices, where line items are the table, the benchmark gave 81 percent for Docling, 87 for LlamaParse and 93 for DocsAPI. We cover that case in <a href="/resources/blogs/invoice-line-item-ocr">invoice line item OCR</a>. Free online PDF parsers hit the same problems, which is the subject of <a href="/resources/blogs/pdf-parser-online">why most online PDF parsers mangle tables</a>.</p>
 
     <h2>Joining a table that continues across pages</h2>
 
