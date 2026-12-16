@@ -124,7 +124,7 @@ DocsAPI provides production document intelligence as an HTTP API. Core capabilit
 - [KYC document verification: what auditors look for](https://docsapi.co/resources/blogs/kyc-document-verification): Audit-ready checklist
 - [AML document checks: the 7-field minimum](https://docsapi.co/resources/blogs/aml-document-checks): Required fields and patterns
 - [Revenue cycle management: AR stuck on document intake](https://docsapi.co/resources/blogs/revenue-cycle-management-document-intake): Diagnostic guide
-- [Know your customer documents: 2026 playbook](https://docsapi.co/resources/blogs/know-your-customer-documents): Modern KYC including digital ID wallets
+- [Which KYC documents are accepted? US, India, EU and UK rules compared](https://docsapi.co/resources/blogs/know-your-customer-documents): Which documents count for people and businesses and what each proves, quoted from the rule texts on December 16, 2026: the US CIP rule (31 CFR 1020.220, no address document named) and beneficial ownership rule (1010.230), India's RBI KYC Directions, 2025 for commercial banks (six officially valid documents, utility bill no more than two months old), the EU AML Regulation 2024/1624 (applies from 10 July 2027) and UK HMRC and HM Treasury guidance, with a downloadable CSV
 
 ### Vendor Comparisons (Cluster D)
 
