@@ -33,7 +33,7 @@ export const blog18: BlogPost = {
     </table>
 
     <h2>How much does AWS Textract cost per 1,000 pages?</h2>
-    <p>Textract charges per page, with a lower rate after the first million pages a month. Plain text detection costs $1.50 per 1,000 pages ($0.0015 a page), tables $15, forms $50, queries $15, layout $4, receipts and invoices $10, and US IDs $25. The prices below are AWS's own list prices for US West (Oregon), taken from AWS's price list on September 28, 2026.</p>
+    <p>Textract charges per page, with a lower rate after the first million pages a month. Plain text detection costs $1.50 per 1,000 pages ($0.0015 a page), tables $15, forms $50, queries $15, layout $4, receipts and invoices $10, and US IDs $25. The prices below are AWS's own list prices for US West (Oregon), first taken from AWS's price list on September 28, 2026 and checked again on the pricing page on December 16, 2026, when none of them had changed. Layout is free when you run it with any combination of Forms, Tables or Queries, and Signatures is free with any of those or with Layout, so the $4 Layout rate only applies when you run Layout on its own.</p>
     <table>
       <thead><tr><th>Textract API or feature</th><th>Per 1,000 pages, first 1M a month</th><th>Per 1,000 pages, above 1M</th><th>Per page, first tier</th></tr></thead>
       <tbody>
@@ -72,6 +72,22 @@ export const blog18: BlogPost = {
       </tbody>
     </table>
     <p>If you only need text, Textract is far cheaper than any document API. If you need forms on every page, Textract can cost more than a specialized API. And above a million pages the second tier kicks in: 2 million pages of plain text cost 1,000 x $1.50 + 1,000 x $0.60 = $2,100 a month. For how per-page, per-document and subscription pricing compare across vendors, see our <a href="/resources/blogs/invoice-ocr-pricing-models">invoice OCR pricing guide</a> and <a href="/resources/blogs/bank-statement-ocr-pricing">bank statement OCR pricing guide</a>.</p>
+
+    <h3>What does Textract Insights cost?</h3>
+    <p>When we checked on December 16, 2026, AWS's pricing page had a second tab marked new: Textract Insights, a second way to buy Textract alongside the Core APIs above. One asynchronous API returns plain extraction, extraction with page summaries, or custom fields you define in a blueprint, and you pay one rate per 1,000 pages for the output you pick. It runs only in US East (N. Virginia) and US West (Oregon), at the same price in both. The free tier described above is listed for Core only.</p>
+    <table>
+      <thead><tr><th>Textract Insights output</th><th>Price</th><th>Per page</th></tr></thead>
+      <tbody>
+        <tr><td>Extraction</td><td>$8.50 per 1,000 pages</td><td>$0.0085</td></tr>
+        <tr><td>Extraction + Page summaries</td><td>$9.50 per 1,000 pages</td><td>$0.0095</td></tr>
+        <tr><td>Custom (blueprint, 30 fields included)</td><td>$40 per 1,000 pages</td><td>$0.04</td></tr>
+        <tr><td>Each extra field, description up to 120 characters</td><td>$0.50 per 1,000 pages</td><td>$0.0005</td></tr>
+        <tr><td>Each extra field, description of 121 to 600 characters</td><td>$1.25 per 1,000 pages</td><td>$0.00125</td></tr>
+        <tr><td>Figure captions (add-on)</td><td>$0.80 per 1,000 figures</td><td>$0.0008 a figure</td></tr>
+      </tbody>
+    </table>
+    <p>What does that mean for a real job? Take 1,000 research papers at 10 pages each, so 10,000 pages. Plain text through DetectDocumentText costs $15. Layout on its own costs $40. Insights Extraction costs $85, or $95 with page summaries, which matches AWS's own 10,000 page examples. A blueprint that pulls 30 fields from every page costs $400. Blueprints with more than 30 fields pay for the extras by description length: AWS's example, a 40-field blueprint where six descriptions run past 120 characters, comes to $49.50 per 1,000 pages instead of $40.</p>
+    <p>We have not run Insights on our own documents, so we can't tell you how its output compares with Core's Layout or Tables. The price gap is the part you can plan around today. Per page, Insights Extraction costs about twice as much as Layout and a little more than half as much as Tables.</p>
 
     <h2>Which Textract API do you need?</h2>
     <p>There are five Textract APIs, not one, and each Amazon Textract API call is billed per page. DetectDocumentText returns text and handwriting. AnalyzeDocument adds forms, tables, layout, signatures and queries. AnalyzeExpense reads invoices and receipts. AnalyzeID reads US passports and driver's licenses. AnalyzeLending classifies and extracts mortgage application documents. You pay for each feature you switch on.</p>
@@ -163,7 +179,7 @@ export const blog18: BlogPost = {
 
     <h2>Sources and how we checked this</h2>
     <ul>
-      <li>Textract prices: AWS's public price list for Amazon Textract, US West (Oregon), published September 11, 2026 and read on September 28, 2026, matching the <a href="https://aws.amazon.com/textract/pricing/" target="_blank" rel="noopener">Amazon Textract pricing page</a>, which also lists the free tier.</li>
+      <li>Textract prices: AWS's public price list for Amazon Textract, US West (Oregon), published September 11, 2026 and read on September 28, 2026, matching the <a href="https://aws.amazon.com/textract/pricing/" target="_blank" rel="noopener">Amazon Textract pricing page</a>, which also lists the free tier. We checked that page again on December 16, 2026, including its new Textract Insights tab.</li>
       <li>Textract limits (languages, handwriting, page and size limits, AnalyzeID scope, queries): <a href="https://docs.aws.amazon.com/textract/latest/dg/limits-document.html" target="_blank" rel="noopener">Set quotas in Amazon Textract</a>.</li>
       <li>Google prices: <a href="https://cloud.google.com/document-ai/pricing" target="_blank" rel="noopener">Document AI pricing</a>. Azure prices: Microsoft's public retail prices API for Azure AI Document Intelligence (East US) and the <a href="https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/" target="_blank" rel="noopener">Document Intelligence pricing page</a> for the free tier.</li>
       <li>DocsAPI facts come from our own published product information. The Tesseract comparison uses our <a href="/resources/blogs/paddleocr-vs-tesseract-vs-docsapi">September 2026 side-by-side test</a>.</li>
@@ -174,8 +190,8 @@ export const blog18: BlogPost = {
   category: "Vendor Comparisons",
   date: "June 17, 2026",
   datePublished: "2026-06-17T00:00:00.000Z",
-  dateModified: "2026-10-28T00:00:00.000Z",
-  last_updated: "October 12, 2026",
+  dateModified: "2026-12-16T00:00:00.000Z",
+  last_updated: "December 16, 2026",
   readTime: "12 min read",
   author: nupuraUghade,
   primary_keyword: "aws textract",
@@ -206,6 +222,11 @@ export const blog18: BlogPost = {
       question: "Is there a free tier for AWS Textract?",
       answer:
         "Yes, for three months: 1,000 pages a month of text detection, 100 pages a month of forms, tables or layout, 100 of AnalyzeExpense, 100 of AnalyzeID and 2,000 of AnalyzeLending. After three months every page is billed at the normal rate.",
+    },
+    {
+      question: "How much does Textract Insights cost?",
+      answer:
+        "Textract Insights, listed as new on AWS's pricing page when we checked on December 16, 2026, costs $8.50 per 1,000 pages for Extraction, $9.50 per 1,000 with page summaries, and $40 per 1,000 for Custom output with up to 30 fields per blueprint. It runs only in US East (N. Virginia) and US West (Oregon), and the AWS free tier is listed for Textract Core only.",
     },
     {
       question: "What languages does AWS Textract support?",

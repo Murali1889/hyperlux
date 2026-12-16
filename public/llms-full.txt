@@ -91,7 +91,7 @@ DocsAPI provides production document intelligence as an HTTP API. Core capabilit
 - [OCR for lending and underwriting](https://docsapi.co/resources/blogs/ocr-for-lending-and-underwriting): What OCR extracts from each loan document, where it fails, and what it never decides.
 - [SMB lending automation tools for document processing](https://docsapi.co/resources/blogs/smb-lending-automation-document-processing): Underwriting platforms vs document AI vs APIs, and a 10-file test packet.
 - [OCR for KYC verification](https://docsapi.co/resources/blogs/ocr-for-kyc-verification): Nine layers of checks, an MRZ worked example, and what auditors expect you to keep.
-- [OCR for passports, ID cards and driver's licenses](https://docsapi.co/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses): MRZ layouts, AAMVA barcodes, check digits and fixes for bad captures.
+- [OCR for passports, ID cards and driver's licenses](https://docsapi.co/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses): What the OCR line on a passport is (the MRZ; the passport number is the first nine characters of line 2), MRZ layouts, AAMVA barcodes, check digits and fixes for bad captures.
 - [Invoice OCR API compared](https://docsapi.co/resources/blogs/invoice-ocr-api): Field names across AWS, Azure, Google and Mindee, official prices per invoice, and validation code.
 - [OCR integration with accounting, CRM and ERP](https://docsapi.co/resources/blogs/ocr-integration-with-accounting-crm-erp): Five steps and field maps for QuickBooks, Xero, NetSuite, SAP and Salesforce.
 - [OCR for tax documents](https://docsapi.co/resources/blogs/ocr-for-tax-documents): W-2 and 1099 box checks, GSTIN, PAN and Aadhaar checks with code.
@@ -128,7 +128,7 @@ DocsAPI provides production document intelligence as an HTTP API. Core capabilit
 
 ### Vendor Comparisons (Cluster D)
 
-- [AWS Textract vs DocsAPI](https://docsapi.co/resources/blogs/aws-textract-vs-docsapi): Full Textract price list per 1,000 pages, its documented limits (six languages, one-page synchronous PDFs), and where each wins
+- [AWS Textract vs DocsAPI](https://docsapi.co/resources/blogs/aws-textract-vs-docsapi): Full Textract Core price list per 1,000 pages (rechecked December 16, 2026), the new Textract Insights prices ($8.50 per 1,000 pages for Extraction, $40 for Custom), its documented limits (six languages, one-page synchronous PDFs), and where each wins
 - [ABBYY FineReader alternative](https://docsapi.co/resources/blogs/abbyy-finereader-alternative): ABBYY alternatives by product: free FineReader replacements, OCR SDK alternatives, IDP platforms, with verified prices
 - [PaddleOCR vs Tesseract vs DocsAPI](https://docsapi.co/resources/blogs/paddleocr-vs-tesseract-vs-docsapi): Side-by-side test of Tesseract 5.5 and PaddleOCR 3.7 (PP-OCRv6) with code and raw outputs, plus benchmark numbers
 

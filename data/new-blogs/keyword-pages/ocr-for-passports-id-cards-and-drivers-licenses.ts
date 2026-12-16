@@ -32,6 +32,11 @@ export const post: BlogPost = {
 
     <p>OCR for ID cards therefore means several reads, not one. Strictly, a barcode is decoded rather than OCRed and a chip is read over NFC, but ID products commonly combine them. The MRZ is printed in OCR-B, a typeface ICAO specifies for machine reading, using only capital letters, digits and a filler character. Trust the sources that check themselves, and use the printed text to cross-check them.</p>
 
+    <h2>What is the OCR line, or OCR number, on a passport?</h2>
+
+    <p>A passport has no separate OCR number. The "OCR" people mean is the machine readable zone: the two lines of capital letters, digits and &lt; fillers along the bottom of the photo page, 44 characters each on a passport booklet. They are printed in OCR-B so a scanner can read them, which is where the name comes from.</p>
+    <p>Your passport number is the first nine characters of the second line, and the tenth character is its check digit. On the ICAO specimen used further down, the second line starts <code>L898902C36</code>: the number is L898902C3 and the 6 is its check digit. If a form asks for the whole OCR line, type both lines exactly as printed, fillers included. One missing &lt; shifts every character after it, and the check digits stop matching.</p>
+
     <h2>Format spec: MRZ layouts and the AAMVA barcode</h2>
 
     <p>This section comes from the standards themselves: ICAO Doc 9303 (8th edition, 2021) and the 2025 AAMVA DL/ID Card Design Standard. The second table shows what data each document gives you and where it sits. Positions count from 1.</p>
@@ -242,8 +247,8 @@ print(check_digit("G12345678"), check_digit("612345678"))  # G and 6 look the sa
   category: "Compliance",
   date: "October 5, 2026",
   datePublished: "2026-10-05T00:00:00.000Z",
-  dateModified: "2026-11-04T00:00:00.000Z",
-  last_updated: "November 4, 2026",
+  dateModified: "2026-12-16T00:00:00.000Z",
+  last_updated: "December 16, 2026",
   readTime: "12 min read",
   author: nupuraUghade,
   primary_keyword: "ocr for passports",
