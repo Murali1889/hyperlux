@@ -210,8 +210,9 @@ export default function FreeOcrPage() {
             <p>
               The best free online OCR depends on what you need. Choose this tool if you want no signup and want the file
               to stay on your device. Choose Google Drive (upload a PDF, then open it with Google Docs) if you want a quick
-              editable document and are comfortable uploading. We tested 11 free tools on one 12-page document, and only 3
-              were worth using; the full results and the traps to avoid are in our <Link href="/resources/blogs/free-online-ocr-tools">free online OCR tools review</Link>.
+              editable document and are comfortable uploading. We tested four free OCR engines, including the one this tool
+              runs, on 54 generated pages, and checked what eight free OCR sites say about limits and uploads; the results are in
+              our <Link href="/resources/blogs/free-online-ocr-tools">free OCR tools test</Link>.
               If you are choosing software for regular or business use, see <Link href="/resources/blogs/best-ocr-software-2026">the best OCR software in 2026 by use case</Link>,
               or answer six questions in the <Link href="/tools/which-ocr">Which OCR should I use selector</Link>.
             </p>

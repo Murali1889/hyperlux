@@ -1,0 +1,105 @@
+{
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "machine": "arm64",
+ "cpu": "Apple M5",
+ "tesseract": "tesseract 5.5.2",
+ "tjs": {
+  "tesseract_js": "5.1.1",
+  "load_seconds": 2.093342458,
+  "psm": "default"
+ },
+ "tjs_psm3": {
+  "tesseract_js": "5.1.1",
+  "load_seconds": 0.1693665,
+  "psm": "3"
+ },
+ "vision": {
+  "default_languages": [
+   "en_US"
+  ],
+  "revision": 3,
+  "supported_languages_accurate": [
+   "en-US",
+   "fr-FR",
+   "it-IT",
+   "de-DE",
+   "es-ES",
+   "pt-BR",
+   "zh-Hans",
+   "zh-Hant",
+   "yue-Hans",
+   "yue-Hant",
+   "ko-KR",
+   "ja-JP",
+   "ru-RU",
+   "uk-UA",
+   "th-TH",
+   "vi-VT",
+   "ar-SA",
+   "ars-SA",
+   "tr-TR",
+   "id-ID",
+   "cs-CZ",
+   "da-DK",
+   "nl-NL",
+   "no-NO",
+   "nn-NO",
+   "nb-NO",
+   "ms-MY",
+   "pl-PL",
+   "ro-RO",
+   "sv-SE",
+   "fi-FI",
+   "hi-IN",
+   "mr-IN"
+  ],
+  "uses_language_correction_default": true
+ },
+ "vision_es": {
+  "default_languages": [
+   "en_US"
+  ],
+  "languages_used": [
+   "es-ES",
+   "en-US"
+  ],
+  "revision": 3,
+  "supported_languages_accurate": [
+   "en-US",
+   "fr-FR",
+   "it-IT",
+   "de-DE",
+   "es-ES",
+   "pt-BR",
+   "zh-Hans",
+   "zh-Hant",
+   "yue-Hans",
+   "yue-Hant",
+   "ko-KR",
+   "ja-JP",
+   "ru-RU",
+   "uk-UA",
+   "th-TH",
+   "vi-VT",
+   "ar-SA",
+   "ars-SA",
+   "tr-TR",
+   "id-ID",
+   "cs-CZ",
+   "da-DK",
+   "nl-NL",
+   "no-NO",
+   "nn-NO",
+   "nb-NO",
+   "ms-MY",
+   "pl-PL",
+   "ro-RO",
+   "sv-SE",
+   "fi-FI",
+   "hi-IN",
+   "mr-IN"
+  ],
+  "uses_language_correction_default": true
+ },
+ "ocrmypdf": "17.15.1"
+}
