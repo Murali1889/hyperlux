@@ -19,7 +19,7 @@ export const post: BlogPost = {
 
     <p>OCR extracts text, numbers and table rows from loan documents: names, dates, dollar amounts, account numbers, transaction lines. It decides nothing about what they mean. Income qualification, debt classification, fraud review and the approve or decline call come from lender policy, underwriting software and people. A wrong reading still feeds a wrong decision.</p>
 
-    <p>Think of four hand-offs. OCR reads the page. A classifier names each document. A rules layer, such as an income calculator or a DTI engine, applies the lender's policy to the extracted fields. A person handles exceptions and signs the decision. OCR for mortgage documents, OCR for mortgage lenders and OCR for loan applications all sit in the first two hand-offs. Everything after them is policy.</p>
+    <p>Think of four hand-offs. OCR reads the page. A classifier names each document (our <a href="/resources/blogs/document-classification-software">document classification software</a> guide compares what those cost). A rules layer, such as an income calculator or a DTI engine, applies the lender's policy to the extracted fields. A person handles exceptions and signs the decision. OCR for mortgage documents, OCR for mortgage lenders and OCR for loan applications all sit in the first two hand-offs. Everything after them is policy.</p>
 
     <h2>Which documents does OCR read in a loan file, and where does it go wrong?</h2>
 

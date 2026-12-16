@@ -54,7 +54,7 @@ export const post: BlogPost = {
         <tr><td>DocsAPI (our product)</td><td>Document API</td><td>Classification and field extraction for SMB lending documents, bank statement tables joined across pages, ID documents, validation</td><td>HTTP API returning JSON</td><td>From $0.02 per page; free 30-day trial for qualified lenders</td></tr>
       </tbody>
     </table>
-    <p>Note that AnalyzeLending is built for mortgage packages; business tax returns and SMB-specific documents are outside what AWS describes for it. For a wider view of document APIs, see our <a href="/resources/blogs/fintech-lending-api-ocr">fintech lending API guide</a>.</p>
+    <p>Note that AnalyzeLending is built for mortgage packages; business tax returns and SMB-specific documents are outside what AWS describes for it. For a wider view of document APIs, see our <a href="/resources/blogs/fintech-lending-api-ocr">fintech lending API guide</a>. If you only need the step that labels each document, our <a href="/resources/blogs/document-classification-software">document classification software comparison</a> lists what Azure, Google and AWS charge for it.</p>
 
     <h2>How do you compare tools on your own deals?</h2>
     <p>Build a 10-file test packet from real (anonymized) applications and run it through every shortlisted tool. Each file tests one thing that breaks in production. A tool that passes all ten on your documents is worth a pilot; demo files prove nothing.</p>
