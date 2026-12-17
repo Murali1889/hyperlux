@@ -120,6 +120,11 @@ print("rows where the running balance does not match:", problems)</code></pre>
     <h2>What about Unstructured?</h2>
     <p>If you are comparing docling vs llamaparse vs unstructured, Unstructured is the third common option: an open-source library (Apache 2.0) for turning documents into clean elements for AI pipelines, with a hosted platform alongside it. Like Docling it can run on your own machines; like LlamaParse it has a paid hosted option. We did not include it in our benchmark, so test it on your own documents before choosing.</p>
 
+    <h2>What about Cohere Parse?</h2>
+    <p>Cohere Parse is a hosted parser from Cohere that turns page images into Markdown for search, RAG and AI agents. The current version, Parse 5.1, came out on December 16, 2026 and costs $1.00 per 1,000 pages on the Cohere API, slightly less than LlamaParse's cheapest tier, Fast, at $1.25. It is a paid service like LlamaParse, but Cohere also offers it for private deployment in your own cloud or on-premises, and through Amazon SageMaker and Microsoft Foundry. It reads 80 languages, up from 9 in Parse 5.0.</p>
+    <p>Three limits matter before you test it. The API accepts images only (a data URI or an image URL), so each PDF page has to be rendered to an image first. The output is Markdown, with tables as HTML and bounding boxes for each element; Cohere's documentation says structured JSON output is not supported. And it returns no confidence scores, so nothing in the response flags which values to check.</p>
+    <p>On accuracy, Cohere reports an average of 78.5 across 12 benchmarks, nine public and three of its own. By its numbers, Parse 5.1 beats Google Cloud Document AI by 3.3 points, Mistral OCR 4.1 by 5.3 and Azure Document Intelligence by 8.9, and trails only Claude Opus 5.5. On LlamaIndex's ParseBench 2 it scores 88.1, against 84.5 for Mistral OCR 4.1 and 82.4 for Google Cloud Document AI. These are Cohere's runs, not ours, and Parse 5.1 came out after our benchmark, so try it on your own documents before choosing.</p>
+
     <h2>Should you self-host or use a hosted parser?</h2>
     <p>Self-host (Docling or open-source Unstructured) when documents may not leave your network or volume is high and you have engineers to run it. Use a hosted parser (LlamaParse, or LlamaParse's private cloud option for enterprises) when you would rather pay per page than run servers. Our laptop test showed how much self-hosting speed depends on hardware.</p>
     <p>For a regulated team, the real checklist is data residency, retention, audit logging and who can see the files, not the parser's feature list.</p>
@@ -139,6 +144,7 @@ print("rows where the running balance does not match:", problems)</code></pre>
     <ul>
       <li>Docling: features, formats, license and history from the <a href="https://github.com/docling-project/docling" target="_blank" rel="noopener">Docling GitHub repository</a>; version and release date from its releases, read September 28, 2026.</li>
       <li>LlamaParse: plans and credit price from the <a href="https://www.llamaindex.ai/pricing" target="_blank" rel="noopener">LlamaIndex pricing page</a>; credits per page from the <a href="https://developers.llamaindex.ai/llamaparse/general/pricing/" target="_blank" rel="noopener">LlamaParse pricing documentation</a>; tier guidance from the <a href="https://developers.llamaindex.ai/llamaparse/parse/guides/tiers/" target="_blank" rel="noopener">tiers guide</a>.</li>
+      <li>Cohere Parse: price, inputs, outputs, languages and limits from the <a href="https://docs.cohere.com/v2/docs/parse" target="_blank" rel="noopener">Parse documentation</a>; release date and benchmark scores from Cohere's <a href="https://cohere.com/blog/parse-5-1" target="_blank" rel="noopener">Parse 5.1 announcement</a>, both read December 17, 2026.</li>
       <li>Unstructured: license and description from the <a href="https://github.com/Unstructured-IO/unstructured" target="_blank" rel="noopener">Unstructured GitHub repository</a>.</li>
       <li>Our Docling test: run September 28, 2026 as described above, on a synthetic statement, so it shows behavior, not an accuracy rate. Benchmark numbers come from our <a href="/resources/blogs/ocr-accuracy-benchmark-2026">OCR accuracy benchmark</a>. Textract prices from AWS's public price list.</li>
     </ul>
@@ -149,8 +155,8 @@ print("rows where the running balance does not match:", problems)</code></pre>
   category: "AI Document Intelligence",
   date: "June 17, 2026",
   datePublished: "2026-06-17T00:00:00.000Z",
-  dateModified: "2026-11-10T00:00:00.000Z",
-  last_updated: "November 10, 2026",
+  dateModified: "2026-12-17T00:00:00.000Z",
+  last_updated: "December 17, 2026",
   readTime: "12 min read",
   author: nupuraUghade,
   primary_keyword: "docling",

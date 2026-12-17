@@ -115,7 +115,7 @@ DocsAPI provides production document intelligence as an HTTP API. Core capabilit
 
 - [Context engineering for document AI](https://docsapi.co/resources/blogs/context-engineering-document-ai): Chunk retrieval vs a table of extracted fields, tested on 240 and 2,400 generated invoices
 - [Document detection: the step everyone skips before OCR](https://docsapi.co/resources/blogs/document-detection-before-ocr): Pre-processing wins
-- [Docling vs LlamaParse vs DocsAPI: honest comparison](https://docsapi.co/resources/blogs/docling-vs-llamaparse-vs-docsapi): 1,200-document benchmark, LlamaParse credit prices, and a Docling run on a 3-page bank statement with code
+- [Docling vs LlamaParse vs DocsAPI: honest comparison](https://docsapi.co/resources/blogs/docling-vs-llamaparse-vs-docsapi): 1,200-document benchmark, LlamaParse credit prices, Cohere Parse 5.1's price and limits, and a Docling run on a 3-page bank statement with code
 - [Data normalization for extracted documents](https://docsapi.co/resources/blogs/data-normalization-extracted-documents): Post-extraction step
 - [VLM vs OCR: when to use a vision-language model](https://docsapi.co/resources/blogs/vlm-vs-ocr): Cost vs accuracy tradeoff
 

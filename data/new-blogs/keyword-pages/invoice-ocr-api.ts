@@ -85,6 +85,8 @@ export const post: BlogPost = {
       </tbody>
     </table>
 
+    <p>What about a general parser such as Cohere Parse 5.1, released December 16, 2026? At $1.00 per 1,000 pages it costs a tenth of the AWS and Azure invoice price, but it is not an invoice API. It returns each page as Markdown, with tables as HTML, not named fields such as InvoiceTotal. It gives no confidence scores, and its API takes page images, not PDFs. You would need your own step to find the vendor, totals and line items in that Markdown before running the checks below.</p>
+
     <h2>How do you check invoice OCR API output before posting it?</h2>
     <p>Map every API's field names to your own, then check that each line's quantity times unit price equals its amount, that lines plus tax plus shipping minus discount equal the total, and that the due date matches the payment terms. These three checks catch most misreads before they become wrong payments.</p>
     <p>Here is the code we ran, on an example invoice that contains a typical OCR misread (600.00 read as 6000.00 on line 3):</p>
@@ -139,7 +141,8 @@ lines + tax + shipping - discount = 10217.13 but total is 4817.13</code></pre>
       <li>Azure: capabilities and limits from <a href="https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice" target="_blank" rel="noopener">Invoice data extraction</a>; field names from Microsoft's published <a href="https://github.com/Azure-Samples/document-intelligence-code-samples/blob/main/schema/2024-11-30-ga/invoice.md" target="_blank" rel="noopener">invoice model schema</a>; prices from Microsoft's public retail prices API (East US).</li>
       <li>Google: field names and languages from the <a href="https://docs.cloud.google.com/document-ai/docs/processors-list" target="_blank" rel="noopener">Document AI processor list</a>; price and the 10-page count rule from <a href="https://cloud.google.com/document-ai/pricing" target="_blank" rel="noopener">Document AI pricing</a>.</li>
       <li>Mindee: field names from its <a href="https://docs.mindee.com/use-cases/extraction-models/invoice" target="_blank" rel="noopener">invoice model documentation</a>; plans from <a href="https://www.mindee.com/pricing" target="_blank" rel="noopener">Mindee pricing</a>. Veryfi: plans from <a href="https://www.veryfi.com/pricing/" target="_blank" rel="noopener">Veryfi pricing</a>.</li>
-      <li>All pages read on September 28, 2026. The validation code was run on the example invoice shown; the invoice is illustrative, not real customer data. DocsAPI facts come from our own published product information.</li>
+      <li>Cohere: price, inputs and output format from the <a href="https://docs.cohere.com/v2/docs/parse" target="_blank" rel="noopener">Parse documentation</a> and the <a href="https://cohere.com/blog/parse-5-1" target="_blank" rel="noopener">Parse 5.1 announcement</a>, read December 17, 2026.</li>
+      <li>All other pages read on September 28, 2026. The validation code was run on the example invoice shown; the invoice is illustrative, not real customer data. DocsAPI facts come from our own published product information.</li>
     </ul>
   `,
   image: "/images/ocr-api.png",
