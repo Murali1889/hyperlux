@@ -1,0 +1,85 @@
+row_type,language,language_code,ocr_language_selected,script,font,condition,image_width_px,image_height_px,ground_truth_chars,ground_truth_words,ocr_chars,cer_percent,word_accuracy_percent,mean_confidence,recognize_seconds,repeat_identical,status,cer_percent_lenient,word_accuracy_percent_lenient
+correct_language,Hindi,hin,hin,Devanagari,Kohinoor Devanagari,clean,1960,1160,814,150,814,0.5,97.3,92,1.36,yes,ok,0.5,97.3
+correct_language,Hindi,hin,hin,Devanagari,Kohinoor Devanagari,small,980,313,814,150,813,0.4,98.0,86,0.71,yes,ok,0.2,98.7
+correct_language,Hindi,hin,hin,Devanagari,Kohinoor Devanagari,photo,1990,1211,814,150,815,0.5,97.3,92,1.55,yes,ok,0.5,97.3
+correct_language,Hindi,hin,hin,Devanagari,Devanagari Sangam MN,clean,1960,1160,814,150,814,0.2,98.7,92,1.28,yes,ok,0.2,98.7
+correct_language,Hindi,hin,hin,Devanagari,Devanagari Sangam MN,small,980,313,814,150,810,2.7,86.0,84,0.69,yes,ok,2.7,86.0
+correct_language,Hindi,hin,hin,Devanagari,Devanagari Sangam MN,photo,1990,1211,814,150,813,0.4,98.0,90,1.52,yes,ok,0.4,98.0
+wrong_language_eng,Hindi,hin,eng,Devanagari,Kohinoor Devanagari,clean,1960,1160,814,150,569,80.7,0.0,30,1.64,yes,ok,80.7,0.0
+correct_language,Telugu,tel,tel,Telugu,Kohinoor Telugu,clean,1960,1230,807,80,808,1.5,87.5,88,1.15,yes,ok,1.4,88.8
+correct_language,Telugu,tel,tel,Telugu,Kohinoor Telugu,small,980,334,807,80,808,1.5,87.5,86,0.72,yes,ok,1.4,88.8
+correct_language,Telugu,tel,tel,Telugu,Kohinoor Telugu,photo,1992,1281,807,80,809,1.6,86.3,85,1.54,yes,ok,1.5,87.5
+correct_language,Telugu,tel,tel,Telugu,Telugu Sangam MN,clean,1960,1370,807,80,808,1.9,82.5,84,1.22,yes,ok,1.7,83.8
+correct_language,Telugu,tel,tel,Telugu,Telugu Sangam MN,small,980,355,807,80,808,1.7,86.3,87,0.77,yes,ok,1.6,86.3
+correct_language,Telugu,tel,tel,Telugu,Telugu Sangam MN,photo,1996,1421,807,80,809,2.4,80.0,84,1.62,yes,ok,2.2,81.3
+wrong_language_eng,Telugu,tel,eng,Telugu,Kohinoor Telugu,clean,1960,1230,807,80,519,86.6,0.0,21,1.72,yes,ok,86.6,0.0
+correct_language,Tamil,tam,tam,Tamil,Tamil Sangam MN,clean,1960,1440,929,94,977,5.4,46.8,92,0.93,yes,ok,0.2,97.9
+correct_language,Tamil,tam,tam,Tamil,Tamil Sangam MN,small,980,355,929,94,978,5.4,47.9,88,0.45,yes,ok,0.2,97.9
+correct_language,Tamil,tam,tam,Tamil,Tamil Sangam MN,photo,1998,1491,929,94,977,5.2,48.9,93,1.28,yes,ok,0.0,100.0
+correct_language,Tamil,tam,tam,Tamil,Tamil MN,clean,1960,1512,929,94,977,5.2,48.9,93,0.98,yes,ok,0.0,100.0
+correct_language,Tamil,tam,tam,Tamil,Tamil MN,small,980,376,929,94,981,5.7,46.8,86,0.48,yes,ok,0.5,94.7
+correct_language,Tamil,tam,tam,Tamil,Tamil MN,photo,1999,1563,929,94,977,5.4,48.9,93,1.38,yes,ok,0.2,97.9
+wrong_language_eng,Tamil,tam,eng,Tamil,Tamil Sangam MN,clean,1960,1440,929,94,842,90.0,0.0,15,2.47,yes,ok,90.0,0.0
+correct_language,Bengali,ben,ben,Bengali,Kohinoor Bangla,clean,1960,1160,697,103,694,1.1,94.2,92,1.11,yes,ok,0.4,97.1
+correct_language,Bengali,ben,ben,Bengali,Kohinoor Bangla,small,980,334,697,103,692,2.2,92.2,87,0.73,yes,ok,1.4,95.1
+correct_language,Bengali,ben,ben,Bengali,Kohinoor Bangla,photo,1990,1211,697,103,692,1.6,91.3,92,1.35,yes,ok,0.9,94.2
+correct_language,Bengali,ben,ben,Bengali,Bangla Sangam MN,clean,1960,1090,697,103,692,1.3,93.2,92,1.09,yes,ok,0.6,96.1
+correct_language,Bengali,ben,ben,Bengali,Bangla Sangam MN,small,980,313,697,103,687,3.0,83.5,88,0.68,yes,ok,2.3,86.4
+correct_language,Bengali,ben,ben,Bengali,Bangla Sangam MN,photo,1988,1141,697,103,693,1.9,92.2,91,1.31,yes,ok,1.2,95.1
+wrong_language_eng,Bengali,ben,eng,Bengali,Kohinoor Bangla,clean,1960,1160,697,103,436,83.8,0.0,25,1.46,yes,ok,83.7,0.0
+correct_language,Marathi,mar,mar,Devanagari,Kohinoor Devanagari,clean,1960,1230,898,130,895,0.6,93.8,91,1.51,yes,ok,0.6,93.8
+correct_language,Marathi,mar,mar,Devanagari,Kohinoor Devanagari,small,980,334,898,130,891,1.3,90.8,87,0.78,yes,ok,1.2,90.8
+correct_language,Marathi,mar,mar,Devanagari,Kohinoor Devanagari,photo,1992,1281,898,130,897,1.0,90.8,93,1.75,yes,ok,0.8,92.3
+correct_language,Marathi,mar,mar,Devanagari,Devanagari Sangam MN,clean,1960,1230,898,130,897,0.7,93.8,92,1.40,yes,ok,0.7,93.8
+correct_language,Marathi,mar,mar,Devanagari,Devanagari Sangam MN,small,980,313,898,130,884,3.0,83.8,79,0.76,yes,ok,3.0,83.8
+correct_language,Marathi,mar,mar,Devanagari,Devanagari Sangam MN,photo,1992,1281,898,130,893,0.7,93.8,91,1.66,yes,ok,0.7,93.8
+wrong_language_eng,Marathi,mar,eng,Devanagari,Kohinoor Devanagari,clean,1960,1230,898,130,473,87.4,0.0,23,1.41,yes,ok,87.4,0.0
+correct_language,Kannada,kan,kan,Kannada,Kannada Sangam MN,clean,1960,1370,763,87,763,2.0,83.9,91,1.01,yes,ok,2.0,83.9
+correct_language,Kannada,kan,kan,Kannada,Kannada Sangam MN,small,980,334,763,87,763,1.4,89.7,85,0.53,yes,ok,1.4,89.7
+correct_language,Kannada,kan,kan,Kannada,Kannada Sangam MN,photo,1996,1421,763,87,764,1.6,87.4,89,1.31,yes,ok,1.6,87.4
+correct_language,Kannada,kan,kan,Kannada,Kannada MN,clean,1960,1160,763,87,764,2.4,85.1,87,0.98,yes,ok,2.4,85.1
+correct_language,Kannada,kan,kan,Kannada,Kannada MN,small,980,334,763,87,761,0.8,95.4,88,0.50,yes,ok,0.8,95.4
+correct_language,Kannada,kan,kan,Kannada,Kannada MN,photo,1990,1211,763,87,763,1.0,92.0,89,1.22,yes,ok,1.0,92.0
+wrong_language_eng,Kannada,kan,eng,Kannada,Kannada Sangam MN,clean,1960,1370,763,87,557,87.2,0.0,20,1.93,yes,ok,87.2,0.0
+correct_language,Malayalam,mal,mal,Malayalam,Malayalam Sangam MN,clean,1960,1462,838,70,829,2.3,87.1,86,1.15,yes,ok,2.0,88.6
+correct_language,Malayalam,mal,mal,Malayalam,Malayalam Sangam MN,small,980,361,838,70,811,4.9,78.6,68,0.56,yes,ok,4.3,81.4
+correct_language,Malayalam,mal,mal,Malayalam,Malayalam Sangam MN,photo,1998,1513,838,70,831,2.7,78.6,80,1.44,yes,ok,2.8,78.6
+correct_language,Malayalam,mal,mal,Malayalam,Malayalam MN,clean,1960,1534,838,70,828,1.4,92.9,88,1.20,yes,ok,0.7,95.7
+correct_language,Malayalam,mal,mal,Malayalam,Malayalam MN,small,980,361,838,70,820,3.8,72.9,73,0.58,yes,ok,3.8,72.9
+correct_language,Malayalam,mal,mal,Malayalam,Malayalam MN,photo,2000,1585,838,70,833,0.8,94.3,82,1.50,yes,ok,0.9,94.3
+wrong_language_eng,Malayalam,mal,eng,Malayalam,Malayalam Sangam MN,clean,1960,1462,838,70,778,91.6,0.0,20,2.07,yes,ok,91.7,0.0
+correct_language,Gujarati,guj,guj,Gujarati,Kohinoor Gujarati,clean,1960,1160,735,113,735,0.8,95.6,91,0.81,yes,ok,0.8,95.6
+correct_language,Gujarati,guj,guj,Gujarati,Kohinoor Gujarati,small,980,313,735,113,705,5.6,76.1,78,0.43,yes,ok,5.6,76.1
+correct_language,Gujarati,guj,guj,Gujarati,Kohinoor Gujarati,photo,1990,1211,735,113,736,0.7,95.6,91,1.07,yes,ok,0.5,96.5
+correct_language,Gujarati,guj,guj,Gujarati,Gujarati Sangam MN,clean,1960,1160,735,113,736,1.0,91.2,91,0.82,yes,ok,1.0,91.2
+correct_language,Gujarati,guj,guj,Gujarati,Gujarati Sangam MN,small,980,313,735,113,720,3.3,79.6,77,0.42,yes,ok,3.3,79.6
+correct_language,Gujarati,guj,guj,Gujarati,Gujarati Sangam MN,photo,1990,1211,735,113,735,1.1,93.8,91,1.10,yes,ok,1.1,93.8
+wrong_language_eng,Gujarati,guj,eng,Gujarati,Kohinoor Gujarati,clean,1960,1160,735,113,580,83.8,0.0,29,1.42,yes,ok,83.8,0.0
+correct_language,Punjabi (Gurmukhi),pan,pan,Gurmukhi,Gurmukhi Sangam MN,clean,1960,1300,922,195,921,0.7,97.4,94,1.61,yes,ok,0.7,97.4
+correct_language,Punjabi (Gurmukhi),pan,pan,Gurmukhi,Gurmukhi Sangam MN,small,980,334,922,195,915,2.0,88.2,91,0.84,yes,ok,2.0,88.2
+correct_language,Punjabi (Gurmukhi),pan,pan,Gurmukhi,Gurmukhi Sangam MN,photo,1994,1351,922,195,917,1.0,94.4,93,1.68,yes,ok,1.0,94.4
+correct_language,Punjabi (Gurmukhi),pan,pan,Gurmukhi,Gurmukhi MN,clean,1960,1300,922,195,919,0.3,97.4,94,1.58,yes,ok,0.3,97.4
+correct_language,Punjabi (Gurmukhi),pan,pan,Gurmukhi,Gurmukhi MN,small,980,334,922,195,916,1.2,92.3,92,0.84,yes,ok,1.2,92.3
+correct_language,Punjabi (Gurmukhi),pan,pan,Gurmukhi,Gurmukhi MN,photo,1994,1351,922,195,917,1.3,91.3,92,1.67,yes,ok,1.3,91.3
+wrong_language_eng,Punjabi (Gurmukhi),pan,eng,Gurmukhi,Gurmukhi Sangam MN,clean,1960,1300,922,195,711,78.4,1.5,34,2.05,yes,ok,78.4,1.5
+correct_language,Urdu,urd,urd,Arabic (Urdu),Noto Nastaliq Urdu,clean,1960,1160,727,162,633,27.1,33.3,52,0.73,yes,ok,27.1,33.3
+correct_language,Urdu,urd,urd,Arabic (Urdu),Noto Nastaliq Urdu,small,980,313,727,162,769,49.5,14.8,49,0.65,yes,ok,49.5,14.8
+correct_language,Urdu,urd,urd,Arabic (Urdu),Noto Nastaliq Urdu,photo,1990,1211,727,162,492,43.7,17.9,49,1.22,yes,ok,43.7,17.9
+correct_language,Urdu,urd,urd,Arabic (Urdu),Geeza Pro,clean,1960,1160,727,162,734,2.9,89.5,87,1.07,yes,ok,2.9,89.5
+correct_language,Urdu,urd,urd,Arabic (Urdu),Geeza Pro,small,980,313,727,162,722,3.4,87.7,85,0.67,yes,ok,3.4,87.7
+correct_language,Urdu,urd,urd,Arabic (Urdu),Geeza Pro,photo,1990,1211,727,162,729,2.9,89.5,86,1.32,yes,ok,2.9,89.5
+wrong_language_eng,Urdu,urd,eng,Arabic (Urdu),Noto Nastaliq Urdu,clean,1960,1160,727,162,233,90.6,0.0,31,0.96,yes,ok,90.6,0.0
+correct_language,Arabic,ara,ara,Arabic,Geeza Pro,clean,1960,1160,697,130,697,0.7,96.2,91,1.06,yes,ok,0.7,96.2
+correct_language,Arabic,ara,ara,Arabic,Geeza Pro,small,980,313,697,130,695,1.0,93.1,85,0.67,yes,ok,1.0,93.1
+correct_language,Arabic,ara,ara,Arabic,Geeza Pro,photo,1990,1211,697,130,697,0.7,96.2,89,1.29,yes,ok,0.7,96.2
+correct_language,Arabic,ara,ara,Arabic,Baghdad,clean,1960,948,697,130,692,1.7,93.8,88,0.92,yes,ok,1.7,93.8
+correct_language,Arabic,ara,ara,Arabic,Baghdad,small,980,313,697,130,683,4.9,80.8,77,0.59,yes,ok,4.9,80.8
+correct_language,Arabic,ara,ara,Arabic,Baghdad,photo,1985,999,697,130,697,2.2,91.5,88,1.13,yes,ok,2.2,91.5
+wrong_language_eng,Arabic,ara,eng,Arabic,Geeza Pro,clean,1960,1160,697,130,596,85.1,1.5,27,1.33,yes,ok,85.1,1.5
+correct_language,Sanskrit,san,san,Devanagari,Kohinoor Devanagari,clean,1960,1090,738,70,731,3.0,75.7,80,0.57,yes,ok,2.6,78.6
+correct_language,Sanskrit,san,san,Devanagari,Kohinoor Devanagari,small,980,313,738,70,658,15.0,38.6,50,0.29,yes,ok,14.8,41.4
+correct_language,Sanskrit,san,san,Devanagari,Kohinoor Devanagari,photo,1988,1141,738,70,724,3.9,75.7,79,0.84,yes,ok,3.5,78.6
+correct_language,Sanskrit,san,san,Devanagari,Devanagari Sangam MN,clean,1960,1090,738,70,741,1.6,82.9,84,0.57,yes,ok,1.2,85.7
+correct_language,Sanskrit,san,san,Devanagari,Devanagari Sangam MN,small,980,313,738,70,638,18.8,34.3,44,0.29,yes,ok,18.7,35.7
+correct_language,Sanskrit,san,san,Devanagari,Devanagari Sangam MN,photo,1988,1141,738,70,732,2.4,81.4,81,0.82,yes,ok,2.0,84.3
+wrong_language_eng,Sanskrit,san,eng,Devanagari,Kohinoor Devanagari,clean,1960,1090,738,70,454,87.4,0.0,21,1.33,yes,ok,87.4,0.0

@@ -1,0 +1,1070 @@
+{
+  "browserVersion": "153.0.8010.12",
+  "renderedAt": "2026-12-17T07:54:31.875Z",
+  "languages": {
+    "hin": {
+      "Kohinoor Devanagari": {
+        "requestedFont": "Kohinoor Devanagari",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "e345b5221ca037472584095ee65ec8b3bbee1d4820b10858f6e449cd274c5618",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Devanagari",
+                "postScriptName": "KohinoorDevanagari-Regular",
+                "glyphs": 677
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "057abd1272d4226b2f6fffe41ccf438e55a61063bf5c90c8d49263524b3e521c",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Devanagari",
+                "postScriptName": "KohinoorDevanagari-Regular",
+                "glyphs": 680
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "2e271637a1f99586a098fbb67506291587d68fcc2c40c82148036edbc0d8dba6",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Devanagari Sangam MN": {
+        "requestedFont": "Devanagari Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "b9523f5a456f54b9d02ed493482e1ea3b8922836b7dd934b5473ab76237dc6da",
+            "platformFonts": [
+              {
+                "familyName": "Devanagari Sangam MN",
+                "postScriptName": "DevanagariSangamMN",
+                "glyphs": 677
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "e600ed2d6d34461b81e55827a11313d4e6bcdd1a36bcf93eef0af40637fe4a25",
+            "platformFonts": [
+              {
+                "familyName": "Devanagari Sangam MN",
+                "postScriptName": "DevanagariSangamMN",
+                "glyphs": 680
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "89990fea4acbf3c4c0926c8ace299f8f5a9c4e084625634ea87885fcba299f6f",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "tel": {
+      "Kohinoor Telugu": {
+        "requestedFont": "Kohinoor Telugu",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1230,
+            "sha256": "e87d8d8ed4597b6fc609d0d619095bcc9f4e1ef6b507fd1903d0e3d6215d38ed",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Telugu",
+                "postScriptName": "KohinoorTelugu-Regular",
+                "glyphs": 539
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "5a02f31a5fa5ef90da03a2372e784730a6e048ce2533528595ad33865129898f",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Telugu",
+                "postScriptName": "KohinoorTelugu-Regular",
+                "glyphs": 542
+              }
+            ]
+          },
+          "photo": {
+            "width": 1992,
+            "height": 1281,
+            "sha256": "575472fc22bab562566d5ed02a3bfe674c91e621384c7d86eec742a8df5cd768",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Telugu Sangam MN": {
+        "requestedFont": "Telugu Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1370,
+            "sha256": "cec396221ced8e51fd2334875e4f5e37dd223efd1949d058940c4df76a3bbc82",
+            "platformFonts": [
+              {
+                "familyName": "Telugu Sangam MN",
+                "postScriptName": "TeluguSangamMN",
+                "glyphs": 532
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 355,
+            "sha256": "ddd58bd430aecaa25b502c0d0c94bd6aa4b75e767f130eec6bbf7cdfd711dc3c",
+            "platformFonts": [
+              {
+                "familyName": "Telugu Sangam MN",
+                "postScriptName": "TeluguSangamMN",
+                "glyphs": 536
+              }
+            ]
+          },
+          "photo": {
+            "width": 1996,
+            "height": 1421,
+            "sha256": "930cb6bfc777142b7bac6ef5fd9044c57d5f99770d866ae54682c61e5bfbbeac",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "tam": {
+      "Tamil Sangam MN": {
+        "requestedFont": "Tamil Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1440,
+            "sha256": "c929a4177174ef6916452825c71dadf5ce27695610fdd0e3c88548e566686d54",
+            "platformFonts": [
+              {
+                "familyName": "Tamil Sangam MN",
+                "postScriptName": "TamilSangamMN",
+                "glyphs": 675
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 355,
+            "sha256": "8d6038faa77974a565fd4682ad78994ca3b81078f46b2c604f00f2f94b1e60c4",
+            "platformFonts": [
+              {
+                "familyName": "Tamil Sangam MN",
+                "postScriptName": "TamilSangamMN",
+                "glyphs": 680
+              }
+            ]
+          },
+          "photo": {
+            "width": 1998,
+            "height": 1491,
+            "sha256": "6608a950a612e52cdd15bef2b2c45eb2eeadd9ba05d5b8cd3ff43ac560ed7f1b",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Tamil MN": {
+        "requestedFont": "Tamil MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1512,
+            "sha256": "883fc938ddefbbb812dd14f10316e169086eb11d0c777cb975cf231561ad2b7e",
+            "platformFonts": [
+              {
+                "familyName": "Tamil MN",
+                "postScriptName": "TamilMN",
+                "glyphs": 674
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 376,
+            "sha256": "e5a18247692a0b0ae6ca26af4caf0ed97ef7740aa414ba33b0265b638e22429c",
+            "platformFonts": [
+              {
+                "familyName": "Tamil MN",
+                "postScriptName": "TamilMN",
+                "glyphs": 679
+              }
+            ]
+          },
+          "photo": {
+            "width": 1999,
+            "height": 1563,
+            "sha256": "42adf4d2d102fd969213849a5c9df3c10092dd44f96fbb10f174620338e30c9f",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "ben": {
+      "Kohinoor Bangla": {
+        "requestedFont": "Kohinoor Bangla",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "cc35910a1c5354e07b800374616aebc3a2a89cc406bde21ca211f071b2a69ece",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Bangla",
+                "postScriptName": "KohinoorBangla-Regular",
+                "glyphs": 613
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "2a2dfab2b9d152e8f1589d984e67e92eea8e249d6bade3f495b97dbaf6fcf134",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Bangla",
+                "postScriptName": "KohinoorBangla-Regular",
+                "glyphs": 615
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "bbd7f1f0fd10049fc72c2951721e48f483dda838f02b2c463495d1aaeab3f6ff",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Bangla Sangam MN": {
+        "requestedFont": "Bangla Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1090,
+            "sha256": "ece0f644a7e25f343c04a0eee4ba5924944fb36871691e6ec3746fd3313b574a",
+            "platformFonts": [
+              {
+                "familyName": "Bangla Sangam MN",
+                "postScriptName": "BanglaSangamMN",
+                "glyphs": 613
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "1f7b384b67e9820a47bb710da1df04a5efe2dc00b364f5d40e8882cf7ac696e7",
+            "platformFonts": [
+              {
+                "familyName": "Bangla Sangam MN",
+                "postScriptName": "BanglaSangamMN",
+                "glyphs": 615
+              }
+            ]
+          },
+          "photo": {
+            "width": 1988,
+            "height": 1141,
+            "sha256": "503b3031079a0d41feeed920af051c5544236541fad987d3c572c591ed18ec12",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "mar": {
+      "Kohinoor Devanagari": {
+        "requestedFont": "Kohinoor Devanagari",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1230,
+            "sha256": "c16f5e861b1108aa38ae83c7c52ee866c144b9cc730a058bde9da4fd8ab3a580",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Devanagari",
+                "postScriptName": "KohinoorDevanagari-Regular",
+                "glyphs": 741
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "a2fb0d70e68855f8bce9b63e337657c2419c4027f0f4c996a757d8603f21de1f",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Devanagari",
+                "postScriptName": "KohinoorDevanagari-Regular",
+                "glyphs": 744
+              }
+            ]
+          },
+          "photo": {
+            "width": 1992,
+            "height": 1281,
+            "sha256": "36a6e1269ed4f82367715dab1e7ea2860a7d067a9c0829a82c303a159f83414b",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Devanagari Sangam MN": {
+        "requestedFont": "Devanagari Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1230,
+            "sha256": "69de359295831a65e6c8b54f979253aa2eaf7ffa79ee4b871ae05c94d8116863",
+            "platformFonts": [
+              {
+                "familyName": "Devanagari Sangam MN",
+                "postScriptName": "DevanagariSangamMN",
+                "glyphs": 743
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "f170b9bb71271293de50cb2b2e629965e2cdc3d48570caa1874a1c4d21443d61",
+            "platformFonts": [
+              {
+                "familyName": "Devanagari Sangam MN",
+                "postScriptName": "DevanagariSangamMN",
+                "glyphs": 747
+              }
+            ]
+          },
+          "photo": {
+            "width": 1992,
+            "height": 1281,
+            "sha256": "012d8bad51b1386ec2055abc67e52579db821f1c28a5bd544c2ee434b6cfa698",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "kan": {
+      "Kannada Sangam MN": {
+        "requestedFont": "Kannada Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1370,
+            "sha256": "0cfe38e587fb555bb3f29b492a5d34a91783de26d2e651cf5e35f6d8e7e17387",
+            "platformFonts": [
+              {
+                "familyName": "Kannada Sangam MN",
+                "postScriptName": "KannadaSangamMN",
+                "glyphs": 696
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "7174469f09ddc090ebb431634c9c6d3b3769bfc8ebd50babdd2bda53b7299fe1",
+            "platformFonts": [
+              {
+                "familyName": "Kannada Sangam MN",
+                "postScriptName": "KannadaSangamMN",
+                "glyphs": 702
+              }
+            ]
+          },
+          "photo": {
+            "width": 1996,
+            "height": 1421,
+            "sha256": "9809ae69673897ba75811c5a8a25d6ffbae3dc493539c8188d68ad9468df6e6c",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Kannada MN": {
+        "requestedFont": "Kannada MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "e9f9bbbd07d60154208d39a6f713f035c210e1bbd6fd7f649c9583677440c18c",
+            "platformFonts": [
+              {
+                "familyName": "Kannada MN",
+                "postScriptName": "KannadaMN",
+                "glyphs": 700
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "776e5ccb426c1dae931f6dbf1c013733853b5c9d5be1645b9f3b33b2d59ec605",
+            "platformFonts": [
+              {
+                "familyName": "Kannada MN",
+                "postScriptName": "KannadaMN",
+                "glyphs": 701
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "6c87a1969a4fe788dc342d384766e43ca985d8313d291719c1009af842843792",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "mal": {
+      "Malayalam Sangam MN": {
+        "requestedFont": "Malayalam Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1462,
+            "sha256": "1523680f59ee393702496861de245e26ce4b14177f4158a5dd319117ee489e5a",
+            "platformFonts": [
+              {
+                "familyName": "Malayalam Sangam MN",
+                "postScriptName": "MalayalamSangamMN",
+                "glyphs": 666
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 361,
+            "sha256": "f6e6fec0fc07e7426f80ae91c2d1f557f87e3dd6420f583eaa13cfced8ccd1c1",
+            "platformFonts": [
+              {
+                "familyName": "Malayalam Sangam MN",
+                "postScriptName": "MalayalamSangamMN",
+                "glyphs": 671
+              }
+            ]
+          },
+          "photo": {
+            "width": 1998,
+            "height": 1513,
+            "sha256": "91ddb0188ff971be7ddc55a0baa9c0d4938346fc12f5e94dabd7fe7173f8c1e3",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Malayalam MN": {
+        "requestedFont": "Malayalam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1534,
+            "sha256": "30c0fdca00c526ccb90f69194b04b66d6e8e42a0f77c79ddc8dd7c1302092bf0",
+            "platformFonts": [
+              {
+                "familyName": "Malayalam MN",
+                "postScriptName": "MalayalamMN",
+                "glyphs": 665
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 361,
+            "sha256": "7d42c27c2afe969ba8970ce5ebf552e779a98aedd3e6807916b061c789620485",
+            "platformFonts": [
+              {
+                "familyName": "Malayalam MN",
+                "postScriptName": "MalayalamMN",
+                "glyphs": 671
+              }
+            ]
+          },
+          "photo": {
+            "width": 2000,
+            "height": 1585,
+            "sha256": "cf1ab0d536ee46acf6e38f9a46e2b6c0e4324a91ae020c1f1071acf69cbd26d5",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "guj": {
+      "Kohinoor Gujarati": {
+        "requestedFont": "Kohinoor Gujarati",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "bc7472f7f9cc1e6ab76eb16d693f11ebd736ae99f7890dec8e3c56e9599f1af1",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Gujarati",
+                "postScriptName": "KohinoorGujarati-Regular",
+                "glyphs": 663
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "b31271c1dd4331ccc13700304659a29aa7e7bded9359d214c6237f98065a0fc0",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Gujarati",
+                "postScriptName": "KohinoorGujarati-Regular",
+                "glyphs": 666
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "a348623275ed78b351d9ba3ae23e97440e3244521b0e713576af01244778db08",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Gujarati Sangam MN": {
+        "requestedFont": "Gujarati Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "73342a7b7a4de9544459a97fe062fb3424374c1a013df4760d28d70e1c416bd6",
+            "platformFonts": [
+              {
+                "familyName": "Gujarati Sangam MN",
+                "postScriptName": "GujaratiSangamMN",
+                "glyphs": 655
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "33d0d88ab93d88c6de20de2a6a3b4a3357a4f23499cb7a598f3c900451b35a6b",
+            "platformFonts": [
+              {
+                "familyName": "Gujarati Sangam MN",
+                "postScriptName": "GujaratiSangamMN",
+                "glyphs": 658
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "b701aa270a1b5f15de34ef8eb71b6c347612b42035b73de62f0c197d3d624dbb",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "pan": {
+      "Gurmukhi Sangam MN": {
+        "requestedFont": "Gurmukhi Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1300,
+            "sha256": "625ec13762d42abf9675c6ad2f87712a870397fdcdc161c4a8b623ccf0fd1408",
+            "platformFonts": [
+              {
+                "familyName": "Gurmukhi Sangam MN",
+                "postScriptName": "GurmukhiSangamMN",
+                "glyphs": 842
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "9e997e55e93cc0e846cbce24f7e304906fa97622e04b8cc31c889d7b4236d2b3",
+            "platformFonts": [
+              {
+                "familyName": "Gurmukhi Sangam MN",
+                "postScriptName": "GurmukhiSangamMN",
+                "glyphs": 846
+              }
+            ]
+          },
+          "photo": {
+            "width": 1994,
+            "height": 1351,
+            "sha256": "ca7a33157180cf539eb1cd62ec18e149efa429499353306078813fa4168ee742",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Gurmukhi MN": {
+        "requestedFont": "Gurmukhi MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1300,
+            "sha256": "8f1ed764ee810ae29a8dbf1332add52dcdb415936cb9e875cd752d7602f0fdb7",
+            "platformFonts": [
+              {
+                "familyName": "Gurmukhi MN",
+                "postScriptName": "GurmukhiMN",
+                "glyphs": 842
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 334,
+            "sha256": "1ab43601e90937ebd70b9a8d119f96272bfad3e09224889b78e74d472e2ccbe7",
+            "platformFonts": [
+              {
+                "familyName": "Gurmukhi MN",
+                "postScriptName": "GurmukhiMN",
+                "glyphs": 846
+              }
+            ]
+          },
+          "photo": {
+            "width": 1994,
+            "height": 1351,
+            "sha256": "68ea3e12abdb5b2ac3b77b582e61c5b712cc118d622106564724766aee0b27d0",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "urd": {
+      "Noto Nastaliq Urdu": {
+        "requestedFont": "Noto Nastaliq Urdu",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "076d6e1e186d1082155c358eb9f80bc78202760d5d715ac2102de24d6b000c1a",
+            "platformFonts": [
+              {
+                "familyName": "Noto Nastaliq Urdu",
+                "postScriptName": "NotoNastaliqUrdu",
+                "glyphs": 1058
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "3efd8aa46ab545740ba34ae47c48b9267667c5399bef60be619ea3e7efbcf970",
+            "platformFonts": [
+              {
+                "familyName": "Noto Nastaliq Urdu",
+                "postScriptName": "NotoNastaliqUrdu",
+                "glyphs": 1061
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "3429613d7574a25acaac7242e80d0c12a88497abfa22d95290f19d52ce07cdda",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Geeza Pro": {
+        "requestedFont": "Geeza Pro",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "b2261e686292e54ac86e486f7fc1546c4d34dab7f03ceb6c4dc4c0dde24246c1",
+            "platformFonts": [
+              {
+                "familyName": "Geeza Pro",
+                "postScriptName": "GeezaPro",
+                "glyphs": 711
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "df57f107246e9a506fcba20491acf0f8b433ddec9085777a47691465b3ce33a4",
+            "platformFonts": [
+              {
+                "familyName": "Geeza Pro",
+                "postScriptName": "GeezaPro",
+                "glyphs": 714
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "7139729eb4216846aca0d3035dd9a57463bc93b592c85661d8f018b91e6ab299",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    },
+    "ara": {
+      "Geeza Pro": {
+        "requestedFont": "Geeza Pro",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1160,
+            "sha256": "58305b4aef1f650f5352528da69bb439a900d47ddd0093abcaf346303695b4c7",
+            "platformFonts": [
+              {
+                "familyName": "Geeza Pro",
+                "postScriptName": "GeezaPro",
+                "glyphs": 667
+              },
+              {
+                "familyName": "Times",
+                "postScriptName": "Times-Roman",
+                "glyphs": 3
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "34564568bcc1c35be18b238371bf3ecc0be11af61ab41d793e9b5c4364be330d",
+            "platformFonts": [
+              {
+                "familyName": "Geeza Pro",
+                "postScriptName": "GeezaPro",
+                "glyphs": 670
+              },
+              {
+                "familyName": "Times",
+                "postScriptName": "Times-Roman",
+                "glyphs": 3
+              }
+            ]
+          },
+          "photo": {
+            "width": 1990,
+            "height": 1211,
+            "sha256": "3e9f9228abe65318612ed877cc9199f3c3f10b34afe473409650f69af280b107",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 0.9955223880597015,
+        "otherFonts": [
+          {
+            "familyName": "Times",
+            "postScriptName": "Times-Roman",
+            "glyphs": 3
+          }
+        ]
+      },
+      "Baghdad": {
+        "requestedFont": "Baghdad",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 948,
+            "sha256": "f13811ff8473fcde9a2f01b3dbe11584e89285ca4d43c79bfdab6894adee744f",
+            "platformFonts": [
+              {
+                "familyName": "Baghdad",
+                "postScriptName": "Baghdad",
+                "glyphs": 659
+              },
+              {
+                "familyName": "Times",
+                "postScriptName": "Times-Roman",
+                "glyphs": 3
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "74195039936d0dbf1eae86ab9dde715100ca4d80df427994e69498654cfe2260",
+            "platformFonts": [
+              {
+                "familyName": "Baghdad",
+                "postScriptName": "Baghdad",
+                "glyphs": 659
+              },
+              {
+                "familyName": "Times",
+                "postScriptName": "Times-Roman",
+                "glyphs": 3
+              }
+            ]
+          },
+          "photo": {
+            "width": 1985,
+            "height": 999,
+            "sha256": "fe3b8d87f320ea0f1563213dd5c8f223ecd5aa712c4e8cb9f88317b219e1258b",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 0.9954682779456193,
+        "otherFonts": [
+          {
+            "familyName": "Times",
+            "postScriptName": "Times-Roman",
+            "glyphs": 3
+          }
+        ]
+      }
+    },
+    "san": {
+      "Kohinoor Devanagari": {
+        "requestedFont": "Kohinoor Devanagari",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1090,
+            "sha256": "49fa935d64c29ca11987275cc27021a1d85d44fdfad48d46ba94033dc4bbd1f3",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Devanagari",
+                "postScriptName": "KohinoorDevanagari-Regular",
+                "glyphs": 560
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "ec62bd057d96d67cb833e09c0a782f0d7c12ad1209e8711f525dbc852fa0c1fa",
+            "platformFonts": [
+              {
+                "familyName": "Kohinoor Devanagari",
+                "postScriptName": "KohinoorDevanagari-Regular",
+                "glyphs": 560
+              }
+            ]
+          },
+          "photo": {
+            "width": 1988,
+            "height": 1141,
+            "sha256": "73dd160c66a17559840dc33886197f75572d709eaa2155f5706337d8d47240b7",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      },
+      "Devanagari Sangam MN": {
+        "requestedFont": "Devanagari Sangam MN",
+        "conditions": {
+          "clean": {
+            "width": 1960,
+            "height": 1090,
+            "sha256": "43c025dfe6c8d9142f94f0d828c22733a2c6828fbe7459b011ea1c0a1f1ab07b",
+            "platformFonts": [
+              {
+                "familyName": "Devanagari Sangam MN",
+                "postScriptName": "DevanagariSangamMN",
+                "glyphs": 564
+              }
+            ]
+          },
+          "small": {
+            "width": 980,
+            "height": 313,
+            "sha256": "52934f04bfb5c4a2f54c2b545b456018868495a7d7cdb4ae6e37a08ee0b6bc65",
+            "platformFonts": [
+              {
+                "familyName": "Devanagari Sangam MN",
+                "postScriptName": "DevanagariSangamMN",
+                "glyphs": 564
+              }
+            ]
+          },
+          "photo": {
+            "width": 1988,
+            "height": 1141,
+            "sha256": "6a3b771d7b0031f2e85ec71e471b392d81d27bb5542b59845323d2bf6340c94a",
+            "derivedFrom": "clean",
+            "from": "clean",
+            "blurPx": 1,
+            "rotateDeg": 1.5,
+            "noiseSigma": 16,
+            "seed": 20261217
+          }
+        },
+        "requestedFontGlyphShare": 1,
+        "otherFonts": []
+      }
+    }
+  }
+}

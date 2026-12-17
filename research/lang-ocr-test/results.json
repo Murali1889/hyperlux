@@ -1,0 +1,2700 @@
+{
+  "title": "tesseract.js 5 accuracy on printed text in 12 languages (docsapi.co free OCR tool)",
+  "testDate": "2026-12-17",
+  "ocrRunStartedAt": "2026-12-17T07:50:30.268Z",
+  "tool": {
+    "tesseractScriptUrl": "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js",
+    "tesseractJsVersionLoaded": "5.1.1",
+    "workerUrl": "https://cdn.jsdelivr.net/npm/tesseract.js@v5.1.1/dist/worker.min.js",
+    "coreUrl": "https://cdn.jsdelivr.net/npm/tesseract.js-core@v5.1.1/tesseract-core-simd-lstm.wasm.js",
+    "tesseractEngineVersion": [
+      "5.1.0-280-ge20b"
+    ],
+    "createWorker": "Tesseract.createWorker(lang, 1) (OEM 1, LSTM only), default langPath, a fresh worker per recognition",
+    "pageSegmentationMode": [
+      "SINGLE_BLOCK"
+    ],
+    "languageData": [
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/hin/4.0.0_best_int/hin.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1389692
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 2952873
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/tel/4.0.0_best_int/tel.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1735518
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/tam/4.0.0_best_int/tam.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1446167
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ben/4.0.0_best_int/ben.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1373429
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/mar/4.0.0_best_int/mar.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1966154
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/kan/4.0.0_best_int/kan.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1914250
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/mal/4.0.0_best_int/mal.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 2794667
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/guj/4.0.0_best_int/guj.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1219824
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/pan/4.0.0_best_int/pan.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1396216
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/urd/4.0.0_best_int/urd.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1023740
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ara/4.0.0_best_int/ara.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 1661906
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/san/4.0.0_best_int/san.traineddata.gz",
+        "statuses": [
+          200
+        ],
+        "packageVersion": "1.0.0",
+        "bytes": 5707023
+      }
+    ]
+  },
+  "machine": {
+    "os": "macOS 27.2.1 (build 26B131)",
+    "cpu": "Apple M5",
+    "cpuCount": 10,
+    "memoryGB": 16,
+    "chromium": "153.0.8010.12",
+    "chromiumBuild": "Playwright chromium-headless-shell",
+    "playwright": "1.63.0",
+    "node": "v20.20.2"
+  },
+  "method": {
+    "source": "Universal Declaration of Human Rights, UDHR in Unicode plain text files (unicode.org/udhr/d/), fetched from Internet Archive copies because unicode.org no longer hosts the project",
+    "passage": "Articles 1 to 3 with their headings; Article 4 added when Articles 1 to 3 had fewer than 60 words",
+    "rendering": "Headless Chromium, black text on white, block 900 CSS px wide, line-height 1.6, dir=rtl for Urdu and Arabic",
+    "conditions": {
+      "clean": "22px text, deviceScaleFactor 2",
+      "small": "13px text, deviceScaleFactor 1",
+      "photo": "clean image rotated 1.5 degrees, Gaussian blur 1px (canvas filter), monochrome Gaussian grain sigma 16 on 0 to 255, seed 20261217"
+    },
+    "scoring": "NFC normalize, collapse whitespace to single spaces, trim. CER = code point Levenshtein distance / ground-truth code points. Word accuracy = max(0, 1 - word Levenshtein distance / ground-truth words).",
+    "lenientScoring": "Supplementary only. Same as scoring, after removing zero-width characters (U+200B to U+200D, U+FEFF) and rewriting Malayalam atomic chillus (U+0D7A to U+0D7F) and Bengali khanda ta (U+09CE) as consonant + virama, on both texts. These look identical on screen but are different code points.",
+    "seconds": "wall-clock time of worker.recognize() only (not worker start-up), mean of the two passes",
+    "repeatability": "every image recognized twice in two separate passes, each with a fresh worker; outputs compared for exact text and confidence equality"
+  },
+  "repeatability": {
+    "imagesCompared": 84,
+    "identical": 84,
+    "mismatches": []
+  },
+  "failures": [],
+  "languages": [
+    {
+      "key": "hin",
+      "name": "Hindi",
+      "script": "Devanagari",
+      "tesseractLanguage": "hin",
+      "direction": "ltr",
+      "udhrFile": "udhr_hin.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_hin.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212057id_/http://unicode.org/udhr/d/udhr_hin.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/hin.txt",
+      "groundTruthChars": 814,
+      "groundTruthWords": 150,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kohinoor Devanagari",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/hin/kohinoor-devanagari__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "e345b5221ca037472584095ee65ec8b3bbee1d4820b10858f6e449cd274c5618",
+              "status": "ok",
+              "cerPercent": 0.5,
+              "wordAccuracyPercent": 97.3,
+              "cerPercentLenient": 0.5,
+              "wordAccuracyPercentLenient": 97.3,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.36,
+              "recognizeSecondsPerRun": [
+                1.36,
+                1.35
+              ],
+              "groundTruthChars": 814,
+              "groundTruthWords": 150,
+              "ocrChars": 814,
+              "ocrWords": 150,
+              "charEdits": 4,
+              "wordEdits": 4,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/hin/kohinoor-devanagari__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "057abd1272d4226b2f6fffe41ccf438e55a61063bf5c90c8d49263524b3e521c",
+              "status": "ok",
+              "cerPercent": 0.4,
+              "wordAccuracyPercent": 98,
+              "cerPercentLenient": 0.2,
+              "wordAccuracyPercentLenient": 98.7,
+              "meanConfidence": 86,
+              "recognizeSeconds": 0.71,
+              "recognizeSecondsPerRun": [
+                0.72,
+                0.71
+              ],
+              "groundTruthChars": 814,
+              "groundTruthWords": 150,
+              "ocrChars": 813,
+              "ocrWords": 150,
+              "charEdits": 3,
+              "wordEdits": 3,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/hin/kohinoor-devanagari__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "2e271637a1f99586a098fbb67506291587d68fcc2c40c82148036edbc0d8dba6",
+              "status": "ok",
+              "cerPercent": 0.5,
+              "wordAccuracyPercent": 97.3,
+              "cerPercentLenient": 0.5,
+              "wordAccuracyPercentLenient": 97.3,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.55,
+              "recognizeSecondsPerRun": [
+                1.55,
+                1.55
+              ],
+              "groundTruthChars": 814,
+              "groundTruthWords": 150,
+              "ocrChars": 815,
+              "ocrWords": 150,
+              "charEdits": 4,
+              "wordEdits": 4,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Devanagari Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/hin/devanagari-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "b9523f5a456f54b9d02ed493482e1ea3b8922836b7dd934b5473ab76237dc6da",
+              "status": "ok",
+              "cerPercent": 0.2,
+              "wordAccuracyPercent": 98.7,
+              "cerPercentLenient": 0.2,
+              "wordAccuracyPercentLenient": 98.7,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.28,
+              "recognizeSecondsPerRun": [
+                1.28,
+                1.28
+              ],
+              "groundTruthChars": 814,
+              "groundTruthWords": 150,
+              "ocrChars": 814,
+              "ocrWords": 150,
+              "charEdits": 2,
+              "wordEdits": 2,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/hin/devanagari-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "e600ed2d6d34461b81e55827a11313d4e6bcdd1a36bcf93eef0af40637fe4a25",
+              "status": "ok",
+              "cerPercent": 2.7,
+              "wordAccuracyPercent": 86,
+              "cerPercentLenient": 2.7,
+              "wordAccuracyPercentLenient": 86,
+              "meanConfidence": 84,
+              "recognizeSeconds": 0.69,
+              "recognizeSecondsPerRun": [
+                0.69,
+                0.69
+              ],
+              "groundTruthChars": 814,
+              "groundTruthWords": 150,
+              "ocrChars": 810,
+              "ocrWords": 148,
+              "charEdits": 22,
+              "wordEdits": 21,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/hin/devanagari-sangam-mn__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "89990fea4acbf3c4c0926c8ace299f8f5a9c4e084625634ea87885fcba299f6f",
+              "status": "ok",
+              "cerPercent": 0.4,
+              "wordAccuracyPercent": 98,
+              "cerPercentLenient": 0.4,
+              "wordAccuracyPercentLenient": 98,
+              "meanConfidence": 90,
+              "recognizeSeconds": 1.52,
+              "recognizeSecondsPerRun": [
+                1.53,
+                1.51
+              ],
+              "groundTruthChars": 814,
+              "groundTruthWords": 150,
+              "ocrChars": 813,
+              "ocrWords": 149,
+              "charEdits": 3,
+              "wordEdits": 3,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kohinoor Devanagari",
+        "condition": "clean",
+        "image": "images/hin/kohinoor-devanagari__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1160,
+        "imageSha256": "e345b5221ca037472584095ee65ec8b3bbee1d4820b10858f6e449cd274c5618",
+        "status": "ok",
+        "cerPercent": 80.7,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 80.7,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 30,
+        "recognizeSeconds": 1.64,
+        "recognizeSecondsPerRun": [
+          1.64,
+          1.64
+        ],
+        "groundTruthChars": 814,
+        "groundTruthWords": 150,
+        "ocrChars": 569,
+        "ocrWords": 147,
+        "charEdits": 657,
+        "wordEdits": 150,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "tel",
+      "name": "Telugu",
+      "script": "Telugu",
+      "tesseractLanguage": "tel",
+      "direction": "ltr",
+      "udhrFile": "udhr_tel.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_tel.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212125id_/http://unicode.org/udhr/d/udhr_tel.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/tel.txt",
+      "groundTruthChars": 807,
+      "groundTruthWords": 80,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kohinoor Telugu",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/tel/kohinoor-telugu__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1230,
+              "imageSha256": "e87d8d8ed4597b6fc609d0d619095bcc9f4e1ef6b507fd1903d0e3d6215d38ed",
+              "status": "ok",
+              "cerPercent": 1.5,
+              "wordAccuracyPercent": 87.5,
+              "cerPercentLenient": 1.4,
+              "wordAccuracyPercentLenient": 88.8,
+              "meanConfidence": 88,
+              "recognizeSeconds": 1.15,
+              "recognizeSecondsPerRun": [
+                1.15,
+                1.15
+              ],
+              "groundTruthChars": 807,
+              "groundTruthWords": 80,
+              "ocrChars": 808,
+              "ocrWords": 80,
+              "charEdits": 12,
+              "wordEdits": 10,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/tel/kohinoor-telugu__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "5a02f31a5fa5ef90da03a2372e784730a6e048ce2533528595ad33865129898f",
+              "status": "ok",
+              "cerPercent": 1.5,
+              "wordAccuracyPercent": 87.5,
+              "cerPercentLenient": 1.4,
+              "wordAccuracyPercentLenient": 88.8,
+              "meanConfidence": 86,
+              "recognizeSeconds": 0.72,
+              "recognizeSecondsPerRun": [
+                0.72,
+                0.71
+              ],
+              "groundTruthChars": 807,
+              "groundTruthWords": 80,
+              "ocrChars": 808,
+              "ocrWords": 80,
+              "charEdits": 12,
+              "wordEdits": 10,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/tel/kohinoor-telugu__photo.png",
+              "imageWidthPx": 1992,
+              "imageHeightPx": 1281,
+              "imageSha256": "575472fc22bab562566d5ed02a3bfe674c91e621384c7d86eec742a8df5cd768",
+              "status": "ok",
+              "cerPercent": 1.6,
+              "wordAccuracyPercent": 86.3,
+              "cerPercentLenient": 1.5,
+              "wordAccuracyPercentLenient": 87.5,
+              "meanConfidence": 85,
+              "recognizeSeconds": 1.54,
+              "recognizeSecondsPerRun": [
+                1.54,
+                1.54
+              ],
+              "groundTruthChars": 807,
+              "groundTruthWords": 80,
+              "ocrChars": 809,
+              "ocrWords": 80,
+              "charEdits": 13,
+              "wordEdits": 11,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Telugu Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/tel/telugu-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1370,
+              "imageSha256": "cec396221ced8e51fd2334875e4f5e37dd223efd1949d058940c4df76a3bbc82",
+              "status": "ok",
+              "cerPercent": 1.9,
+              "wordAccuracyPercent": 82.5,
+              "cerPercentLenient": 1.7,
+              "wordAccuracyPercentLenient": 83.8,
+              "meanConfidence": 84,
+              "recognizeSeconds": 1.22,
+              "recognizeSecondsPerRun": [
+                1.22,
+                1.22
+              ],
+              "groundTruthChars": 807,
+              "groundTruthWords": 80,
+              "ocrChars": 808,
+              "ocrWords": 80,
+              "charEdits": 15,
+              "wordEdits": 14,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/tel/telugu-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 355,
+              "imageSha256": "ddd58bd430aecaa25b502c0d0c94bd6aa4b75e767f130eec6bbf7cdfd711dc3c",
+              "status": "ok",
+              "cerPercent": 1.7,
+              "wordAccuracyPercent": 86.3,
+              "cerPercentLenient": 1.6,
+              "wordAccuracyPercentLenient": 86.3,
+              "meanConfidence": 87,
+              "recognizeSeconds": 0.77,
+              "recognizeSecondsPerRun": [
+                0.78,
+                0.77
+              ],
+              "groundTruthChars": 807,
+              "groundTruthWords": 80,
+              "ocrChars": 808,
+              "ocrWords": 80,
+              "charEdits": 14,
+              "wordEdits": 11,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/tel/telugu-sangam-mn__photo.png",
+              "imageWidthPx": 1996,
+              "imageHeightPx": 1421,
+              "imageSha256": "930cb6bfc777142b7bac6ef5fd9044c57d5f99770d866ae54682c61e5bfbbeac",
+              "status": "ok",
+              "cerPercent": 2.4,
+              "wordAccuracyPercent": 80,
+              "cerPercentLenient": 2.2,
+              "wordAccuracyPercentLenient": 81.3,
+              "meanConfidence": 84,
+              "recognizeSeconds": 1.62,
+              "recognizeSecondsPerRun": [
+                1.63,
+                1.62
+              ],
+              "groundTruthChars": 807,
+              "groundTruthWords": 80,
+              "ocrChars": 809,
+              "ocrWords": 80,
+              "charEdits": 19,
+              "wordEdits": 16,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kohinoor Telugu",
+        "condition": "clean",
+        "image": "images/tel/kohinoor-telugu__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1230,
+        "imageSha256": "e87d8d8ed4597b6fc609d0d619095bcc9f4e1ef6b507fd1903d0e3d6215d38ed",
+        "status": "ok",
+        "cerPercent": 86.6,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 86.6,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 21,
+        "recognizeSeconds": 1.72,
+        "recognizeSecondsPerRun": [
+          1.72,
+          1.71
+        ],
+        "groundTruthChars": 807,
+        "groundTruthWords": 80,
+        "ocrChars": 519,
+        "ocrWords": 91,
+        "charEdits": 699,
+        "wordEdits": 88,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "tam",
+      "name": "Tamil",
+      "script": "Tamil",
+      "tesseractLanguage": "tam",
+      "direction": "ltr",
+      "udhrFile": "udhr_tam.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_tam.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212058id_/http://unicode.org/udhr/d/udhr_tam.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/tam.txt",
+      "groundTruthChars": 929,
+      "groundTruthWords": 94,
+      "dashesReplacedWithHyphen": 2,
+      "fonts": [
+        {
+          "font": "Tamil Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/tam/tamil-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1440,
+              "imageSha256": "c929a4177174ef6916452825c71dadf5ce27695610fdd0e3c88548e566686d54",
+              "status": "ok",
+              "cerPercent": 5.4,
+              "wordAccuracyPercent": 46.8,
+              "cerPercentLenient": 0.2,
+              "wordAccuracyPercentLenient": 97.9,
+              "meanConfidence": 92,
+              "recognizeSeconds": 0.93,
+              "recognizeSecondsPerRun": [
+                0.93,
+                0.93
+              ],
+              "groundTruthChars": 929,
+              "groundTruthWords": 94,
+              "ocrChars": 977,
+              "ocrWords": 94,
+              "charEdits": 50,
+              "wordEdits": 50,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/tam/tamil-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 355,
+              "imageSha256": "8d6038faa77974a565fd4682ad78994ca3b81078f46b2c604f00f2f94b1e60c4",
+              "status": "ok",
+              "cerPercent": 5.4,
+              "wordAccuracyPercent": 47.9,
+              "cerPercentLenient": 0.2,
+              "wordAccuracyPercentLenient": 97.9,
+              "meanConfidence": 88,
+              "recognizeSeconds": 0.45,
+              "recognizeSecondsPerRun": [
+                0.45,
+                0.45
+              ],
+              "groundTruthChars": 929,
+              "groundTruthWords": 94,
+              "ocrChars": 978,
+              "ocrWords": 94,
+              "charEdits": 50,
+              "wordEdits": 49,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/tam/tamil-sangam-mn__photo.png",
+              "imageWidthPx": 1998,
+              "imageHeightPx": 1491,
+              "imageSha256": "6608a950a612e52cdd15bef2b2c45eb2eeadd9ba05d5b8cd3ff43ac560ed7f1b",
+              "status": "ok",
+              "cerPercent": 5.2,
+              "wordAccuracyPercent": 48.9,
+              "cerPercentLenient": 0,
+              "wordAccuracyPercentLenient": 100,
+              "meanConfidence": 93,
+              "recognizeSeconds": 1.28,
+              "recognizeSecondsPerRun": [
+                1.28,
+                1.28
+              ],
+              "groundTruthChars": 929,
+              "groundTruthWords": 94,
+              "ocrChars": 977,
+              "ocrWords": 94,
+              "charEdits": 48,
+              "wordEdits": 48,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Tamil MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/tam/tamil-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1512,
+              "imageSha256": "883fc938ddefbbb812dd14f10316e169086eb11d0c777cb975cf231561ad2b7e",
+              "status": "ok",
+              "cerPercent": 5.2,
+              "wordAccuracyPercent": 48.9,
+              "cerPercentLenient": 0,
+              "wordAccuracyPercentLenient": 100,
+              "meanConfidence": 93,
+              "recognizeSeconds": 0.98,
+              "recognizeSecondsPerRun": [
+                0.99,
+                0.98
+              ],
+              "groundTruthChars": 929,
+              "groundTruthWords": 94,
+              "ocrChars": 977,
+              "ocrWords": 94,
+              "charEdits": 48,
+              "wordEdits": 48,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/tam/tamil-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 376,
+              "imageSha256": "e5a18247692a0b0ae6ca26af4caf0ed97ef7740aa414ba33b0265b638e22429c",
+              "status": "ok",
+              "cerPercent": 5.7,
+              "wordAccuracyPercent": 46.8,
+              "cerPercentLenient": 0.5,
+              "wordAccuracyPercentLenient": 94.7,
+              "meanConfidence": 86,
+              "recognizeSeconds": 0.48,
+              "recognizeSecondsPerRun": [
+                0.48,
+                0.48
+              ],
+              "groundTruthChars": 929,
+              "groundTruthWords": 94,
+              "ocrChars": 981,
+              "ocrWords": 94,
+              "charEdits": 53,
+              "wordEdits": 50,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/tam/tamil-mn__photo.png",
+              "imageWidthPx": 1999,
+              "imageHeightPx": 1563,
+              "imageSha256": "42adf4d2d102fd969213849a5c9df3c10092dd44f96fbb10f174620338e30c9f",
+              "status": "ok",
+              "cerPercent": 5.4,
+              "wordAccuracyPercent": 48.9,
+              "cerPercentLenient": 0.2,
+              "wordAccuracyPercentLenient": 97.9,
+              "meanConfidence": 93,
+              "recognizeSeconds": 1.38,
+              "recognizeSecondsPerRun": [
+                1.38,
+                1.38
+              ],
+              "groundTruthChars": 929,
+              "groundTruthWords": 94,
+              "ocrChars": 977,
+              "ocrWords": 94,
+              "charEdits": 50,
+              "wordEdits": 48,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Tamil Sangam MN",
+        "condition": "clean",
+        "image": "images/tam/tamil-sangam-mn__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1440,
+        "imageSha256": "c929a4177174ef6916452825c71dadf5ce27695610fdd0e3c88548e566686d54",
+        "status": "ok",
+        "cerPercent": 90,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 90,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 15,
+        "recognizeSeconds": 2.47,
+        "recognizeSecondsPerRun": [
+          2.46,
+          2.48
+        ],
+        "groundTruthChars": 929,
+        "groundTruthWords": 94,
+        "ocrChars": 842,
+        "ocrWords": 129,
+        "charEdits": 836,
+        "wordEdits": 124,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "ben",
+      "name": "Bengali",
+      "script": "Bengali",
+      "tesseractLanguage": "ben",
+      "direction": "ltr",
+      "udhrFile": "udhr_ben.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_ben.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212020id_/http://unicode.org/udhr/d/udhr_ben.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/ben.txt",
+      "groundTruthChars": 697,
+      "groundTruthWords": 103,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kohinoor Bangla",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/ben/kohinoor-bangla__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "cc35910a1c5354e07b800374616aebc3a2a89cc406bde21ca211f071b2a69ece",
+              "status": "ok",
+              "cerPercent": 1.1,
+              "wordAccuracyPercent": 94.2,
+              "cerPercentLenient": 0.4,
+              "wordAccuracyPercentLenient": 97.1,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.11,
+              "recognizeSecondsPerRun": [
+                1.11,
+                1.11
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 103,
+              "ocrChars": 694,
+              "ocrWords": 103,
+              "charEdits": 8,
+              "wordEdits": 6,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/ben/kohinoor-bangla__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "2a2dfab2b9d152e8f1589d984e67e92eea8e249d6bade3f495b97dbaf6fcf134",
+              "status": "ok",
+              "cerPercent": 2.2,
+              "wordAccuracyPercent": 92.2,
+              "cerPercentLenient": 1.4,
+              "wordAccuracyPercentLenient": 95.1,
+              "meanConfidence": 87,
+              "recognizeSeconds": 0.73,
+              "recognizeSecondsPerRun": [
+                0.73,
+                0.74
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 103,
+              "ocrChars": 692,
+              "ocrWords": 103,
+              "charEdits": 15,
+              "wordEdits": 8,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/ben/kohinoor-bangla__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "bbd7f1f0fd10049fc72c2951721e48f483dda838f02b2c463495d1aaeab3f6ff",
+              "status": "ok",
+              "cerPercent": 1.6,
+              "wordAccuracyPercent": 91.3,
+              "cerPercentLenient": 0.9,
+              "wordAccuracyPercentLenient": 94.2,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.35,
+              "recognizeSecondsPerRun": [
+                1.34,
+                1.35
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 103,
+              "ocrChars": 692,
+              "ocrWords": 103,
+              "charEdits": 11,
+              "wordEdits": 9,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Bangla Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/ben/bangla-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1090,
+              "imageSha256": "ece0f644a7e25f343c04a0eee4ba5924944fb36871691e6ec3746fd3313b574a",
+              "status": "ok",
+              "cerPercent": 1.3,
+              "wordAccuracyPercent": 93.2,
+              "cerPercentLenient": 0.6,
+              "wordAccuracyPercentLenient": 96.1,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.09,
+              "recognizeSecondsPerRun": [
+                1.09,
+                1.1
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 103,
+              "ocrChars": 692,
+              "ocrWords": 103,
+              "charEdits": 9,
+              "wordEdits": 7,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/ben/bangla-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "1f7b384b67e9820a47bb710da1df04a5efe2dc00b364f5d40e8882cf7ac696e7",
+              "status": "ok",
+              "cerPercent": 3,
+              "wordAccuracyPercent": 83.5,
+              "cerPercentLenient": 2.3,
+              "wordAccuracyPercentLenient": 86.4,
+              "meanConfidence": 88,
+              "recognizeSeconds": 0.68,
+              "recognizeSecondsPerRun": [
+                0.68,
+                0.67
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 103,
+              "ocrChars": 687,
+              "ocrWords": 100,
+              "charEdits": 21,
+              "wordEdits": 17,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/ben/bangla-sangam-mn__photo.png",
+              "imageWidthPx": 1988,
+              "imageHeightPx": 1141,
+              "imageSha256": "503b3031079a0d41feeed920af051c5544236541fad987d3c572c591ed18ec12",
+              "status": "ok",
+              "cerPercent": 1.9,
+              "wordAccuracyPercent": 92.2,
+              "cerPercentLenient": 1.2,
+              "wordAccuracyPercentLenient": 95.1,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.31,
+              "recognizeSecondsPerRun": [
+                1.33,
+                1.3
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 103,
+              "ocrChars": 693,
+              "ocrWords": 103,
+              "charEdits": 13,
+              "wordEdits": 8,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kohinoor Bangla",
+        "condition": "clean",
+        "image": "images/ben/kohinoor-bangla__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1160,
+        "imageSha256": "cc35910a1c5354e07b800374616aebc3a2a89cc406bde21ca211f071b2a69ece",
+        "status": "ok",
+        "cerPercent": 83.8,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 83.7,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 25,
+        "recognizeSeconds": 1.46,
+        "recognizeSecondsPerRun": [
+          1.47,
+          1.46
+        ],
+        "groundTruthChars": 697,
+        "groundTruthWords": 103,
+        "ocrChars": 436,
+        "ocrWords": 103,
+        "charEdits": 584,
+        "wordEdits": 103,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "mar",
+      "name": "Marathi",
+      "script": "Devanagari",
+      "tesseractLanguage": "mar",
+      "direction": "ltr",
+      "udhrFile": "udhr_mar.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_mar.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212012id_/http://unicode.org/udhr/d/udhr_mar.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/mar.txt",
+      "groundTruthChars": 898,
+      "groundTruthWords": 130,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kohinoor Devanagari",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/mar/kohinoor-devanagari__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1230,
+              "imageSha256": "c16f5e861b1108aa38ae83c7c52ee866c144b9cc730a058bde9da4fd8ab3a580",
+              "status": "ok",
+              "cerPercent": 0.6,
+              "wordAccuracyPercent": 93.8,
+              "cerPercentLenient": 0.6,
+              "wordAccuracyPercentLenient": 93.8,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.51,
+              "recognizeSecondsPerRun": [
+                1.51,
+                1.51
+              ],
+              "groundTruthChars": 898,
+              "groundTruthWords": 130,
+              "ocrChars": 895,
+              "ocrWords": 127,
+              "charEdits": 5,
+              "wordEdits": 8,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/mar/kohinoor-devanagari__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "a2fb0d70e68855f8bce9b63e337657c2419c4027f0f4c996a757d8603f21de1f",
+              "status": "ok",
+              "cerPercent": 1.3,
+              "wordAccuracyPercent": 90.8,
+              "cerPercentLenient": 1.2,
+              "wordAccuracyPercentLenient": 90.8,
+              "meanConfidence": 87,
+              "recognizeSeconds": 0.78,
+              "recognizeSecondsPerRun": [
+                0.78,
+                0.78
+              ],
+              "groundTruthChars": 898,
+              "groundTruthWords": 130,
+              "ocrChars": 891,
+              "ocrWords": 127,
+              "charEdits": 12,
+              "wordEdits": 12,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/mar/kohinoor-devanagari__photo.png",
+              "imageWidthPx": 1992,
+              "imageHeightPx": 1281,
+              "imageSha256": "36a6e1269ed4f82367715dab1e7ea2860a7d067a9c0829a82c303a159f83414b",
+              "status": "ok",
+              "cerPercent": 1,
+              "wordAccuracyPercent": 90.8,
+              "cerPercentLenient": 0.8,
+              "wordAccuracyPercentLenient": 92.3,
+              "meanConfidence": 93,
+              "recognizeSeconds": 1.75,
+              "recognizeSecondsPerRun": [
+                1.75,
+                1.76
+              ],
+              "groundTruthChars": 898,
+              "groundTruthWords": 130,
+              "ocrChars": 897,
+              "ocrWords": 127,
+              "charEdits": 9,
+              "wordEdits": 12,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Devanagari Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/mar/devanagari-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1230,
+              "imageSha256": "69de359295831a65e6c8b54f979253aa2eaf7ffa79ee4b871ae05c94d8116863",
+              "status": "ok",
+              "cerPercent": 0.7,
+              "wordAccuracyPercent": 93.8,
+              "cerPercentLenient": 0.7,
+              "wordAccuracyPercentLenient": 93.8,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.4,
+              "recognizeSecondsPerRun": [
+                1.4,
+                1.41
+              ],
+              "groundTruthChars": 898,
+              "groundTruthWords": 130,
+              "ocrChars": 897,
+              "ocrWords": 127,
+              "charEdits": 6,
+              "wordEdits": 8,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/mar/devanagari-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "f170b9bb71271293de50cb2b2e629965e2cdc3d48570caa1874a1c4d21443d61",
+              "status": "ok",
+              "cerPercent": 3,
+              "wordAccuracyPercent": 83.8,
+              "cerPercentLenient": 3,
+              "wordAccuracyPercentLenient": 83.8,
+              "meanConfidence": 79,
+              "recognizeSeconds": 0.76,
+              "recognizeSecondsPerRun": [
+                0.77,
+                0.75
+              ],
+              "groundTruthChars": 898,
+              "groundTruthWords": 130,
+              "ocrChars": 884,
+              "ocrWords": 126,
+              "charEdits": 27,
+              "wordEdits": 21,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/mar/devanagari-sangam-mn__photo.png",
+              "imageWidthPx": 1992,
+              "imageHeightPx": 1281,
+              "imageSha256": "012d8bad51b1386ec2055abc67e52579db821f1c28a5bd544c2ee434b6cfa698",
+              "status": "ok",
+              "cerPercent": 0.7,
+              "wordAccuracyPercent": 93.8,
+              "cerPercentLenient": 0.7,
+              "wordAccuracyPercentLenient": 93.8,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.66,
+              "recognizeSecondsPerRun": [
+                1.66,
+                1.66
+              ],
+              "groundTruthChars": 898,
+              "groundTruthWords": 130,
+              "ocrChars": 893,
+              "ocrWords": 126,
+              "charEdits": 6,
+              "wordEdits": 8,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kohinoor Devanagari",
+        "condition": "clean",
+        "image": "images/mar/kohinoor-devanagari__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1230,
+        "imageSha256": "c16f5e861b1108aa38ae83c7c52ee866c144b9cc730a058bde9da4fd8ab3a580",
+        "status": "ok",
+        "cerPercent": 87.4,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 87.4,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 23,
+        "recognizeSeconds": 1.41,
+        "recognizeSecondsPerRun": [
+          1.41,
+          1.42
+        ],
+        "groundTruthChars": 898,
+        "groundTruthWords": 130,
+        "ocrChars": 473,
+        "ocrWords": 103,
+        "charEdits": 785,
+        "wordEdits": 130,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "kan",
+      "name": "Kannada",
+      "script": "Kannada",
+      "tesseractLanguage": "kan",
+      "direction": "ltr",
+      "udhrFile": "udhr_kan.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_kan.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212244id_/http://unicode.org/udhr/d/udhr_kan.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/kan.txt",
+      "groundTruthChars": 763,
+      "groundTruthWords": 87,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kannada Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/kan/kannada-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1370,
+              "imageSha256": "0cfe38e587fb555bb3f29b492a5d34a91783de26d2e651cf5e35f6d8e7e17387",
+              "status": "ok",
+              "cerPercent": 2,
+              "wordAccuracyPercent": 83.9,
+              "cerPercentLenient": 2,
+              "wordAccuracyPercentLenient": 83.9,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.01,
+              "recognizeSecondsPerRun": [
+                1.01,
+                1.01
+              ],
+              "groundTruthChars": 763,
+              "groundTruthWords": 87,
+              "ocrChars": 763,
+              "ocrWords": 87,
+              "charEdits": 15,
+              "wordEdits": 14,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/kan/kannada-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "7174469f09ddc090ebb431634c9c6d3b3769bfc8ebd50babdd2bda53b7299fe1",
+              "status": "ok",
+              "cerPercent": 1.4,
+              "wordAccuracyPercent": 89.7,
+              "cerPercentLenient": 1.4,
+              "wordAccuracyPercentLenient": 89.7,
+              "meanConfidence": 85,
+              "recognizeSeconds": 0.53,
+              "recognizeSecondsPerRun": [
+                0.52,
+                0.53
+              ],
+              "groundTruthChars": 763,
+              "groundTruthWords": 87,
+              "ocrChars": 763,
+              "ocrWords": 87,
+              "charEdits": 11,
+              "wordEdits": 9,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/kan/kannada-sangam-mn__photo.png",
+              "imageWidthPx": 1996,
+              "imageHeightPx": 1421,
+              "imageSha256": "9809ae69673897ba75811c5a8a25d6ffbae3dc493539c8188d68ad9468df6e6c",
+              "status": "ok",
+              "cerPercent": 1.6,
+              "wordAccuracyPercent": 87.4,
+              "cerPercentLenient": 1.6,
+              "wordAccuracyPercentLenient": 87.4,
+              "meanConfidence": 89,
+              "recognizeSeconds": 1.31,
+              "recognizeSecondsPerRun": [
+                1.31,
+                1.32
+              ],
+              "groundTruthChars": 763,
+              "groundTruthWords": 87,
+              "ocrChars": 764,
+              "ocrWords": 88,
+              "charEdits": 12,
+              "wordEdits": 11,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Kannada MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/kan/kannada-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "e9f9bbbd07d60154208d39a6f713f035c210e1bbd6fd7f649c9583677440c18c",
+              "status": "ok",
+              "cerPercent": 2.4,
+              "wordAccuracyPercent": 85.1,
+              "cerPercentLenient": 2.4,
+              "wordAccuracyPercentLenient": 85.1,
+              "meanConfidence": 87,
+              "recognizeSeconds": 0.98,
+              "recognizeSecondsPerRun": [
+                0.97,
+                0.99
+              ],
+              "groundTruthChars": 763,
+              "groundTruthWords": 87,
+              "ocrChars": 764,
+              "ocrWords": 87,
+              "charEdits": 18,
+              "wordEdits": 13,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/kan/kannada-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "776e5ccb426c1dae931f6dbf1c013733853b5c9d5be1645b9f3b33b2d59ec605",
+              "status": "ok",
+              "cerPercent": 0.8,
+              "wordAccuracyPercent": 95.4,
+              "cerPercentLenient": 0.8,
+              "wordAccuracyPercentLenient": 95.4,
+              "meanConfidence": 88,
+              "recognizeSeconds": 0.5,
+              "recognizeSecondsPerRun": [
+                0.5,
+                0.5
+              ],
+              "groundTruthChars": 763,
+              "groundTruthWords": 87,
+              "ocrChars": 761,
+              "ocrWords": 87,
+              "charEdits": 6,
+              "wordEdits": 4,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/kan/kannada-mn__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "6c87a1969a4fe788dc342d384766e43ca985d8313d291719c1009af842843792",
+              "status": "ok",
+              "cerPercent": 1,
+              "wordAccuracyPercent": 92,
+              "cerPercentLenient": 1,
+              "wordAccuracyPercentLenient": 92,
+              "meanConfidence": 89,
+              "recognizeSeconds": 1.22,
+              "recognizeSecondsPerRun": [
+                1.21,
+                1.22
+              ],
+              "groundTruthChars": 763,
+              "groundTruthWords": 87,
+              "ocrChars": 763,
+              "ocrWords": 87,
+              "charEdits": 8,
+              "wordEdits": 7,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kannada Sangam MN",
+        "condition": "clean",
+        "image": "images/kan/kannada-sangam-mn__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1370,
+        "imageSha256": "0cfe38e587fb555bb3f29b492a5d34a91783de26d2e651cf5e35f6d8e7e17387",
+        "status": "ok",
+        "cerPercent": 87.2,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 87.2,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 20,
+        "recognizeSeconds": 1.93,
+        "recognizeSecondsPerRun": [
+          1.93,
+          1.92
+        ],
+        "groundTruthChars": 763,
+        "groundTruthWords": 87,
+        "ocrChars": 557,
+        "ocrWords": 97,
+        "charEdits": 665,
+        "wordEdits": 97,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "mal",
+      "name": "Malayalam",
+      "script": "Malayalam",
+      "tesseractLanguage": "mal",
+      "direction": "ltr",
+      "udhrFile": "udhr_mal.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_mal.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212116id_/http://unicode.org/udhr/d/udhr_mal.txt",
+      "articles": "1-4",
+      "groundTruthFile": "ground-truth/mal.txt",
+      "groundTruthChars": 838,
+      "groundTruthWords": 70,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Malayalam Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/mal/malayalam-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1462,
+              "imageSha256": "1523680f59ee393702496861de245e26ce4b14177f4158a5dd319117ee489e5a",
+              "status": "ok",
+              "cerPercent": 2.3,
+              "wordAccuracyPercent": 87.1,
+              "cerPercentLenient": 2,
+              "wordAccuracyPercentLenient": 88.6,
+              "meanConfidence": 86,
+              "recognizeSeconds": 1.15,
+              "recognizeSecondsPerRun": [
+                1.15,
+                1.15
+              ],
+              "groundTruthChars": 838,
+              "groundTruthWords": 70,
+              "ocrChars": 829,
+              "ocrWords": 70,
+              "charEdits": 19,
+              "wordEdits": 9,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/mal/malayalam-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 361,
+              "imageSha256": "f6e6fec0fc07e7426f80ae91c2d1f557f87e3dd6420f583eaa13cfced8ccd1c1",
+              "status": "ok",
+              "cerPercent": 4.9,
+              "wordAccuracyPercent": 78.6,
+              "cerPercentLenient": 4.3,
+              "wordAccuracyPercentLenient": 81.4,
+              "meanConfidence": 68,
+              "recognizeSeconds": 0.56,
+              "recognizeSecondsPerRun": [
+                0.56,
+                0.56
+              ],
+              "groundTruthChars": 838,
+              "groundTruthWords": 70,
+              "ocrChars": 811,
+              "ocrWords": 67,
+              "charEdits": 41,
+              "wordEdits": 15,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/mal/malayalam-sangam-mn__photo.png",
+              "imageWidthPx": 1998,
+              "imageHeightPx": 1513,
+              "imageSha256": "91ddb0188ff971be7ddc55a0baa9c0d4938346fc12f5e94dabd7fe7173f8c1e3",
+              "status": "ok",
+              "cerPercent": 2.7,
+              "wordAccuracyPercent": 78.6,
+              "cerPercentLenient": 2.8,
+              "wordAccuracyPercentLenient": 78.6,
+              "meanConfidence": 80,
+              "recognizeSeconds": 1.44,
+              "recognizeSecondsPerRun": [
+                1.45,
+                1.44
+              ],
+              "groundTruthChars": 838,
+              "groundTruthWords": 70,
+              "ocrChars": 831,
+              "ocrWords": 74,
+              "charEdits": 23,
+              "wordEdits": 15,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Malayalam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/mal/malayalam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1534,
+              "imageSha256": "30c0fdca00c526ccb90f69194b04b66d6e8e42a0f77c79ddc8dd7c1302092bf0",
+              "status": "ok",
+              "cerPercent": 1.4,
+              "wordAccuracyPercent": 92.9,
+              "cerPercentLenient": 0.7,
+              "wordAccuracyPercentLenient": 95.7,
+              "meanConfidence": 88,
+              "recognizeSeconds": 1.2,
+              "recognizeSecondsPerRun": [
+                1.2,
+                1.2
+              ],
+              "groundTruthChars": 838,
+              "groundTruthWords": 70,
+              "ocrChars": 828,
+              "ocrWords": 70,
+              "charEdits": 12,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/mal/malayalam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 361,
+              "imageSha256": "7d42c27c2afe969ba8970ce5ebf552e779a98aedd3e6807916b061c789620485",
+              "status": "ok",
+              "cerPercent": 3.8,
+              "wordAccuracyPercent": 72.9,
+              "cerPercentLenient": 3.8,
+              "wordAccuracyPercentLenient": 72.9,
+              "meanConfidence": 73,
+              "recognizeSeconds": 0.58,
+              "recognizeSecondsPerRun": [
+                0.58,
+                0.59
+              ],
+              "groundTruthChars": 838,
+              "groundTruthWords": 70,
+              "ocrChars": 820,
+              "ocrWords": 67,
+              "charEdits": 32,
+              "wordEdits": 19,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/mal/malayalam-mn__photo.png",
+              "imageWidthPx": 2000,
+              "imageHeightPx": 1585,
+              "imageSha256": "cf1ab0d536ee46acf6e38f9a46e2b6c0e4324a91ae020c1f1071acf69cbd26d5",
+              "status": "ok",
+              "cerPercent": 0.8,
+              "wordAccuracyPercent": 94.3,
+              "cerPercentLenient": 0.9,
+              "wordAccuracyPercentLenient": 94.3,
+              "meanConfidence": 82,
+              "recognizeSeconds": 1.5,
+              "recognizeSecondsPerRun": [
+                1.5,
+                1.49
+              ],
+              "groundTruthChars": 838,
+              "groundTruthWords": 70,
+              "ocrChars": 833,
+              "ocrWords": 70,
+              "charEdits": 7,
+              "wordEdits": 4,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Malayalam Sangam MN",
+        "condition": "clean",
+        "image": "images/mal/malayalam-sangam-mn__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1462,
+        "imageSha256": "1523680f59ee393702496861de245e26ce4b14177f4158a5dd319117ee489e5a",
+        "status": "ok",
+        "cerPercent": 91.6,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 91.7,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 20,
+        "recognizeSeconds": 2.07,
+        "recognizeSecondsPerRun": [
+          2.07,
+          2.07
+        ],
+        "groundTruthChars": 838,
+        "groundTruthWords": 70,
+        "ocrChars": 778,
+        "ocrWords": 95,
+        "charEdits": 768,
+        "wordEdits": 91,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "guj",
+      "name": "Gujarati",
+      "script": "Gujarati",
+      "tesseractLanguage": "guj",
+      "direction": "ltr",
+      "udhrFile": "udhr_guj.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_guj.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212043id_/http://unicode.org/udhr/d/udhr_guj.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/guj.txt",
+      "groundTruthChars": 735,
+      "groundTruthWords": 113,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kohinoor Gujarati",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/guj/kohinoor-gujarati__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "bc7472f7f9cc1e6ab76eb16d693f11ebd736ae99f7890dec8e3c56e9599f1af1",
+              "status": "ok",
+              "cerPercent": 0.8,
+              "wordAccuracyPercent": 95.6,
+              "cerPercentLenient": 0.8,
+              "wordAccuracyPercentLenient": 95.6,
+              "meanConfidence": 91,
+              "recognizeSeconds": 0.81,
+              "recognizeSecondsPerRun": [
+                0.82,
+                0.81
+              ],
+              "groundTruthChars": 735,
+              "groundTruthWords": 113,
+              "ocrChars": 735,
+              "ocrWords": 113,
+              "charEdits": 6,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/guj/kohinoor-gujarati__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "b31271c1dd4331ccc13700304659a29aa7e7bded9359d214c6237f98065a0fc0",
+              "status": "ok",
+              "cerPercent": 5.6,
+              "wordAccuracyPercent": 76.1,
+              "cerPercentLenient": 5.6,
+              "wordAccuracyPercentLenient": 76.1,
+              "meanConfidence": 78,
+              "recognizeSeconds": 0.43,
+              "recognizeSecondsPerRun": [
+                0.43,
+                0.43
+              ],
+              "groundTruthChars": 735,
+              "groundTruthWords": 113,
+              "ocrChars": 705,
+              "ocrWords": 114,
+              "charEdits": 41,
+              "wordEdits": 27,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/guj/kohinoor-gujarati__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "a348623275ed78b351d9ba3ae23e97440e3244521b0e713576af01244778db08",
+              "status": "ok",
+              "cerPercent": 0.7,
+              "wordAccuracyPercent": 95.6,
+              "cerPercentLenient": 0.5,
+              "wordAccuracyPercentLenient": 96.5,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.07,
+              "recognizeSecondsPerRun": [
+                1.07,
+                1.07
+              ],
+              "groundTruthChars": 735,
+              "groundTruthWords": 113,
+              "ocrChars": 736,
+              "ocrWords": 113,
+              "charEdits": 5,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Gujarati Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/guj/gujarati-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "73342a7b7a4de9544459a97fe062fb3424374c1a013df4760d28d70e1c416bd6",
+              "status": "ok",
+              "cerPercent": 1,
+              "wordAccuracyPercent": 91.2,
+              "cerPercentLenient": 1,
+              "wordAccuracyPercentLenient": 91.2,
+              "meanConfidence": 91,
+              "recognizeSeconds": 0.82,
+              "recognizeSecondsPerRun": [
+                0.82,
+                0.82
+              ],
+              "groundTruthChars": 735,
+              "groundTruthWords": 113,
+              "ocrChars": 736,
+              "ocrWords": 116,
+              "charEdits": 7,
+              "wordEdits": 10,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/guj/gujarati-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "33d0d88ab93d88c6de20de2a6a3b4a3357a4f23499cb7a598f3c900451b35a6b",
+              "status": "ok",
+              "cerPercent": 3.3,
+              "wordAccuracyPercent": 79.6,
+              "cerPercentLenient": 3.3,
+              "wordAccuracyPercentLenient": 79.6,
+              "meanConfidence": 77,
+              "recognizeSeconds": 0.42,
+              "recognizeSecondsPerRun": [
+                0.42,
+                0.42
+              ],
+              "groundTruthChars": 735,
+              "groundTruthWords": 113,
+              "ocrChars": 720,
+              "ocrWords": 113,
+              "charEdits": 24,
+              "wordEdits": 23,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/guj/gujarati-sangam-mn__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "b701aa270a1b5f15de34ef8eb71b6c347612b42035b73de62f0c197d3d624dbb",
+              "status": "ok",
+              "cerPercent": 1.1,
+              "wordAccuracyPercent": 93.8,
+              "cerPercentLenient": 1.1,
+              "wordAccuracyPercentLenient": 93.8,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.1,
+              "recognizeSecondsPerRun": [
+                1.1,
+                1.09
+              ],
+              "groundTruthChars": 735,
+              "groundTruthWords": 113,
+              "ocrChars": 735,
+              "ocrWords": 113,
+              "charEdits": 8,
+              "wordEdits": 7,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kohinoor Gujarati",
+        "condition": "clean",
+        "image": "images/guj/kohinoor-gujarati__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1160,
+        "imageSha256": "bc7472f7f9cc1e6ab76eb16d693f11ebd736ae99f7890dec8e3c56e9599f1af1",
+        "status": "ok",
+        "cerPercent": 83.8,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 83.8,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 29,
+        "recognizeSeconds": 1.42,
+        "recognizeSecondsPerRun": [
+          1.42,
+          1.42
+        ],
+        "groundTruthChars": 735,
+        "groundTruthWords": 113,
+        "ocrChars": 580,
+        "ocrWords": 115,
+        "charEdits": 616,
+        "wordEdits": 115,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "pan",
+      "name": "Punjabi (Gurmukhi)",
+      "script": "Gurmukhi",
+      "tesseractLanguage": "pan",
+      "direction": "ltr",
+      "udhrFile": "udhr_pan.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_pan.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212221id_/http://unicode.org/udhr/d/udhr_pan.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/pan.txt",
+      "groundTruthChars": 922,
+      "groundTruthWords": 195,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Gurmukhi Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/pan/gurmukhi-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1300,
+              "imageSha256": "625ec13762d42abf9675c6ad2f87712a870397fdcdc161c4a8b623ccf0fd1408",
+              "status": "ok",
+              "cerPercent": 0.7,
+              "wordAccuracyPercent": 97.4,
+              "cerPercentLenient": 0.7,
+              "wordAccuracyPercentLenient": 97.4,
+              "meanConfidence": 94,
+              "recognizeSeconds": 1.61,
+              "recognizeSecondsPerRun": [
+                1.61,
+                1.61
+              ],
+              "groundTruthChars": 922,
+              "groundTruthWords": 195,
+              "ocrChars": 921,
+              "ocrWords": 195,
+              "charEdits": 6,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/pan/gurmukhi-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "9e997e55e93cc0e846cbce24f7e304906fa97622e04b8cc31c889d7b4236d2b3",
+              "status": "ok",
+              "cerPercent": 2,
+              "wordAccuracyPercent": 88.2,
+              "cerPercentLenient": 2,
+              "wordAccuracyPercentLenient": 88.2,
+              "meanConfidence": 91,
+              "recognizeSeconds": 0.84,
+              "recognizeSecondsPerRun": [
+                0.84,
+                0.84
+              ],
+              "groundTruthChars": 922,
+              "groundTruthWords": 195,
+              "ocrChars": 915,
+              "ocrWords": 189,
+              "charEdits": 18,
+              "wordEdits": 23,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/pan/gurmukhi-sangam-mn__photo.png",
+              "imageWidthPx": 1994,
+              "imageHeightPx": 1351,
+              "imageSha256": "ca7a33157180cf539eb1cd62ec18e149efa429499353306078813fa4168ee742",
+              "status": "ok",
+              "cerPercent": 1,
+              "wordAccuracyPercent": 94.4,
+              "cerPercentLenient": 1,
+              "wordAccuracyPercentLenient": 94.4,
+              "meanConfidence": 93,
+              "recognizeSeconds": 1.68,
+              "recognizeSecondsPerRun": [
+                1.68,
+                1.68
+              ],
+              "groundTruthChars": 922,
+              "groundTruthWords": 195,
+              "ocrChars": 917,
+              "ocrWords": 192,
+              "charEdits": 9,
+              "wordEdits": 11,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Gurmukhi MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/pan/gurmukhi-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1300,
+              "imageSha256": "8f1ed764ee810ae29a8dbf1332add52dcdb415936cb9e875cd752d7602f0fdb7",
+              "status": "ok",
+              "cerPercent": 0.3,
+              "wordAccuracyPercent": 97.4,
+              "cerPercentLenient": 0.3,
+              "wordAccuracyPercentLenient": 97.4,
+              "meanConfidence": 94,
+              "recognizeSeconds": 1.58,
+              "recognizeSecondsPerRun": [
+                1.58,
+                1.58
+              ],
+              "groundTruthChars": 922,
+              "groundTruthWords": 195,
+              "ocrChars": 919,
+              "ocrWords": 193,
+              "charEdits": 3,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/pan/gurmukhi-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 334,
+              "imageSha256": "1ab43601e90937ebd70b9a8d119f96272bfad3e09224889b78e74d472e2ccbe7",
+              "status": "ok",
+              "cerPercent": 1.2,
+              "wordAccuracyPercent": 92.3,
+              "cerPercentLenient": 1.2,
+              "wordAccuracyPercentLenient": 92.3,
+              "meanConfidence": 92,
+              "recognizeSeconds": 0.84,
+              "recognizeSecondsPerRun": [
+                0.84,
+                0.84
+              ],
+              "groundTruthChars": 922,
+              "groundTruthWords": 195,
+              "ocrChars": 916,
+              "ocrWords": 189,
+              "charEdits": 11,
+              "wordEdits": 15,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/pan/gurmukhi-mn__photo.png",
+              "imageWidthPx": 1994,
+              "imageHeightPx": 1351,
+              "imageSha256": "68ea3e12abdb5b2ac3b77b582e61c5b712cc118d622106564724766aee0b27d0",
+              "status": "ok",
+              "cerPercent": 1.3,
+              "wordAccuracyPercent": 91.3,
+              "cerPercentLenient": 1.3,
+              "wordAccuracyPercentLenient": 91.3,
+              "meanConfidence": 92,
+              "recognizeSeconds": 1.67,
+              "recognizeSecondsPerRun": [
+                1.68,
+                1.67
+              ],
+              "groundTruthChars": 922,
+              "groundTruthWords": 195,
+              "ocrChars": 917,
+              "ocrWords": 190,
+              "charEdits": 12,
+              "wordEdits": 17,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Gurmukhi Sangam MN",
+        "condition": "clean",
+        "image": "images/pan/gurmukhi-sangam-mn__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1300,
+        "imageSha256": "625ec13762d42abf9675c6ad2f87712a870397fdcdc161c4a8b623ccf0fd1408",
+        "status": "ok",
+        "cerPercent": 78.4,
+        "wordAccuracyPercent": 1.5,
+        "cerPercentLenient": 78.4,
+        "wordAccuracyPercentLenient": 1.5,
+        "meanConfidence": 34,
+        "recognizeSeconds": 2.05,
+        "recognizeSecondsPerRun": [
+          2.05,
+          2.04
+        ],
+        "groundTruthChars": 922,
+        "groundTruthWords": 195,
+        "ocrChars": 711,
+        "ocrWords": 190,
+        "charEdits": 723,
+        "wordEdits": 192,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "urd",
+      "name": "Urdu",
+      "script": "Arabic (Urdu)",
+      "tesseractLanguage": "urd",
+      "direction": "rtl",
+      "udhrFile": "udhr_urd.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_urd.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212102id_/http://unicode.org/udhr/d/udhr_urd.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/urd.txt",
+      "groundTruthChars": 727,
+      "groundTruthWords": 162,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Noto Nastaliq Urdu",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/urd/noto-nastaliq-urdu__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "076d6e1e186d1082155c358eb9f80bc78202760d5d715ac2102de24d6b000c1a",
+              "status": "ok",
+              "cerPercent": 27.1,
+              "wordAccuracyPercent": 33.3,
+              "cerPercentLenient": 27.1,
+              "wordAccuracyPercentLenient": 33.3,
+              "meanConfidence": 52,
+              "recognizeSeconds": 0.73,
+              "recognizeSecondsPerRun": [
+                0.73,
+                0.73
+              ],
+              "groundTruthChars": 727,
+              "groundTruthWords": 162,
+              "ocrChars": 633,
+              "ocrWords": 148,
+              "charEdits": 197,
+              "wordEdits": 108,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/urd/noto-nastaliq-urdu__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "3efd8aa46ab545740ba34ae47c48b9267667c5399bef60be619ea3e7efbcf970",
+              "status": "ok",
+              "cerPercent": 49.5,
+              "wordAccuracyPercent": 14.8,
+              "cerPercentLenient": 49.5,
+              "wordAccuracyPercentLenient": 14.8,
+              "meanConfidence": 49,
+              "recognizeSeconds": 0.65,
+              "recognizeSecondsPerRun": [
+                0.65,
+                0.65
+              ],
+              "groundTruthChars": 727,
+              "groundTruthWords": 162,
+              "ocrChars": 769,
+              "ocrWords": 177,
+              "charEdits": 360,
+              "wordEdits": 138,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/urd/noto-nastaliq-urdu__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "3429613d7574a25acaac7242e80d0c12a88497abfa22d95290f19d52ce07cdda",
+              "status": "ok",
+              "cerPercent": 43.7,
+              "wordAccuracyPercent": 17.9,
+              "cerPercentLenient": 43.7,
+              "wordAccuracyPercentLenient": 17.9,
+              "meanConfidence": 49,
+              "recognizeSeconds": 1.22,
+              "recognizeSecondsPerRun": [
+                1.22,
+                1.21
+              ],
+              "groundTruthChars": 727,
+              "groundTruthWords": 162,
+              "ocrChars": 492,
+              "ocrWords": 116,
+              "charEdits": 318,
+              "wordEdits": 133,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Geeza Pro",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/urd/geeza-pro__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "b2261e686292e54ac86e486f7fc1546c4d34dab7f03ceb6c4dc4c0dde24246c1",
+              "status": "ok",
+              "cerPercent": 2.9,
+              "wordAccuracyPercent": 89.5,
+              "cerPercentLenient": 2.9,
+              "wordAccuracyPercentLenient": 89.5,
+              "meanConfidence": 87,
+              "recognizeSeconds": 1.07,
+              "recognizeSecondsPerRun": [
+                1.07,
+                1.07
+              ],
+              "groundTruthChars": 727,
+              "groundTruthWords": 162,
+              "ocrChars": 734,
+              "ocrWords": 164,
+              "charEdits": 21,
+              "wordEdits": 17,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/urd/geeza-pro__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "df57f107246e9a506fcba20491acf0f8b433ddec9085777a47691465b3ce33a4",
+              "status": "ok",
+              "cerPercent": 3.4,
+              "wordAccuracyPercent": 87.7,
+              "cerPercentLenient": 3.4,
+              "wordAccuracyPercentLenient": 87.7,
+              "meanConfidence": 85,
+              "recognizeSeconds": 0.67,
+              "recognizeSecondsPerRun": [
+                0.68,
+                0.67
+              ],
+              "groundTruthChars": 727,
+              "groundTruthWords": 162,
+              "ocrChars": 722,
+              "ocrWords": 161,
+              "charEdits": 25,
+              "wordEdits": 20,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/urd/geeza-pro__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "7139729eb4216846aca0d3035dd9a57463bc93b592c85661d8f018b91e6ab299",
+              "status": "ok",
+              "cerPercent": 2.9,
+              "wordAccuracyPercent": 89.5,
+              "cerPercentLenient": 2.9,
+              "wordAccuracyPercentLenient": 89.5,
+              "meanConfidence": 86,
+              "recognizeSeconds": 1.32,
+              "recognizeSecondsPerRun": [
+                1.33,
+                1.32
+              ],
+              "groundTruthChars": 727,
+              "groundTruthWords": 162,
+              "ocrChars": 729,
+              "ocrWords": 162,
+              "charEdits": 21,
+              "wordEdits": 17,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Noto Nastaliq Urdu",
+        "condition": "clean",
+        "image": "images/urd/noto-nastaliq-urdu__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1160,
+        "imageSha256": "076d6e1e186d1082155c358eb9f80bc78202760d5d715ac2102de24d6b000c1a",
+        "status": "ok",
+        "cerPercent": 90.6,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 90.6,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 31,
+        "recognizeSeconds": 0.96,
+        "recognizeSecondsPerRun": [
+          0.97,
+          0.96
+        ],
+        "groundTruthChars": 727,
+        "groundTruthWords": 162,
+        "ocrChars": 233,
+        "ocrWords": 69,
+        "charEdits": 659,
+        "wordEdits": 162,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "ara",
+      "name": "Arabic",
+      "script": "Arabic",
+      "tesseractLanguage": "ara",
+      "direction": "rtl",
+      "udhrFile": "udhr_arb.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_arb.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212133id_/http://unicode.org/udhr/d/udhr_arb.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/ara.txt",
+      "groundTruthChars": 697,
+      "groundTruthWords": 130,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Geeza Pro",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [
+            {
+              "familyName": "Times",
+              "postScriptName": "Times-Roman",
+              "glyphs": 3
+            }
+          ],
+          "conditions": {
+            "clean": {
+              "image": "images/ara/geeza-pro__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1160,
+              "imageSha256": "58305b4aef1f650f5352528da69bb439a900d47ddd0093abcaf346303695b4c7",
+              "status": "ok",
+              "cerPercent": 0.7,
+              "wordAccuracyPercent": 96.2,
+              "cerPercentLenient": 0.7,
+              "wordAccuracyPercentLenient": 96.2,
+              "meanConfidence": 91,
+              "recognizeSeconds": 1.06,
+              "recognizeSecondsPerRun": [
+                1.06,
+                1.06
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 130,
+              "ocrChars": 697,
+              "ocrWords": 130,
+              "charEdits": 5,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/ara/geeza-pro__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "34564568bcc1c35be18b238371bf3ecc0be11af61ab41d793e9b5c4364be330d",
+              "status": "ok",
+              "cerPercent": 1,
+              "wordAccuracyPercent": 93.1,
+              "cerPercentLenient": 1,
+              "wordAccuracyPercentLenient": 93.1,
+              "meanConfidence": 85,
+              "recognizeSeconds": 0.67,
+              "recognizeSecondsPerRun": [
+                0.67,
+                0.67
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 130,
+              "ocrChars": 695,
+              "ocrWords": 128,
+              "charEdits": 7,
+              "wordEdits": 9,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/ara/geeza-pro__photo.png",
+              "imageWidthPx": 1990,
+              "imageHeightPx": 1211,
+              "imageSha256": "3e9f9228abe65318612ed877cc9199f3c3f10b34afe473409650f69af280b107",
+              "status": "ok",
+              "cerPercent": 0.7,
+              "wordAccuracyPercent": 96.2,
+              "cerPercentLenient": 0.7,
+              "wordAccuracyPercentLenient": 96.2,
+              "meanConfidence": 89,
+              "recognizeSeconds": 1.29,
+              "recognizeSecondsPerRun": [
+                1.29,
+                1.29
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 130,
+              "ocrChars": 697,
+              "ocrWords": 130,
+              "charEdits": 5,
+              "wordEdits": 5,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Baghdad",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [
+            {
+              "familyName": "Times",
+              "postScriptName": "Times-Roman",
+              "glyphs": 3
+            }
+          ],
+          "conditions": {
+            "clean": {
+              "image": "images/ara/baghdad__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 948,
+              "imageSha256": "f13811ff8473fcde9a2f01b3dbe11584e89285ca4d43c79bfdab6894adee744f",
+              "status": "ok",
+              "cerPercent": 1.7,
+              "wordAccuracyPercent": 93.8,
+              "cerPercentLenient": 1.7,
+              "wordAccuracyPercentLenient": 93.8,
+              "meanConfidence": 88,
+              "recognizeSeconds": 0.92,
+              "recognizeSecondsPerRun": [
+                0.92,
+                0.92
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 130,
+              "ocrChars": 692,
+              "ocrWords": 130,
+              "charEdits": 12,
+              "wordEdits": 8,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/ara/baghdad__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "74195039936d0dbf1eae86ab9dde715100ca4d80df427994e69498654cfe2260",
+              "status": "ok",
+              "cerPercent": 4.9,
+              "wordAccuracyPercent": 80.8,
+              "cerPercentLenient": 4.9,
+              "wordAccuracyPercentLenient": 80.8,
+              "meanConfidence": 77,
+              "recognizeSeconds": 0.59,
+              "recognizeSecondsPerRun": [
+                0.58,
+                0.59
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 130,
+              "ocrChars": 683,
+              "ocrWords": 129,
+              "charEdits": 34,
+              "wordEdits": 25,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/ara/baghdad__photo.png",
+              "imageWidthPx": 1985,
+              "imageHeightPx": 999,
+              "imageSha256": "fe3b8d87f320ea0f1563213dd5c8f223ecd5aa712c4e8cb9f88317b219e1258b",
+              "status": "ok",
+              "cerPercent": 2.2,
+              "wordAccuracyPercent": 91.5,
+              "cerPercentLenient": 2.2,
+              "wordAccuracyPercentLenient": 91.5,
+              "meanConfidence": 88,
+              "recognizeSeconds": 1.13,
+              "recognizeSecondsPerRun": [
+                1.13,
+                1.13
+              ],
+              "groundTruthChars": 697,
+              "groundTruthWords": 130,
+              "ocrChars": 697,
+              "ocrWords": 132,
+              "charEdits": 15,
+              "wordEdits": 11,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Geeza Pro",
+        "condition": "clean",
+        "image": "images/ara/geeza-pro__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1160,
+        "imageSha256": "58305b4aef1f650f5352528da69bb439a900d47ddd0093abcaf346303695b4c7",
+        "status": "ok",
+        "cerPercent": 85.1,
+        "wordAccuracyPercent": 1.5,
+        "cerPercentLenient": 85.1,
+        "wordAccuracyPercentLenient": 1.5,
+        "meanConfidence": 27,
+        "recognizeSeconds": 1.33,
+        "recognizeSecondsPerRun": [
+          1.34,
+          1.33
+        ],
+        "groundTruthChars": 697,
+        "groundTruthWords": 130,
+        "ocrChars": 596,
+        "ocrWords": 129,
+        "charEdits": 593,
+        "wordEdits": 128,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    },
+    {
+      "key": "san",
+      "name": "Sanskrit",
+      "script": "Devanagari",
+      "tesseractLanguage": "san",
+      "direction": "ltr",
+      "udhrFile": "udhr_san.txt",
+      "udhrOriginalUrl": "https://unicode.org/udhr/d/udhr_san.txt",
+      "udhrFetchedFrom": "https://web.archive.org/web/20230803212023id_/http://unicode.org/udhr/d/udhr_san.txt",
+      "articles": "1-3",
+      "groundTruthFile": "ground-truth/san.txt",
+      "groundTruthChars": 738,
+      "groundTruthWords": 70,
+      "dashesReplacedWithHyphen": 0,
+      "fonts": [
+        {
+          "font": "Kohinoor Devanagari",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/san/kohinoor-devanagari__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1090,
+              "imageSha256": "49fa935d64c29ca11987275cc27021a1d85d44fdfad48d46ba94033dc4bbd1f3",
+              "status": "ok",
+              "cerPercent": 3,
+              "wordAccuracyPercent": 75.7,
+              "cerPercentLenient": 2.6,
+              "wordAccuracyPercentLenient": 78.6,
+              "meanConfidence": 80,
+              "recognizeSeconds": 0.57,
+              "recognizeSecondsPerRun": [
+                0.57,
+                0.57
+              ],
+              "groundTruthChars": 738,
+              "groundTruthWords": 70,
+              "ocrChars": 731,
+              "ocrWords": 72,
+              "charEdits": 22,
+              "wordEdits": 17,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/san/kohinoor-devanagari__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "ec62bd057d96d67cb833e09c0a782f0d7c12ad1209e8711f525dbc852fa0c1fa",
+              "status": "ok",
+              "cerPercent": 15,
+              "wordAccuracyPercent": 38.6,
+              "cerPercentLenient": 14.8,
+              "wordAccuracyPercentLenient": 41.4,
+              "meanConfidence": 50,
+              "recognizeSeconds": 0.29,
+              "recognizeSecondsPerRun": [
+                0.29,
+                0.29
+              ],
+              "groundTruthChars": 738,
+              "groundTruthWords": 70,
+              "ocrChars": 658,
+              "ocrWords": 72,
+              "charEdits": 111,
+              "wordEdits": 43,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/san/kohinoor-devanagari__photo.png",
+              "imageWidthPx": 1988,
+              "imageHeightPx": 1141,
+              "imageSha256": "73dd160c66a17559840dc33886197f75572d709eaa2155f5706337d8d47240b7",
+              "status": "ok",
+              "cerPercent": 3.9,
+              "wordAccuracyPercent": 75.7,
+              "cerPercentLenient": 3.5,
+              "wordAccuracyPercentLenient": 78.6,
+              "meanConfidence": 79,
+              "recognizeSeconds": 0.84,
+              "recognizeSecondsPerRun": [
+                0.84,
+                0.83
+              ],
+              "groundTruthChars": 738,
+              "groundTruthWords": 70,
+              "ocrChars": 724,
+              "ocrWords": 72,
+              "charEdits": 29,
+              "wordEdits": 17,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        },
+        {
+          "font": "Devanagari Sangam MN",
+          "fontVerified": true,
+          "requestedFontGlyphShare": 1,
+          "fallbackFontsUsed": [],
+          "conditions": {
+            "clean": {
+              "image": "images/san/devanagari-sangam-mn__clean.png",
+              "imageWidthPx": 1960,
+              "imageHeightPx": 1090,
+              "imageSha256": "43c025dfe6c8d9142f94f0d828c22733a2c6828fbe7459b011ea1c0a1f1ab07b",
+              "status": "ok",
+              "cerPercent": 1.6,
+              "wordAccuracyPercent": 82.9,
+              "cerPercentLenient": 1.2,
+              "wordAccuracyPercentLenient": 85.7,
+              "meanConfidence": 84,
+              "recognizeSeconds": 0.57,
+              "recognizeSecondsPerRun": [
+                0.57,
+                0.56
+              ],
+              "groundTruthChars": 738,
+              "groundTruthWords": 70,
+              "ocrChars": 741,
+              "ocrWords": 74,
+              "charEdits": 12,
+              "wordEdits": 12,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "small": {
+              "image": "images/san/devanagari-sangam-mn__small.png",
+              "imageWidthPx": 980,
+              "imageHeightPx": 313,
+              "imageSha256": "52934f04bfb5c4a2f54c2b545b456018868495a7d7cdb4ae6e37a08ee0b6bc65",
+              "status": "ok",
+              "cerPercent": 18.8,
+              "wordAccuracyPercent": 34.3,
+              "cerPercentLenient": 18.7,
+              "wordAccuracyPercentLenient": 35.7,
+              "meanConfidence": 44,
+              "recognizeSeconds": 0.29,
+              "recognizeSecondsPerRun": [
+                0.29,
+                0.29
+              ],
+              "groundTruthChars": 738,
+              "groundTruthWords": 70,
+              "ocrChars": 638,
+              "ocrWords": 76,
+              "charEdits": 139,
+              "wordEdits": 46,
+              "runs": 2,
+              "repeatIdentical": true
+            },
+            "photo": {
+              "image": "images/san/devanagari-sangam-mn__photo.png",
+              "imageWidthPx": 1988,
+              "imageHeightPx": 1141,
+              "imageSha256": "6a3b771d7b0031f2e85ec71e471b392d81d27bb5542b59845323d2bf6340c94a",
+              "status": "ok",
+              "cerPercent": 2.4,
+              "wordAccuracyPercent": 81.4,
+              "cerPercentLenient": 2,
+              "wordAccuracyPercentLenient": 84.3,
+              "meanConfidence": 81,
+              "recognizeSeconds": 0.82,
+              "recognizeSecondsPerRun": [
+                0.83,
+                0.82
+              ],
+              "groundTruthChars": 738,
+              "groundTruthWords": 70,
+              "ocrChars": 732,
+              "ocrWords": 72,
+              "charEdits": 18,
+              "wordEdits": 13,
+              "runs": 2,
+              "repeatIdentical": true
+            }
+          }
+        }
+      ],
+      "wrongLanguage": {
+        "ocrLanguageSelected": "eng",
+        "font": "Kohinoor Devanagari",
+        "condition": "clean",
+        "image": "images/san/kohinoor-devanagari__clean.png",
+        "imageWidthPx": 1960,
+        "imageHeightPx": 1090,
+        "imageSha256": "49fa935d64c29ca11987275cc27021a1d85d44fdfad48d46ba94033dc4bbd1f3",
+        "status": "ok",
+        "cerPercent": 87.4,
+        "wordAccuracyPercent": 0,
+        "cerPercentLenient": 87.4,
+        "wordAccuracyPercentLenient": 0,
+        "meanConfidence": 21,
+        "recognizeSeconds": 1.33,
+        "recognizeSecondsPerRun": [
+          1.33,
+          1.33
+        ],
+        "groundTruthChars": 738,
+        "groundTruthWords": 70,
+        "ocrChars": 454,
+        "ocrWords": 83,
+        "charEdits": 645,
+        "wordEdits": 83,
+        "runs": 2,
+        "repeatIdentical": true
+      }
+    }
+  ]
+}

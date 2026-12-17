@@ -1,0 +1,134 @@
+[
+  {
+    "key": "hin",
+    "udhrFile": "udhr_hin.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_hin.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212057id_/http://unicode.org/udhr/d/udhr_hin.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 150,
+    "codePoints": 814,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "tel",
+    "udhrFile": "udhr_tel.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_tel.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212125id_/http://unicode.org/udhr/d/udhr_tel.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 80,
+    "codePoints": 807,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "tam",
+    "udhrFile": "udhr_tam.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_tam.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212058id_/http://unicode.org/udhr/d/udhr_tam.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 94,
+    "codePoints": 929,
+    "dashesReplacedWithHyphen": 2
+  },
+  {
+    "key": "ben",
+    "udhrFile": "udhr_ben.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_ben.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212020id_/http://unicode.org/udhr/d/udhr_ben.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 103,
+    "codePoints": 697,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "mar",
+    "udhrFile": "udhr_mar.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_mar.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212012id_/http://unicode.org/udhr/d/udhr_mar.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 130,
+    "codePoints": 898,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "kan",
+    "udhrFile": "udhr_kan.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_kan.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212244id_/http://unicode.org/udhr/d/udhr_kan.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 87,
+    "codePoints": 763,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "mal",
+    "udhrFile": "udhr_mal.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_mal.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212116id_/http://unicode.org/udhr/d/udhr_mal.txt",
+    "articles": "1-4",
+    "lines": 8,
+    "words": 70,
+    "codePoints": 838,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "guj",
+    "udhrFile": "udhr_guj.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_guj.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212043id_/http://unicode.org/udhr/d/udhr_guj.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 113,
+    "codePoints": 735,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "pan",
+    "udhrFile": "udhr_pan.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_pan.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212221id_/http://unicode.org/udhr/d/udhr_pan.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 195,
+    "codePoints": 922,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "urd",
+    "udhrFile": "udhr_urd.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_urd.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212102id_/http://unicode.org/udhr/d/udhr_urd.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 162,
+    "codePoints": 727,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "ara",
+    "udhrFile": "udhr_arb.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_arb.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212133id_/http://unicode.org/udhr/d/udhr_arb.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 130,
+    "codePoints": 697,
+    "dashesReplacedWithHyphen": 0
+  },
+  {
+    "key": "san",
+    "udhrFile": "udhr_san.txt",
+    "originalUrl": "https://unicode.org/udhr/d/udhr_san.txt",
+    "fetchedFrom": "https://web.archive.org/web/20230803212023id_/http://unicode.org/udhr/d/udhr_san.txt",
+    "articles": "1-3",
+    "lines": 7,
+    "words": 70,
+    "codePoints": 738,
+    "dashesReplacedWithHyphen": 0
+  }
+]

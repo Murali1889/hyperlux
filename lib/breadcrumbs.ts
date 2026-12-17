@@ -1,4 +1,5 @@
 import { SITE_URL } from "./seo"
+import { OCR_LANGUAGE_PAGES } from "./ocr-language-pages"
 
 const SEGMENT_NAMES: Record<string, string> = {
   "use-cases": "Use Cases",
@@ -38,6 +39,8 @@ const SEGMENT_NAMES: Record<string, string> = {
   tools: "Tools",
   "which-ocr": "Which OCR Should I Use?",
 }
+
+for (const p of OCR_LANGUAGE_PAGES) SEGMENT_NAMES[p.slug] = `${p.name} OCR`
 
 export function buildBreadcrumbs(path: string): { name: string; url: string }[] {
   const segments = path.split("/").filter(Boolean)

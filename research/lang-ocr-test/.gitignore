@@ -1,0 +1,4 @@
+# Full-size test images (about 83 MB, mostly the grain-noise "photo" PNGs).
+# render.mjs regenerates them byte for byte on the same setup; the SHA-256 of
+# every image is in outputs/render-log.json and results.json.
+images/

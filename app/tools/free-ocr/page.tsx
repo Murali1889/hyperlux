@@ -5,6 +5,7 @@ import { buildPageMetadata } from "@/lib/page-metadata"
 import { PageJsonLd } from "@/components/json-ld/PageJsonLd"
 import { JsonLd } from "@/components/json-ld/JsonLd"
 import { SITE_URL, SITE_OG_IMAGE } from "@/lib/seo"
+import { OCR_LANGUAGE_PAGES } from "@/lib/ocr-language-pages"
 
 const PATH = "/tools/free-ocr"
 const TITLE = "Free OCR Online: Image and PDF to Text, No Signup"
@@ -37,7 +38,7 @@ const FAQS = [
   {
     question: "Which file types and languages does it support?",
     answer:
-      "Images (PNG, JPG, WebP, BMP, GIF) and PDFs. Languages include English, Spanish, French, German, Italian, Portuguese, Dutch, Turkish, Russian, Arabic, Hindi, Chinese (Simplified and Traditional), Japanese, Korean, Vietnamese and Indonesian. Pick the language of the text before you press Extract text.",
+      "Images (PNG, JPG, WebP, BMP, GIF) and PDFs. Languages include English, Spanish, French, German, Italian, Portuguese, Dutch, Turkish, Russian, Arabic, Urdu, Hindi, Marathi, Sanskrit, Bengali, Telugu, Tamil, Kannada, Malayalam, Gujarati, Punjabi (Gurmukhi), Chinese (Simplified and Traditional), Japanese, Korean, Vietnamese and Indonesian, and each Indian language, Urdu and Arabic also has a version paired with English for mixed pages. Pick the language of the text before you press Extract text.",
   },
   {
     question: "Can it read handwriting?",
@@ -74,7 +75,7 @@ const FAQS = [
 export default function FreeOcrPage() {
   return (
     <main className="flex min-h-screen flex-col">
-      <PageJsonLd path={PATH} title={TITLE} description={DESCRIPTION} datePublished="2026-09-21" dateModified="2026-09-28" />
+      <PageJsonLd path={PATH} title={TITLE} description={DESCRIPTION} datePublished="2026-09-21" dateModified="2026-12-17" />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -149,8 +150,20 @@ export default function FreeOcrPage() {
               <li>Drop your image on the box above, or press Choose a file. Screenshots and phone photos both work.</li>
               <li>Select the language of the text. This matters: reading French with English selected gives poor results.</li>
               <li>Press Extract text and wait for the progress bar. The first run is slower because the engine downloads.</li>
-              <li>Edit the result if needed, then copy it or download it as a .txt file.</li>
+              <li>Edit the result if needed, then copy it or download it as a .txt or Word (.docx) file.</li>
             </ol>
+
+            <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">Free OCR for Indian languages, Urdu and Arabic</h2>
+            <p>
+              Each of these languages has its own page with the language already selected and our measured accuracy on
+              clean, small and photographed text:{" "}
+              {OCR_LANGUAGE_PAGES.map((p, i) => (
+                <span key={p.slug}>
+                  <Link href={`/tools/${p.slug}`}>{p.name} OCR</Link>
+                  {i < OCR_LANGUAGE_PAGES.length - 2 ? ", " : i === OCR_LANGUAGE_PAGES.length - 2 ? " and " : "."}
+                </span>
+              ))}
+            </p>
 
             <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">Can I use free OCR for PDF files?</h2>
             <p>

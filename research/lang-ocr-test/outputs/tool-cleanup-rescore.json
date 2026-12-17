@@ -1,0 +1,77 @@
+{
+  "note": "Same pass-1 OCR text as results.json, after the free OCR tool's cleanOutput() fixes (Tamil: drop U+200C after U+0BCD; Kannada: U+0CE6 after a Kannada letter or sign becomes U+0C82). Scored with the headline method in score.mjs.",
+  "results": {
+    "tam|Tamil Sangam MN|clean": {
+      "cerBefore": 5.4,
+      "cerAfter": 0.2,
+      "wordAccBefore": 46.8,
+      "wordAccAfter": 97.9
+    },
+    "tam|Tamil Sangam MN|small": {
+      "cerBefore": 5.4,
+      "cerAfter": 0.2,
+      "wordAccBefore": 47.9,
+      "wordAccAfter": 97.9
+    },
+    "tam|Tamil Sangam MN|photo": {
+      "cerBefore": 5.2,
+      "cerAfter": 0,
+      "wordAccBefore": 48.9,
+      "wordAccAfter": 100
+    },
+    "tam|Tamil MN|clean": {
+      "cerBefore": 5.2,
+      "cerAfter": 0,
+      "wordAccBefore": 48.9,
+      "wordAccAfter": 100
+    },
+    "tam|Tamil MN|small": {
+      "cerBefore": 5.7,
+      "cerAfter": 0.5,
+      "wordAccBefore": 46.8,
+      "wordAccAfter": 94.7
+    },
+    "tam|Tamil MN|photo": {
+      "cerBefore": 5.4,
+      "cerAfter": 0.2,
+      "wordAccBefore": 48.9,
+      "wordAccAfter": 97.9
+    },
+    "kan|Kannada Sangam MN|clean": {
+      "cerBefore": 2,
+      "cerAfter": 0.1,
+      "wordAccBefore": 83.9,
+      "wordAccAfter": 98.9
+    },
+    "kan|Kannada Sangam MN|small": {
+      "cerBefore": 1.4,
+      "cerAfter": 0.9,
+      "wordAccBefore": 89.7,
+      "wordAccAfter": 93.1
+    },
+    "kan|Kannada Sangam MN|photo": {
+      "cerBefore": 1.6,
+      "cerAfter": 0.4,
+      "wordAccBefore": 87.4,
+      "wordAccAfter": 96.6
+    },
+    "kan|Kannada MN|clean": {
+      "cerBefore": 2.4,
+      "cerAfter": 0.9,
+      "wordAccBefore": 85.1,
+      "wordAccAfter": 93.1
+    },
+    "kan|Kannada MN|small": {
+      "cerBefore": 0.8,
+      "cerAfter": 0.7,
+      "wordAccBefore": 95.4,
+      "wordAccAfter": 96.6
+    },
+    "kan|Kannada MN|photo": {
+      "cerBefore": 1,
+      "cerAfter": 0.3,
+      "wordAccBefore": 92,
+      "wordAccAfter": 97.7
+    }
+  }
+}

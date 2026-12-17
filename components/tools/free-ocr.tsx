@@ -6,6 +6,7 @@ const TESSERACT_SRC = "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesserac
 const PDFJS_SRC = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"
 const PDFJS_WORKER = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"
 const PDFJS_ASSETS = "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/"
+const JSZIP_SRC = "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"
 
 const MAX_BYTES = 25 * 1024 * 1024
 const MAX_PDF_PAGES = 20
@@ -21,7 +22,17 @@ const LANGUAGES = [
   { code: "tur", label: "Turkish" },
   { code: "rus", label: "Russian" },
   { code: "ara", label: "Arabic" },
+  { code: "urd", label: "Urdu" },
   { code: "hin", label: "Hindi" },
+  { code: "mar", label: "Marathi" },
+  { code: "san", label: "Sanskrit" },
+  { code: "ben", label: "Bengali" },
+  { code: "tel", label: "Telugu" },
+  { code: "tam", label: "Tamil" },
+  { code: "kan", label: "Kannada" },
+  { code: "mal", label: "Malayalam" },
+  { code: "guj", label: "Gujarati" },
+  { code: "pan", label: "Punjabi (Gurmukhi)" },
   { code: "chi_sim", label: "Chinese (Simplified)" },
   { code: "chi_tra", label: "Chinese (Traditional)" },
   { code: "jpn", label: "Japanese" },
@@ -29,6 +40,14 @@ const LANGUAGES = [
   { code: "vie", label: "Vietnamese" },
   { code: "ind", label: "Indonesian" },
 ]
+
+// Text in these languages often sits next to English on the same page, so each also gets a "+ English" option
+const WITH_ENGLISH = ["ara", "urd", "hin", "mar", "san", "ben", "tel", "tam", "kan", "mal", "guj", "pan"]
+const LANGUAGE_OPTIONS = [
+  ...LANGUAGES,
+  ...WITH_ENGLISH.map((c) => ({ code: `${c}+eng`, label: `${LANGUAGES.find((l) => l.code === c)!.label} + English` })),
+]
+const RTL = ["ara", "urd"]
 
 const scriptCache: Record<string, Promise<void>> = {}
 function loadScript(src: string): Promise<void> {
@@ -48,11 +67,48 @@ function loadScript(src: string): Promise<void> {
   return scriptCache[src]
 }
 
-export default function FreeOcr() {
+function xmlEscape(t: string) {
+  return t
+    .replace(/[^\u0009\u000A\u000D\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+}
+
+// A minimal Word document: one paragraph per line, right-to-left paragraphs for Arabic and Urdu
+function docxParts(text: string, rtl: boolean) {
+  const paras = text
+    .split(/\r?\n/)
+    .map((line) =>
+      rtl
+        ? `<w:p><w:pPr><w:bidi/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">${xmlEscape(line)}</w:t></w:r></w:p>`
+        : `<w:p><w:r><w:t xml:space="preserve">${xmlEscape(line)}</w:t></w:r></w:p>`,
+    )
+    .join("")
+  return {
+    "[Content_Types].xml":
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',
+    "_rels/.rels":
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
+    "word/document.xml": `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${paras}<w:sectPr/></w:body></w:document>`,
+  }
+}
+
+// Fixes for two systematic quirks we measured in Tesseract's output (see research/lang-ocr-test):
+// the Tamil model appends an invisible zero width non-joiner after every final pulli, and the Kannada
+// model reads the anusvara sign as the look-alike Kannada digit zero when it follows a letter.
+function cleanOutput(text: string, lang: string) {
+  let t = text
+  if (lang.split("+").includes("tam")) t = t.replace(/\u0BCD\u200C/g, "\u0BCD")
+  if (lang.split("+").includes("kan")) t = t.replace(/([\u0C80-\u0CE5])\u0CE6/g, "$1\u0C82")
+  return t
+}
+
+export default function FreeOcr({ defaultLang = "eng" }: { defaultLang?: string }) {
   const inputRef = useRef<HTMLInputElement>(null)
   const [file, setFile] = useState<File | null>(null)
   const [previewUrl, setPreviewUrl] = useState<string | null>(null)
-  const [lang, setLang] = useState("eng")
+  const [lang, setLang] = useState(defaultLang)
   const [busy, setBusy] = useState(false)
   const [status, setStatus] = useState("")
   const [progress, setProgress] = useState(0)
@@ -139,7 +195,8 @@ export default function FreeOcr() {
           // "print" intent avoids requestAnimationFrame, so it keeps working if the user switches tabs
           await page.render({ canvasContext: canvas.getContext("2d"), viewport, intent: "print" }).promise
           const res = await worker.recognize(canvas)
-          parts.push(pageTotal > 1 ? `Page ${i}\n\n${res.data.text.trim()}` : res.data.text.trim())
+          const pageText = cleanOutput(res.data.text.trim(), lang)
+          parts.push(pageTotal > 1 ? `Page ${i}\n\n${pageText}` : pageText)
           confidences.push(res.data.confidence)
         }
         setText(parts.join("\n\n\n"))
@@ -149,7 +206,7 @@ export default function FreeOcr() {
       } else {
         setStatus("Reading the image")
         const res = await worker.recognize(file)
-        setText(res.data.text.trim())
+        setText(cleanOutput(res.data.text.trim(), lang))
         confidences.push(res.data.confidence)
       }
       setConfidence(Math.round(confidences.reduce((a, b) => a + b, 0) / confidences.length))
@@ -186,6 +243,28 @@ export default function FreeOcr() {
     a.download = (file?.name.replace(/\.[^.]+$/, "") || "ocr-text") + ".txt"
     a.click()
     URL.revokeObjectURL(url)
+  }
+
+  async function downloadDocx() {
+    try {
+      await loadScript(JSZIP_SRC)
+      const JSZip = (window as any).JSZip
+      const zip = new JSZip()
+      const parts = docxParts(text, RTL.includes(lang.split("+")[0]))
+      for (const [name, body] of Object.entries(parts)) zip.file(name, body)
+      const blob = await zip.generateAsync({
+        type: "blob",
+        mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      })
+      const url = URL.createObjectURL(blob)
+      const a = document.createElement("a")
+      a.href = url
+      a.download = (file?.name.replace(/\.[^.]+$/, "") || "ocr-text") + ".docx"
+      a.click()
+      URL.revokeObjectURL(url)
+    } catch (e) {
+      setError("The Word file could not be created. Copy the text or download it as .txt instead.")
+    }
   }
 
   const words = text.trim() ? text.trim().split(/\s+/).length : 0
@@ -245,7 +324,7 @@ export default function FreeOcr() {
                 disabled={busy}
                 className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-900"
               >
-                {LANGUAGES.map((l) => (
+                {LANGUAGE_OPTIONS.map((l) => (
                   <option key={l.code} value={l.code}>
                     {l.label}
                   </option>
@@ -296,6 +375,7 @@ export default function FreeOcr() {
                 value={text}
                 onChange={(e) => setText(e.target.value)}
                 rows={12}
+                dir={RTL.includes(lang.split("+")[0]) ? "rtl" : "ltr"}
                 className="mt-1 w-full rounded-lg border border-slate-300 p-3 font-mono text-sm text-slate-900"
               />
               <div className="mt-3 flex flex-wrap gap-3">
@@ -312,6 +392,13 @@ export default function FreeOcr() {
                   className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
                 >
                   Download as .txt
+                </button>
+                <button
+                  type="button"
+                  onClick={downloadDocx}
+                  className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
+                >
+                  Download as Word (.docx)
                 </button>
               </div>
             </div>
