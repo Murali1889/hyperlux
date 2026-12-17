@@ -1,0 +1,365 @@
+{
+  "id": "l7-credit-card-2",
+  "layout": "L7",
+  "layoutName": "Credit card, no balance column",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2025-12-09",
+    "end": "2026-01-08"
+  },
+  "pages": 2,
+  "paper": "Letter",
+  "fontRequested": "Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Arial",
+      "glyphs": 1903
+    }
+  ],
+  "notes": "payments and refunds shown with a CR suffix; statement period crosses a year end",
+  "order": "oldest-first",
+  "openingBalance": 1378.59,
+  "closingBalance": 3595.75,
+  "balanceKind": "amount owed on the card (previous balance and new balance)",
+  "transactionCount": 48,
+  "transactions": [
+    {
+      "date": "2025-12-09",
+      "description": "DOORDASH*THAI BASIL SAN FRANCISCO CA",
+      "debit": 49.83,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-09",
+      "description": "UBER *TRIP HELP.UBER.COM CA",
+      "debit": 41.76,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-09",
+      "description": "TARGET T-1842 AUSTIN TX",
+      "debit": 152.39,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-10",
+      "description": "HOME DEPOT #6538 AUSTIN TX",
+      "debit": 19.87,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-10",
+      "description": "APPLE.COM/BILL CUPERTINO CA",
+      "debit": 7.01,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-12",
+      "description": "CHIPOTLE 1971 AUSTIN TX",
+      "debit": 13.11,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-13",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "debit": 390.88,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-13",
+      "description": "NETFLIX.COM LOS GATOS CA",
+      "debit": 15.49,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-14",
+      "description": "APPLE.COM/BILL CUPERTINO CA",
+      "debit": 6.27,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-14",
+      "description": "LAKESIDE HOTEL DENVER CO",
+      "debit": 146.86,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-15",
+      "description": "SHELL OIL 57442389 ROUND ROCK TX",
+      "debit": 36.78,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-15",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "debit": 333.11,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-15",
+      "description": "DOORDASH*THAI BASIL SAN FRANCISCO CA",
+      "debit": 27.64,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-15",
+      "description": "SHELL OIL 57442389 ROUND ROCK TX",
+      "debit": 43.59,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-16",
+      "description": "SHELL OIL 57442389 ROUND ROCK TX",
+      "debit": 64.98,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-16",
+      "description": "CHIPOTLE 1971 AUSTIN TX",
+      "debit": 28.91,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-16",
+      "description": "CHIPOTLE 1971 AUSTIN TX",
+      "debit": 26.75,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-17",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "debit": 362.31,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-18",
+      "description": "TARGET T-1842 AUSTIN TX",
+      "debit": 36.48,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-19",
+      "description": "CHIPOTLE 1971 AUSTIN TX",
+      "debit": 30.07,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-20",
+      "description": "NETFLIX.COM LOS GATOS CA",
+      "debit": 15.49,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-20",
+      "description": "ONLINE PAYMENT THANK YOU",
+      "debit": null,
+      "credit": 1378.59,
+      "balance": null
+    },
+    {
+      "date": "2025-12-20",
+      "description": "RETURN CHIPOTLE 1971 AUSTIN TX",
+      "debit": null,
+      "credit": 13.38,
+      "balance": null
+    },
+    {
+      "date": "2025-12-20",
+      "description": "TARGET T-1842 AUSTIN TX",
+      "debit": 38.07,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-21",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "debit": 415.36,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-21",
+      "description": "NETFLIX.COM LOS GATOS CA",
+      "debit": 15.49,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-22",
+      "description": "TARGET T-1842 AUSTIN TX",
+      "debit": 36.45,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-24",
+      "description": "LIBRERIA CENTRAL MADRID ESP",
+      "debit": 30.67,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-24",
+      "description": "FOREIGN TRANSACTION FEE",
+      "debit": 0.92,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-24",
+      "description": "WHOLE FOODS MARKET #10234 AUSTIN TX",
+      "debit": 187.36,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-24",
+      "description": "SPOTIFY USA NEW YORK NY",
+      "debit": 11.99,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-25",
+      "description": "CHIPOTLE 1971 AUSTIN TX",
+      "debit": 23.22,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-27",
+      "description": "UBER *TRIP HELP.UBER.COM CA",
+      "debit": 44.31,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-27",
+      "description": "NETFLIX.COM LOS GATOS CA",
+      "debit": 15.49,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-27",
+      "description": "NETFLIX.COM LOS GATOS CA",
+      "debit": 15.49,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-29",
+      "description": "TRATTORIA ROMA ROME ITA",
+      "debit": 50.56,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-29",
+      "description": "FOREIGN TRANSACTION FEE",
+      "debit": 1.52,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-30",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "debit": 333.74,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-30",
+      "description": "STARBUCKS STORE 08812 AUSTIN TX",
+      "debit": 9.29,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2025-12-31",
+      "description": "APPLE.COM/BILL CUPERTINO CA",
+      "debit": 8.59,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-01",
+      "description": "HOME DEPOT #6538 AUSTIN TX",
+      "debit": 14.07,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-03",
+      "description": "RETURN LAKESIDE HOTEL DENVER CO",
+      "debit": null,
+      "credit": 193.59,
+      "balance": null
+    },
+    {
+      "date": "2026-01-03",
+      "description": "WHOLE FOODS MARKET #10234 AUSTIN TX",
+      "debit": 66.96,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "UBER *TRIP HELP.UBER.COM CA",
+      "debit": 50.66,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-07",
+      "description": "DOORDASH*THAI BASIL SAN FRANCISCO CA",
+      "debit": 51.96,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "NETFLIX.COM LOS GATOS CA",
+      "debit": 15.49,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "DOORDASH*THAI BASIL SAN FRANCISCO CA",
+      "debit": 27.69,
+      "credit": null,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "DELTA AIR LINES ATLANTA GA",
+      "debit": 487.79,
+      "credit": null,
+      "balance": null
+    }
+  ]
+}

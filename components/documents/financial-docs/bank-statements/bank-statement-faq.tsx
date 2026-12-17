@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 
 export default function BankStatementFAQ() {
@@ -16,6 +17,19 @@ export default function BankStatementFAQ() {
       question: "Can you process passbook scans and physical statements?",
       answer:
         "Yes. It reads both digital PDF statements and scanned paper ones. For passbook scans, we apply additional image preprocessing techniques to handle handwritten entries, stamps, and varying scan qualities. Digital statements exported from online banking give the best results. Scanned passbooks depend heavily on scan quality, and rows the engine is unsure about are flagged for a reviewer instead of guessed.",
+    },
+    {
+      question: "Is there a free way to convert one bank statement PDF to Excel?",
+      answer: (
+        <>
+          Yes, for a digital statement downloaded from online banking. Our free{" "}
+          <Link href="/tools/bank-statement-converter" className="text-indigo-700 underline">
+            bank statement converter
+          </Link>{" "}
+          turns it into Excel or CSV in your browser without uploading it, and checks every row against the running
+          balance. It does not read scans. The API is for scanned statements, many formats and volume.
+        </>
+      ),
     },
   ]
 

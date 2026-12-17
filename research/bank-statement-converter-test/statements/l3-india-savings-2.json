@@ -1,0 +1,491 @@
+{
+  "id": "l3-india-savings-2",
+  "layout": "L3",
+  "layoutName": "India savings",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2025-10-01",
+    "end": "2025-12-31"
+  },
+  "pages": 3,
+  "paper": "A4",
+  "fontRequested": "'Times New Roman', Times, serif",
+  "fontsUsed": [
+    {
+      "family": "Times New Roman",
+      "glyphs": 7108
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 125587.88,
+  "closingBalance": 127931.17,
+  "balanceKind": "account balance",
+  "transactionCount": 66,
+  "transactions": [
+    {
+      "date": "2025-10-01",
+      "description": "POS 4512XXXXXXXX1234 BOOKMYSHOW BENGALURU",
+      "debit": 441.95,
+      "credit": null,
+      "balance": 125145.93
+    },
+    {
+      "date": "2025-10-05",
+      "description": "IMPS/P2A/100539127134/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 97145.93
+    },
+    {
+      "date": "2025-10-06",
+      "description": "UPI/DR/162235422906/APOLLO PHARMACY/EXSB/ apollophar81@smplpay/Pay to merchant",
+      "debit": 1634.14,
+      "credit": null,
+      "balance": 95511.79
+    },
+    {
+      "date": "2025-10-07",
+      "description": "POS 4512XXXXXXXX1234 IRCTC BENGALURU",
+      "debit": 5857.03,
+      "credit": null,
+      "balance": 89654.76
+    },
+    {
+      "date": "2025-10-12",
+      "description": "UPI/DR/937206279046/ZOMATO/ EXSB/zomato89@exmpl/UPI",
+      "debit": 834.91,
+      "credit": null,
+      "balance": 88819.85
+    },
+    {
+      "date": "2025-10-13",
+      "description": "UPI/DR/211638836741/TATA POWER/DEMO/tatapower61@exmpl/ Pay to merchant",
+      "debit": 2340.13,
+      "credit": null,
+      "balance": 86479.72
+    },
+    {
+      "date": "2025-10-15",
+      "description": "POS 4512XXXXXXXX1234 BOOKMYSHOW BENGALURU",
+      "debit": 588.58,
+      "credit": null,
+      "balance": 85891.14
+    },
+    {
+      "date": "2025-10-19",
+      "description": "IMPS/P2A/887824988963/VIKRAM SINGH/EXSB/XXXXXXX9255/rent share",
+      "debit": 9708.9,
+      "credit": null,
+      "balance": 76182.24
+    },
+    {
+      "date": "2025-10-20",
+      "description": "SMS CHARGES FOR QTR",
+      "debit": 590,
+      "credit": null,
+      "balance": 75592.24
+    },
+    {
+      "date": "2025-10-22",
+      "description": "UPI/DR/306412910204/RAHUL SHARMA/EXSB/ rahulsharm63@demoupi/UPI",
+      "debit": 1904,
+      "credit": null,
+      "balance": 73688.24
+    },
+    {
+      "date": "2025-10-24",
+      "description": "UPI/DR/475605104496/IRCTC/ SMPL/irctc14@demoupi/Pay to merchant",
+      "debit": 1726.63,
+      "credit": null,
+      "balance": 71961.61
+    },
+    {
+      "date": "2025-10-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N180989104944",
+      "debit": null,
+      "credit": 89242.1,
+      "balance": 161203.71
+    },
+    {
+      "date": "2025-10-28",
+      "description": "UPI/DR/408321048466/OLA CABS/ DEMO/olacabs20@demoupi/Pay to merchant",
+      "debit": 1499.71,
+      "credit": null,
+      "balance": 159704
+    },
+    {
+      "date": "2025-10-29",
+      "description": "UPI/DR/104194815416/RAPIDO/ EXSB/rapido61@smplpay/Payment from Phone",
+      "debit": 962.92,
+      "credit": null,
+      "balance": 158741.08
+    },
+    {
+      "date": "2025-11-01",
+      "description": "UPI/DR/957413277123/BIGBASKET/ SMPL/bigbasket50@demoupi/ Payment from Phone",
+      "debit": 925.31,
+      "credit": null,
+      "balance": 157815.77
+    },
+    {
+      "date": "2025-11-04",
+      "description": "UPI/DR/443907771526/IRCTC/ SMPL/irctc50@smplpay/UPI",
+      "debit": 755.09,
+      "credit": null,
+      "balance": 157060.68
+    },
+    {
+      "date": "2025-11-05",
+      "description": "IMPS/P2A/545380384932/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 129060.68
+    },
+    {
+      "date": "2025-11-06",
+      "description": "UPI/DR/123495998046/RAHUL SHARMA/SMPL/ rahulsharm17@smplpay/tickets",
+      "debit": 4981.98,
+      "credit": null,
+      "balance": 124078.7
+    },
+    {
+      "date": "2025-11-06",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-2436220518",
+      "debit": 2000,
+      "credit": null,
+      "balance": 122078.7
+    },
+    {
+      "date": "2025-11-09",
+      "description": "IMPS/P2A/580294919137/MEERA IYER/EXSB/XXXXXXX1376/tickets",
+      "debit": 18366.37,
+      "credit": null,
+      "balance": 103712.33
+    },
+    {
+      "date": "2025-11-09",
+      "description": "UPI/DR/928902870842/PRIYA NAIR/DEMO/priyanair30@demoupi/ rent share",
+      "debit": 1664.4,
+      "credit": null,
+      "balance": 102047.93
+    },
+    {
+      "date": "2025-11-09",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 909844",
+      "debit": 6500,
+      "credit": null,
+      "balance": 95547.93
+    },
+    {
+      "date": "2025-11-10",
+      "description": "UPI/DR/662912546076/ BOOKMYSHOW/DEMO/ bookmyshow45@exmpl/Pay to merchant",
+      "debit": 195.46,
+      "credit": null,
+      "balance": 95352.47
+    },
+    {
+      "date": "2025-11-10",
+      "description": "NEFT DR-DEMO0001234-MEERA IYER-NETBANK-N321204721432- LOAN EMI",
+      "debit": 29550.81,
+      "credit": null,
+      "balance": 65801.66
+    },
+    {
+      "date": "2025-11-11",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 505732",
+      "debit": 1000,
+      "credit": null,
+      "balance": 64801.66
+    },
+    {
+      "date": "2025-11-11",
+      "description": "IMPS/P2A/849630733405/ANIL KUMAR/DEMO/XXXXXXX1709/tickets",
+      "debit": null,
+      "credit": 24495.57,
+      "balance": 89297.23
+    },
+    {
+      "date": "2025-11-12",
+      "description": "NEFT DR-DEMO0001234-RAHUL SHARMA-NETBANK-N289217959131- FEES",
+      "debit": 49409.71,
+      "credit": null,
+      "balance": 39887.52
+    },
+    {
+      "date": "2025-11-13",
+      "description": "UPI/CR/857048364340/ANIL KUMAR/DEMO/ anilkumar23@smplpay/dinner",
+      "debit": null,
+      "credit": 8703.62,
+      "balance": 48591.14
+    },
+    {
+      "date": "2025-11-14",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 837593",
+      "debit": 2500,
+      "credit": null,
+      "balance": 46091.14
+    },
+    {
+      "date": "2025-11-14",
+      "description": "NEFT DR-SMPL0000123-VIKRAM SINGH-NETBANK-N493897404880- FEES",
+      "debit": 26324.15,
+      "credit": null,
+      "balance": 19766.99
+    },
+    {
+      "date": "2025-11-18",
+      "description": "UPI/DR/762387067581/RAHUL SHARMA/SMPL/ rahulsharm16@exmpl/rent share",
+      "debit": 4348.87,
+      "credit": null,
+      "balance": 15418.12
+    },
+    {
+      "date": "2025-11-18",
+      "description": "UPI/DR/528428243173/AIRTEL PREPAID/SMPL/ airtelprep18@exmpl/Payment from Phone",
+      "debit": 1641.73,
+      "credit": null,
+      "balance": 13776.39
+    },
+    {
+      "date": "2025-11-22",
+      "description": "UPI/DR/419402335274/ BOOKMYSHOW/EXSB/ bookmyshow79@demoupi/UPI",
+      "debit": 153.22,
+      "credit": null,
+      "balance": 13623.17
+    },
+    {
+      "date": "2025-11-23",
+      "description": "UPI/CR/169481944577/APOLLO PHARMACY/SMPL/ apollophar59@demoupi/REFUND",
+      "debit": null,
+      "credit": 90.13,
+      "balance": 13713.3
+    },
+    {
+      "date": "2025-11-23",
+      "description": "NEFT DR-DEMO0001234-SNEHA REDDY-NETBANK-N748194785477- RENT",
+      "debit": 2325.66,
+      "credit": null,
+      "balance": 11387.64
+    },
+    {
+      "date": "2025-11-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N360510171802",
+      "debit": null,
+      "credit": 127066.79,
+      "balance": 138454.43
+    },
+    {
+      "date": "2025-11-28",
+      "description": "UPI/CR/162846125387/RAHUL SHARMA/EXSB/ rahulsharm48@exmpl/rent share",
+      "debit": null,
+      "credit": 10167.31,
+      "balance": 148621.74
+    },
+    {
+      "date": "2025-11-29",
+      "description": "IMPS/P2A/485333273196/MEERA IYER/DEMO/XXXXXXX5928/rent share",
+      "debit": 15360.86,
+      "credit": null,
+      "balance": 133260.88
+    },
+    {
+      "date": "2025-11-30",
+      "description": "UPI/DR/976196530345/OLA CABS/ EXSB/olacabs34@smplpay/Payment from Phone",
+      "debit": 400.48,
+      "credit": null,
+      "balance": 132860.4
+    },
+    {
+      "date": "2025-11-30",
+      "description": "POS 4512XXXXXXXX1234 BOOKMYSHOW BENGALURU",
+      "debit": 3506.67,
+      "credit": null,
+      "balance": 129353.73
+    },
+    {
+      "date": "2025-12-01",
+      "description": "UPI/DR/595433898976/AIRTEL PREPAID/EXSB/ airtelprep21@exmpl/Pay to merchant",
+      "debit": 1886.08,
+      "credit": null,
+      "balance": 127467.65
+    },
+    {
+      "date": "2025-12-02",
+      "description": "IMPS/P2A/442882850509/ANIL KUMAR/DEMO/XXXXXXX6147/ groceries",
+      "debit": 14895.53,
+      "credit": null,
+      "balance": 112572.12
+    },
+    {
+      "date": "2025-12-04",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 336939",
+      "debit": 5000,
+      "credit": null,
+      "balance": 107572.12
+    },
+    {
+      "date": "2025-12-05",
+      "description": "IMPS/P2A/126396895835/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 79572.12
+    },
+    {
+      "date": "2025-12-08",
+      "description": "UPI/CR/310149735726/VIKRAM SINGH/SMPL/ vikramsing77@smplpay/rent share",
+      "debit": null,
+      "credit": 6848.04,
+      "balance": 86420.16
+    },
+    {
+      "date": "2025-12-08",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-8567488534",
+      "debit": 10000,
+      "credit": null,
+      "balance": 76420.16
+    },
+    {
+      "date": "2025-12-11",
+      "description": "NEFT DR-DEMO0001234-MEERA IYER-NETBANK-N791477949912- FEES",
+      "debit": 35459.96,
+      "credit": null,
+      "balance": 40960.2
+    },
+    {
+      "date": "2025-12-12",
+      "description": "UPI/CR/634574096400/RAHUL SHARMA/EXSB/ rahulsharm99@exmpl/tickets",
+      "debit": null,
+      "credit": 10373.21,
+      "balance": 51333.41
+    },
+    {
+      "date": "2025-12-14",
+      "description": "IMPS/P2A/180323701927/MEERA IYER/EXSB/XXXXXXX8418/ groceries",
+      "debit": 5198.34,
+      "credit": null,
+      "balance": 46135.07
+    },
+    {
+      "date": "2025-12-16",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-1601482261",
+      "debit": 5000,
+      "credit": null,
+      "balance": 41135.07
+    },
+    {
+      "date": "2025-12-16",
+      "description": "UPI/DR/566936109044/ANIL KUMAR/SMPL/ anilkumar49@smplpay/UPI",
+      "debit": 6689.31,
+      "credit": null,
+      "balance": 34445.76
+    },
+    {
+      "date": "2025-12-18",
+      "description": "UPI/CR/433250000945/SNEHA REDDY/SMPL/ snehareddy83@smplpay/rent share",
+      "debit": null,
+      "credit": 10164.71,
+      "balance": 44610.47
+    },
+    {
+      "date": "2025-12-20",
+      "description": "IMPS/P2A/650655281180/ANIL KUMAR/DEMO/XXXXXXX7559/ groceries",
+      "debit": 5960.29,
+      "credit": null,
+      "balance": 38650.18
+    },
+    {
+      "date": "2025-12-24",
+      "description": "UPI/DR/866431334792/ BOOKMYSHOW/EXSB/ bookmyshow33@demoupi/Payment from Phone",
+      "debit": 463.94,
+      "credit": null,
+      "balance": 38186.24
+    },
+    {
+      "date": "2025-12-24",
+      "description": "UPI/DR/913504210439/OLA CABS/ DEMO/olacabs29@smplpay/UPI",
+      "debit": 2261.77,
+      "credit": null,
+      "balance": 35924.47
+    },
+    {
+      "date": "2025-12-25",
+      "description": "UPI/CR/143083487534/RAHUL SHARMA/EXSB/ rahulsharm20@demoupi/dinner",
+      "debit": null,
+      "credit": 12730.84,
+      "balance": 48655.31
+    },
+    {
+      "date": "2025-12-25",
+      "description": "POS 4512XXXXXXXX1234 TATA POWER BENGALURU",
+      "debit": 2497.23,
+      "credit": null,
+      "balance": 46158.08
+    },
+    {
+      "date": "2025-12-27",
+      "description": "UPI/DR/490882042726/DMART/ EXSB/dmart70@smplpay/Payment from Phone",
+      "debit": 2559.96,
+      "credit": null,
+      "balance": 43598.12
+    },
+    {
+      "date": "2025-12-27",
+      "description": "POS 4512XXXXXXXX1234 AIRTEL PREPAID BENGALURU",
+      "debit": 3642.52,
+      "credit": null,
+      "balance": 39955.6
+    },
+    {
+      "date": "2025-12-27",
+      "description": "UPI/DR/360422487707/TATA POWER/EXSB/ tatapower23@demoupi/UPI",
+      "debit": 2191.26,
+      "credit": null,
+      "balance": 37764.34
+    },
+    {
+      "date": "2025-12-28",
+      "description": "NEFT DR-EXSB0004567-ANIL KUMAR-NETBANK-N184588495312- RENT",
+      "debit": 15288.04,
+      "credit": null,
+      "balance": 22476.3
+    },
+    {
+      "date": "2025-12-28",
+      "description": "UPI/DR/365149625003/APOLLO PHARMACY/SMPL/ apollophar62@smplpay/Pay to merchant",
+      "debit": 2140.92,
+      "credit": null,
+      "balance": 20335.38
+    },
+    {
+      "date": "2025-12-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N348606766304",
+      "debit": null,
+      "credit": 109116.47,
+      "balance": 129451.85
+    },
+    {
+      "date": "2025-12-29",
+      "description": "UPI/DR/914070184443/IRCTC/ SMPL/irctc31@demoupi/UPI",
+      "debit": 378.2,
+      "credit": null,
+      "balance": 129073.65
+    },
+    {
+      "date": "2025-12-30",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 363372",
+      "debit": 2500,
+      "credit": null,
+      "balance": 126573.65
+    },
+    {
+      "date": "2025-12-31",
+      "description": "SAVINGS INTEREST CREDIT",
+      "debit": null,
+      "credit": 1357.52,
+      "balance": 127931.17
+    }
+  ]
+}

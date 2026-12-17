@@ -1,0 +1,155 @@
+{
+  "id": "l3-india-savings-1",
+  "layout": "L3",
+  "layoutName": "India savings",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "pages": 1,
+  "paper": "A4",
+  "fontRequested": "'Times New Roman', Times, serif",
+  "fontsUsed": [
+    {
+      "family": "Times New Roman",
+      "glyphs": 1968
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 152407.68,
+  "closingBalance": 181879.34,
+  "balanceKind": "account balance",
+  "transactionCount": 18,
+  "transactions": [
+    {
+      "date": "2026-01-04",
+      "description": "UPI/DR/699794872628/FLIPKART/ SMPL/flipkart66@demoupi/Pay to merchant",
+      "debit": 1214.71,
+      "credit": null,
+      "balance": 151192.97
+    },
+    {
+      "date": "2026-01-05",
+      "description": "IMPS/P2A/290761411672/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 123192.97
+    },
+    {
+      "date": "2026-01-06",
+      "description": "UPI/DR/894207494391/OLA CABS/ EXSB/olacabs89@demoupi/UPI",
+      "debit": 1457.83,
+      "credit": null,
+      "balance": 121735.14
+    },
+    {
+      "date": "2026-01-06",
+      "description": "IMPS/P2A/699338926241/PRIYA NAIR/EXSB/XXXXXXX7094/tickets",
+      "debit": 9542.22,
+      "credit": null,
+      "balance": 112192.92
+    },
+    {
+      "date": "2026-01-06",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 139846",
+      "debit": 2000,
+      "credit": null,
+      "balance": 110192.92
+    },
+    {
+      "date": "2026-01-07",
+      "description": "NEFT DR-DEMO0001234-SNEHA REDDY-NETBANK-N668236384557- LOAN EMI",
+      "debit": 23126.77,
+      "credit": null,
+      "balance": 87066.15
+    },
+    {
+      "date": "2026-01-11",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-8502999124",
+      "debit": 5000,
+      "credit": null,
+      "balance": 82066.15
+    },
+    {
+      "date": "2026-01-12",
+      "description": "NEFT DR-SMPL0000123-VIKRAM SINGH-NETBANK-N493469673287- RENT",
+      "debit": 31850.06,
+      "credit": null,
+      "balance": 50216.09
+    },
+    {
+      "date": "2026-01-15",
+      "description": "UPI/DR/336964249575/SNEHA REDDY/EXSB/ snehareddy89@demoupi/dinner",
+      "debit": 514.62,
+      "credit": null,
+      "balance": 49701.47
+    },
+    {
+      "date": "2026-01-19",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-4145106877",
+      "debit": 2000,
+      "credit": null,
+      "balance": 47701.47
+    },
+    {
+      "date": "2026-01-20",
+      "description": "UPI/CR/359870091212/PRIYA NAIR/DEMO/priyanair36@demoupi/ UPI",
+      "debit": null,
+      "credit": 13693.84,
+      "balance": 61395.31
+    },
+    {
+      "date": "2026-01-20",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-1425313972",
+      "debit": 10000,
+      "credit": null,
+      "balance": 51395.31
+    },
+    {
+      "date": "2026-01-22",
+      "description": "UPI/DR/851611754400/VIKRAM SINGH/SMPL/ vikramsing93@demoupi/tickets",
+      "debit": 1260.64,
+      "credit": null,
+      "balance": 50134.67
+    },
+    {
+      "date": "2026-01-26",
+      "description": "UPI/DR/725362463305/MEERA IYER/DEMO/meeraiyer40@demoupi/ tickets",
+      "debit": 2846.37,
+      "credit": null,
+      "balance": 47288.3
+    },
+    {
+      "date": "2026-01-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N844320514772",
+      "debit": null,
+      "credit": 134106.5,
+      "balance": 181394.8
+    },
+    {
+      "date": "2026-01-29",
+      "description": "UPI/DR/883251527936/PRIYA NAIR/EXSB/priyanair76@demoupi/ rent share",
+      "debit": 2635.58,
+      "credit": null,
+      "balance": 178759.22
+    },
+    {
+      "date": "2026-01-30",
+      "description": "UPI/CR/591889835123/FLIPKART/ DEMO/flipkart90@demoupi/REFUND",
+      "debit": null,
+      "credit": 2144.36,
+      "balance": 180903.58
+    },
+    {
+      "date": "2026-01-31",
+      "description": "SAVINGS INTEREST CREDIT",
+      "debit": null,
+      "credit": 975.76,
+      "balance": 181879.34
+    }
+  ]
+}

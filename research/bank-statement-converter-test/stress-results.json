@@ -1,0 +1,36 @@
+{
+  "runAt": "2026-12-17T10:55:19.512Z",
+  "seed": 7,
+  "variants": {
+    "noSpaceItems": {
+      "statements": 21,
+      "trueRows": 1570,
+      "parsedRows": 1570,
+      "right": 1570
+    },
+    "jitter": {
+      "statements": 21,
+      "trueRows": 1570,
+      "parsedRows": 1570,
+      "right": 1570
+    },
+    "headerPage1Only": {
+      "statements": 21,
+      "trueRows": 1570,
+      "parsedRows": 1570,
+      "right": 1570
+    },
+    "shuffled": {
+      "statements": 21,
+      "trueRows": 1570,
+      "parsedRows": 1570,
+      "right": 1570
+    },
+    "datedBroughtFwd": {
+      "statements": 3,
+      "trueRows": 236,
+      "parsedRows": 236,
+      "right": 236
+    }
+  }
+}

@@ -1,0 +1,925 @@
+{
+  "id": "l3-india-savings-3",
+  "layout": "L3",
+  "layoutName": "India savings",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-06-30"
+  },
+  "pages": 6,
+  "paper": "A4",
+  "fontRequested": "'Times New Roman', Times, serif",
+  "fontsUsed": [
+    {
+      "family": "Times New Roman",
+      "glyphs": 13857
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 140798.06,
+  "closingBalance": 273506.61,
+  "balanceKind": "account balance",
+  "transactionCount": 128,
+  "transactions": [
+    {
+      "date": "2026-01-05",
+      "description": "IMPS/P2A/193256055404/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 112798.06
+    },
+    {
+      "date": "2026-01-06",
+      "description": "UPI/DR/186451814809/AIRTEL PREPAID/SMPL/ airtelprep93@exmpl/UPI",
+      "debit": 1561.81,
+      "credit": null,
+      "balance": 111236.25
+    },
+    {
+      "date": "2026-01-06",
+      "description": "UPI/DR/594848125937/MEERA IYER/SMPL/meeraiyer54@exmpl/ tickets",
+      "debit": 2496.74,
+      "credit": null,
+      "balance": 108739.51
+    },
+    {
+      "date": "2026-01-07",
+      "description": "UPI/DR/609026488846/ BOOKMYSHOW/SMPL/ bookmyshow83@exmpl/Pay to merchant",
+      "debit": 2102.5,
+      "credit": null,
+      "balance": 106637.01
+    },
+    {
+      "date": "2026-01-10",
+      "description": "IMPS/P2A/680093408501/VIKRAM SINGH/EXSB/XXXXXXX6697/dinner",
+      "debit": null,
+      "credit": 16671.76,
+      "balance": 123308.77
+    },
+    {
+      "date": "2026-01-10",
+      "description": "DEBIT CARD ANNUAL FEE",
+      "debit": 17.7,
+      "credit": null,
+      "balance": 123291.07
+    },
+    {
+      "date": "2026-01-10",
+      "description": "UPI/DR/356729008245/RAHUL SHARMA/EXSB/ rahulsharm41@smplpay/UPI",
+      "debit": 1542.56,
+      "credit": null,
+      "balance": 121748.51
+    },
+    {
+      "date": "2026-01-13",
+      "description": "UPI/CR/325161138243/AMAZON PAY/DEMO/amazonpay37@smplpay/ REFUND",
+      "debit": null,
+      "credit": 824.62,
+      "balance": 122573.13
+    },
+    {
+      "date": "2026-01-17",
+      "description": "UPI/DR/202927414534/ZOMATO/ DEMO/zomato70@exmpl/Payment from Phone",
+      "debit": 1245.84,
+      "credit": null,
+      "balance": 121327.29
+    },
+    {
+      "date": "2026-01-19",
+      "description": "UPI/CR/721957033152/TATA POWER/EXSB/tatapower36@exmpl/ REFUND",
+      "debit": null,
+      "credit": 1873.91,
+      "balance": 123201.2
+    },
+    {
+      "date": "2026-01-22",
+      "description": "UPI/CR/591278744717/IRCTC/ DEMO/irctc37@demoupi/REFUND",
+      "debit": null,
+      "credit": 1324.13,
+      "balance": 124525.33
+    },
+    {
+      "date": "2026-01-26",
+      "description": "UPI/DR/645112977127/PRIYA NAIR/DEMO/priyanair77@exmpl/ UPI",
+      "debit": 1295.23,
+      "credit": null,
+      "balance": 123230.1
+    },
+    {
+      "date": "2026-01-26",
+      "description": "SMS CHARGES FOR QTR",
+      "debit": 17.7,
+      "credit": null,
+      "balance": 123212.4
+    },
+    {
+      "date": "2026-01-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N973536262222",
+      "debit": null,
+      "credit": 95399.34,
+      "balance": 218611.74
+    },
+    {
+      "date": "2026-01-29",
+      "description": "POS 4512XXXXXXXX1234 BOOKMYSHOW BENGALURU",
+      "debit": 5309.85,
+      "credit": null,
+      "balance": 213301.89
+    },
+    {
+      "date": "2026-01-29",
+      "description": "NEFT DR-DEMO0001234-VIKRAM SINGH-NETBANK-N482250147091- LOAN EMI",
+      "debit": 17636.93,
+      "credit": null,
+      "balance": 195664.96
+    },
+    {
+      "date": "2026-01-29",
+      "description": "UPI/DR/108082631792/APOLLO PHARMACY/SMPL/ apollophar92@demoupi/Pay to merchant",
+      "debit": 184.21,
+      "credit": null,
+      "balance": 195480.75
+    },
+    {
+      "date": "2026-01-31",
+      "description": "NEFT DR-DEMO0001234-VIKRAM SINGH-NETBANK-N659464920315- TRANSFER",
+      "debit": 45972.84,
+      "credit": null,
+      "balance": 149507.91
+    },
+    {
+      "date": "2026-01-31",
+      "description": "UPI/DR/830959399616/VIKRAM SINGH/SMPL/ vikramsing11@smplpay/tickets",
+      "debit": 6621.24,
+      "credit": null,
+      "balance": 142886.67
+    },
+    {
+      "date": "2026-02-02",
+      "description": "UPI/DR/249806996966/OLA CABS/ EXSB/olacabs47@smplpay/Pay to merchant",
+      "debit": 2068.67,
+      "credit": null,
+      "balance": 140818
+    },
+    {
+      "date": "2026-02-03",
+      "description": "UPI/DR/162870789528/RAPIDO/ SMPL/rapido85@smplpay/Payment from Phone",
+      "debit": 463.67,
+      "credit": null,
+      "balance": 140354.33
+    },
+    {
+      "date": "2026-02-03",
+      "description": "IMPS/P2A/256314344807/MEERA IYER/EXSB/XXXXXXX2273/rent share",
+      "debit": 17563.68,
+      "credit": null,
+      "balance": 122790.65
+    },
+    {
+      "date": "2026-02-04",
+      "description": "UPI/DR/819198973526/AMAZON PAY/SMPL/amazonpay25@exmpl/Pay to merchant",
+      "debit": 2635.51,
+      "credit": null,
+      "balance": 120155.14
+    },
+    {
+      "date": "2026-02-04",
+      "description": "UPI/DR/123325801652/ZOMATO/ DEMO/zomato28@demoupi/UPI",
+      "debit": 1357.36,
+      "credit": null,
+      "balance": 118797.78
+    },
+    {
+      "date": "2026-02-05",
+      "description": "IMPS/P2A/457686839787/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 90797.78
+    },
+    {
+      "date": "2026-02-06",
+      "description": "UPI/DR/538818434226/DMART/ EXSB/dmart43@smplpay/UPI",
+      "debit": 1717.19,
+      "credit": null,
+      "balance": 89080.59
+    },
+    {
+      "date": "2026-02-08",
+      "description": "POS 4512XXXXXXXX1234 DMART BENGALURU",
+      "debit": 1492.07,
+      "credit": null,
+      "balance": 87588.52
+    },
+    {
+      "date": "2026-02-10",
+      "description": "UPI/CR/350747421994/MEERA IYER/DEMO/meeraiyer85@smplpay/ dinner",
+      "debit": null,
+      "credit": 1489.52,
+      "balance": 89078.04
+    },
+    {
+      "date": "2026-02-14",
+      "description": "UPI/DR/846516660964/BIGBASKET/ SMPL/bigbasket16@demoupi/Pay to merchant",
+      "debit": 2344.96,
+      "credit": null,
+      "balance": 86733.08
+    },
+    {
+      "date": "2026-02-15",
+      "description": "POS 4512XXXXXXXX1234 AMAZON PAY BENGALURU",
+      "debit": 897.67,
+      "credit": null,
+      "balance": 85835.41
+    },
+    {
+      "date": "2026-02-18",
+      "description": "UPI/DR/499021931002/OLA CABS/ DEMO/olacabs43@demoupi/Pay to merchant",
+      "debit": 196.91,
+      "credit": null,
+      "balance": 85638.5
+    },
+    {
+      "date": "2026-02-20",
+      "description": "IMPS/P2A/817223825808/PRIYA NAIR/DEMO/XXXXXXX4349/ groceries",
+      "debit": 6575.86,
+      "credit": null,
+      "balance": 79062.64
+    },
+    {
+      "date": "2026-02-20",
+      "description": "NEFT DR-DEMO0001234-RAHUL SHARMA-NETBANK-N321925290349- LOAN EMI",
+      "debit": 49964.45,
+      "credit": null,
+      "balance": 29098.19
+    },
+    {
+      "date": "2026-02-21",
+      "description": "IMPS/P2A/295298482011/VIKRAM SINGH/DEMO/XXXXXXX2763/tickets",
+      "debit": 9407.75,
+      "credit": null,
+      "balance": 19690.44
+    },
+    {
+      "date": "2026-02-21",
+      "description": "UPI/DR/792148608265/ BOOKMYSHOW/SMPL/ bookmyshow14@exmpl/Pay to merchant",
+      "debit": 594.59,
+      "credit": null,
+      "balance": 19095.85
+    },
+    {
+      "date": "2026-02-22",
+      "description": "POS 4512XXXXXXXX1234 AMAZON PAY BENGALURU",
+      "debit": 4326.33,
+      "credit": null,
+      "balance": 14769.52
+    },
+    {
+      "date": "2026-02-26",
+      "description": "UPI/DR/854134436766/PRIYA NAIR/SMPL/priyanair14@exmpl/ tickets",
+      "debit": 3792.5,
+      "credit": null,
+      "balance": 10977.02
+    },
+    {
+      "date": "2026-02-26",
+      "description": "UPI/DR/136950501121/IRCTC/ EXSB/irctc61@demoupi/Pay to merchant",
+      "debit": 2092.32,
+      "credit": null,
+      "balance": 8884.7
+    },
+    {
+      "date": "2026-02-26",
+      "description": "UPI/CR/505526097287/VIKRAM SINGH/SMPL/ vikramsing81@demoupi/UPI",
+      "debit": null,
+      "credit": 2665.1,
+      "balance": 11549.8
+    },
+    {
+      "date": "2026-02-26",
+      "description": "IMPS/P2A/254272790314/JANE EXAMPLE/EXSB/XXXXXXX0098/SELF TRANSFER",
+      "debit": null,
+      "credit": 70000,
+      "balance": 81549.8
+    },
+    {
+      "date": "2026-02-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N432894371185",
+      "debit": null,
+      "credit": 104531.61,
+      "balance": 186081.41
+    },
+    {
+      "date": "2026-03-04",
+      "description": "UPI/CR/158516869953/PRIYA NAIR/EXSB/priyanair88@smplpay/ groceries",
+      "debit": null,
+      "credit": 9557.87,
+      "balance": 195639.28
+    },
+    {
+      "date": "2026-03-05",
+      "description": "IMPS/P2A/242061123936/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 167639.28
+    },
+    {
+      "date": "2026-03-06",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-3007744541",
+      "debit": 10000,
+      "credit": null,
+      "balance": 157639.28
+    },
+    {
+      "date": "2026-03-06",
+      "description": "UPI/CR/326512567449/PRIYA NAIR/DEMO/priyanair85@smplpay/ dinner",
+      "debit": null,
+      "credit": 13820.18,
+      "balance": 171459.46
+    },
+    {
+      "date": "2026-03-09",
+      "description": "UPI/DR/518949389479/FLIPKART/ SMPL/flipkart73@smplpay/Pay to merchant",
+      "debit": 2496.01,
+      "credit": null,
+      "balance": 168963.45
+    },
+    {
+      "date": "2026-03-09",
+      "description": "NEFT DR-EXSB0004567-ANIL KUMAR-NETBANK-N491297617419- FEES",
+      "debit": 12375.7,
+      "credit": null,
+      "balance": 156587.75
+    },
+    {
+      "date": "2026-03-10",
+      "description": "UPI/DR/146362288507/ BOOKMYSHOW/SMPL/ bookmyshow89@exmpl/UPI",
+      "debit": 2274.59,
+      "credit": null,
+      "balance": 154313.16
+    },
+    {
+      "date": "2026-03-12",
+      "description": "UPI/DR/176196258177/TATA POWER/SMPL/ tatapower59@demoupi/UPI",
+      "debit": 687.68,
+      "credit": null,
+      "balance": 153625.48
+    },
+    {
+      "date": "2026-03-13",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 139078",
+      "debit": 5000,
+      "credit": null,
+      "balance": 148625.48
+    },
+    {
+      "date": "2026-03-15",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 888531",
+      "debit": 8000,
+      "credit": null,
+      "balance": 140625.48
+    },
+    {
+      "date": "2026-03-15",
+      "description": "IMPS/P2A/694743659259/RAHUL SHARMA/SMPL/XXXXXXX2659/UPI",
+      "debit": 13009.36,
+      "credit": null,
+      "balance": 127616.12
+    },
+    {
+      "date": "2026-03-16",
+      "description": "IMPS/P2A/335632681805/VIKRAM SINGH/DEMO/XXXXXXX1625/tickets",
+      "debit": 4533.27,
+      "credit": null,
+      "balance": 123082.85
+    },
+    {
+      "date": "2026-03-16",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 829377",
+      "debit": 9500,
+      "credit": null,
+      "balance": 113582.85
+    },
+    {
+      "date": "2026-03-17",
+      "description": "UPI/DR/456314069930/MEERA IYER/DEMO/meeraiyer18@demoupi/ dinner",
+      "debit": 3432.59,
+      "credit": null,
+      "balance": 110150.26
+    },
+    {
+      "date": "2026-03-18",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 796138",
+      "debit": 8500,
+      "credit": null,
+      "balance": 101650.26
+    },
+    {
+      "date": "2026-03-19",
+      "description": "SMS CHARGES FOR QTR",
+      "debit": 17.7,
+      "credit": null,
+      "balance": 101632.56
+    },
+    {
+      "date": "2026-03-20",
+      "description": "IMPS/P2A/491293878689/VIKRAM SINGH/SMPL/XXXXXXX9850/tickets",
+      "debit": 1295.98,
+      "credit": null,
+      "balance": 100336.58
+    },
+    {
+      "date": "2026-03-21",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 381579",
+      "debit": 8500,
+      "credit": null,
+      "balance": 91836.58
+    },
+    {
+      "date": "2026-03-23",
+      "description": "UPI/DR/465670620520/IRCTC/ DEMO/irctc82@demoupi/Payment from Phone",
+      "debit": 1857.06,
+      "credit": null,
+      "balance": 89979.52
+    },
+    {
+      "date": "2026-03-23",
+      "description": "POS 4512XXXXXXXX1234 IRCTC BENGALURU",
+      "debit": 5772.77,
+      "credit": null,
+      "balance": 84206.75
+    },
+    {
+      "date": "2026-03-23",
+      "description": "UPI/DR/881637703265/ANIL KUMAR/EXSB/ anilkumar73@demoupi/dinner",
+      "debit": 2882.86,
+      "credit": null,
+      "balance": 81323.89
+    },
+    {
+      "date": "2026-03-24",
+      "description": "UPI/DR/408503780631/SNEHA REDDY/EXSB/ snehareddy11@smplpay/tickets",
+      "debit": 4880.47,
+      "credit": null,
+      "balance": 76443.42
+    },
+    {
+      "date": "2026-03-25",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 828954",
+      "debit": 1500,
+      "credit": null,
+      "balance": 74943.42
+    },
+    {
+      "date": "2026-03-27",
+      "description": "UPI/DR/815031317016/MEERA IYER/DEMO/meeraiyer62@demoupi/ UPI",
+      "debit": 1999.25,
+      "credit": null,
+      "balance": 72944.17
+    },
+    {
+      "date": "2026-03-27",
+      "description": "UPI/DR/373877397709/AMAZON PAY/DEMO/amazonpay25@exmpl/UPI",
+      "debit": 2579.15,
+      "credit": null,
+      "balance": 70365.02
+    },
+    {
+      "date": "2026-03-28",
+      "description": "UPI/DR/365038343399/AMAZON PAY/SMPL/amazonpay85@smplpay/ UPI",
+      "debit": 160.69,
+      "credit": null,
+      "balance": 70204.33
+    },
+    {
+      "date": "2026-03-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N163048411934",
+      "debit": null,
+      "credit": 141122.84,
+      "balance": 211327.17
+    },
+    {
+      "date": "2026-03-29",
+      "description": "UPI/DR/927275437484/BIGBASKET/ EXSB/bigbasket97@demoupi/Pay to merchant",
+      "debit": 96.98,
+      "credit": null,
+      "balance": 211230.19
+    },
+    {
+      "date": "2026-04-02",
+      "description": "POS 4512XXXXXXXX1234 RAPIDO BENGALURU",
+      "debit": 5940.96,
+      "credit": null,
+      "balance": 205289.23
+    },
+    {
+      "date": "2026-04-03",
+      "description": "UPI/CR/136936890768/SNEHA REDDY/SMPL/ snehareddy66@demoupi/rent share",
+      "debit": null,
+      "credit": 9266.72,
+      "balance": 214555.95
+    },
+    {
+      "date": "2026-04-03",
+      "description": "UPI/CR/259801954333/ANIL KUMAR/EXSB/ anilkumar52@smplpay/rent share",
+      "debit": null,
+      "credit": 4333.6,
+      "balance": 218889.55
+    },
+    {
+      "date": "2026-04-05",
+      "description": "IMPS/P2A/442039888473/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 190889.55
+    },
+    {
+      "date": "2026-04-06",
+      "description": "UPI/DR/841361792208/DMART/ SMPL/dmart88@exmpl/Payment from Phone",
+      "debit": 2293.6,
+      "credit": null,
+      "balance": 188595.95
+    },
+    {
+      "date": "2026-04-07",
+      "description": "UPI/DR/212092384574/RAPIDO/ EXSB/rapido86@smplpay/Payment from Phone",
+      "debit": 2730.82,
+      "credit": null,
+      "balance": 185865.13
+    },
+    {
+      "date": "2026-04-09",
+      "description": "UPI/DR/172230745441/OLA CABS/ SMPL/olacabs82@exmpl/Pay to merchant",
+      "debit": 1480.23,
+      "credit": null,
+      "balance": 184384.9
+    },
+    {
+      "date": "2026-04-10",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 734998",
+      "debit": 8500,
+      "credit": null,
+      "balance": 175884.9
+    },
+    {
+      "date": "2026-04-12",
+      "description": "IMPS/P2A/396058966928/VIKRAM SINGH/EXSB/XXXXXXX7632/UPI",
+      "debit": null,
+      "credit": 12028,
+      "balance": 187912.9
+    },
+    {
+      "date": "2026-04-14",
+      "description": "UPI/DR/240826557734/APOLLO PHARMACY/EXSB/ apollophar51@smplpay/UPI",
+      "debit": 2368.25,
+      "credit": null,
+      "balance": 185544.65
+    },
+    {
+      "date": "2026-04-14",
+      "description": "UPI/DR/965892884097/AMAZON PAY/DEMO/amazonpay56@smplpay/ Pay to merchant",
+      "debit": 780.16,
+      "credit": null,
+      "balance": 184764.49
+    },
+    {
+      "date": "2026-04-15",
+      "description": "UPI/DR/986997860141/FLIPKART/ EXSB/flipkart26@demoupi/ Payment from Phone",
+      "debit": 490.01,
+      "credit": null,
+      "balance": 184274.48
+    },
+    {
+      "date": "2026-04-15",
+      "description": "UPI/DR/446739944839/RAHUL SHARMA/DEMO/ rahulsharm25@smplpay/dinner",
+      "debit": 7271.03,
+      "credit": null,
+      "balance": 177003.45
+    },
+    {
+      "date": "2026-04-16",
+      "description": "NEFT DR-SMPL0000123-VIKRAM SINGH-NETBANK-N911340076765- TRANSFER",
+      "debit": 29978.24,
+      "credit": null,
+      "balance": 147025.21
+    },
+    {
+      "date": "2026-04-18",
+      "description": "UPI/DR/253004494358/AIRTEL PREPAID/EXSB/ airtelprep24@smplpay/Pay to merchant",
+      "debit": 2225.86,
+      "credit": null,
+      "balance": 144799.35
+    },
+    {
+      "date": "2026-04-19",
+      "description": "POS 4512XXXXXXXX1234 RAPIDO BENGALURU",
+      "debit": 308.14,
+      "credit": null,
+      "balance": 144491.21
+    },
+    {
+      "date": "2026-04-19",
+      "description": "UPI/DR/449119179044/DMART/ DEMO/dmart29@exmpl/Payment from Phone",
+      "debit": 959.18,
+      "credit": null,
+      "balance": 143532.03
+    },
+    {
+      "date": "2026-04-20",
+      "description": "UPI/DR/189833570292/ BOOKMYSHOW/EXSB/ bookmyshow17@smplpay/UPI",
+      "debit": 1325.95,
+      "credit": null,
+      "balance": 142206.08
+    },
+    {
+      "date": "2026-04-20",
+      "description": "UPI/DR/172652670138/ BOOKMYSHOW/DEMO/ bookmyshow21@demoupi/Payment from Phone",
+      "debit": 1918.35,
+      "credit": null,
+      "balance": 140287.73
+    },
+    {
+      "date": "2026-04-23",
+      "description": "UPI/CR/393843311074/ANIL KUMAR/EXSB/ anilkumar81@smplpay/dinner",
+      "debit": null,
+      "credit": 2834.99,
+      "balance": 143122.72
+    },
+    {
+      "date": "2026-04-28",
+      "description": "UPI/DR/134169747886/RAPIDO/ EXSB/rapido94@exmpl/Payment from Phone",
+      "debit": 1804.85,
+      "credit": null,
+      "balance": 141317.87
+    },
+    {
+      "date": "2026-04-28",
+      "description": "UPI/DR/271245869857/DMART/ DEMO/dmart49@demoupi/Payment from Phone",
+      "debit": 2125.11,
+      "credit": null,
+      "balance": 139192.76
+    },
+    {
+      "date": "2026-04-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N189610293601",
+      "debit": null,
+      "credit": 136718.03,
+      "balance": 275910.79
+    },
+    {
+      "date": "2026-04-28",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 551802",
+      "debit": 4000,
+      "credit": null,
+      "balance": 271910.79
+    },
+    {
+      "date": "2026-04-29",
+      "description": "UPI/DR/111623329193/AIRTEL PREPAID/SMPL/ airtelprep72@demoupi/Pay to merchant",
+      "debit": 2436.22,
+      "credit": null,
+      "balance": 269474.57
+    },
+    {
+      "date": "2026-05-01",
+      "description": "UPI/DR/447037475189/SWIGGY/ DEMO/swiggy72@demoupi/Pay to merchant",
+      "debit": 1126.52,
+      "credit": null,
+      "balance": 268348.05
+    },
+    {
+      "date": "2026-05-04",
+      "description": "NEFT DR-SMPL0000123-VIKRAM SINGH-NETBANK-N174052272616- LOAN EMI",
+      "debit": 21032.88,
+      "credit": null,
+      "balance": 247315.17
+    },
+    {
+      "date": "2026-05-05",
+      "description": "IMPS/P2A/632584382723/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 219315.17
+    },
+    {
+      "date": "2026-05-08",
+      "description": "UPI/DR/383513977272/TATA POWER/SMPL/ tatapower78@smplpay/Pay to merchant",
+      "debit": 1280.32,
+      "credit": null,
+      "balance": 218034.85
+    },
+    {
+      "date": "2026-05-08",
+      "description": "UPI/DR/302317583672/FLIPKART/ SMPL/flipkart20@exmpl/UPI",
+      "debit": 1226.88,
+      "credit": null,
+      "balance": 216807.97
+    },
+    {
+      "date": "2026-05-10",
+      "description": "UPI/DR/994950866643/ BOOKMYSHOW/EXSB/ bookmyshow48@exmpl/UPI",
+      "debit": 641.54,
+      "credit": null,
+      "balance": 216166.43
+    },
+    {
+      "date": "2026-05-14",
+      "description": "NEFT DR-DEMO0001234-SNEHA REDDY-NETBANK-N457323044019- TRANSFER",
+      "debit": 15163.42,
+      "credit": null,
+      "balance": 201003.01
+    },
+    {
+      "date": "2026-05-16",
+      "description": "POS 4512XXXXXXXX1234 DMART BENGALURU",
+      "debit": 4252.84,
+      "credit": null,
+      "balance": 196750.17
+    },
+    {
+      "date": "2026-05-17",
+      "description": "UPI/DR/433467166735/SWIGGY/ DEMO/swiggy71@exmpl/Payment from Phone",
+      "debit": 2576.26,
+      "credit": null,
+      "balance": 194173.91
+    },
+    {
+      "date": "2026-05-21",
+      "description": "UPI/DR/427502009130/IRCTC/ EXSB/irctc28@smplpay/Payment from Phone",
+      "debit": 2693.7,
+      "credit": null,
+      "balance": 191480.21
+    },
+    {
+      "date": "2026-05-22",
+      "description": "UPI/DR/912287284797/AMAZON PAY/DEMO/amazonpay49@smplpay/ UPI",
+      "debit": 1217.51,
+      "credit": null,
+      "balance": 190262.7
+    },
+    {
+      "date": "2026-05-23",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-6882510014",
+      "debit": 5000,
+      "credit": null,
+      "balance": 185262.7
+    },
+    {
+      "date": "2026-05-26",
+      "description": "UPI/DR/101955844131/MEERA IYER/EXSB/meeraiyer45@smplpay/ UPI",
+      "debit": 6226.71,
+      "credit": null,
+      "balance": 179035.99
+    },
+    {
+      "date": "2026-05-26",
+      "description": "IMPS/P2A/268274641827/RAHUL SHARMA/SMPL/XXXXXXX7785/dinner",
+      "debit": null,
+      "credit": 11983.5,
+      "balance": 191019.49
+    },
+    {
+      "date": "2026-05-27",
+      "description": "UPI/DR/892572458544/RAHUL SHARMA/SMPL/ rahulsharm33@smplpay/UPI",
+      "debit": 3512.71,
+      "credit": null,
+      "balance": 187506.78
+    },
+    {
+      "date": "2026-05-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N746868903492",
+      "debit": null,
+      "credit": 135292.64,
+      "balance": 322799.42
+    },
+    {
+      "date": "2026-05-29",
+      "description": "UPI/DR/705168673538/RAHUL SHARMA/SMPL/ rahulsharm73@exmpl/rent share",
+      "debit": 2879.31,
+      "credit": null,
+      "balance": 319920.11
+    },
+    {
+      "date": "2026-05-31",
+      "description": "ACH D- SIP EXAMPLE MUTUAL FUND-2752775208",
+      "debit": 10000,
+      "credit": null,
+      "balance": 309920.11
+    },
+    {
+      "date": "2026-06-03",
+      "description": "UPI/DR/769962086819/RAPIDO/ EXSB/rapido18@exmpl/Payment from Phone",
+      "debit": 944.52,
+      "credit": null,
+      "balance": 308975.59
+    },
+    {
+      "date": "2026-06-05",
+      "description": "IMPS/P2A/995249901508/SURESH MENON/EXSB/XXXXXXX7710/RENT",
+      "debit": 28000,
+      "credit": null,
+      "balance": 280975.59
+    },
+    {
+      "date": "2026-06-09",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 136267",
+      "debit": 5000,
+      "credit": null,
+      "balance": 275975.59
+    },
+    {
+      "date": "2026-06-09",
+      "description": "UPI/DR/314887496708/APOLLO PHARMACY/EXSB/ apollophar97@smplpay/Payment from Phone",
+      "debit": 1933.08,
+      "credit": null,
+      "balance": 274042.51
+    },
+    {
+      "date": "2026-06-09",
+      "description": "UPI/DR/158771661676/OLA CABS/ DEMO/olacabs36@exmpl/Pay to merchant",
+      "debit": 1281.25,
+      "credit": null,
+      "balance": 272761.26
+    },
+    {
+      "date": "2026-06-13",
+      "description": "UPI/DR/257045558403/AMAZON PAY/EXSB/amazonpay63@smplpay/ UPI",
+      "debit": 1153.64,
+      "credit": null,
+      "balance": 271607.62
+    },
+    {
+      "date": "2026-06-13",
+      "description": "NEFT DR-EXSB0004567-VIKRAM SINGH-NETBANK-N532627146445- LOAN EMI",
+      "debit": 37073.72,
+      "credit": null,
+      "balance": 234533.9
+    },
+    {
+      "date": "2026-06-18",
+      "description": "UPI/DR/911699706670/AIRTEL PREPAID/SMPL/ airtelprep31@exmpl/UPI",
+      "debit": 2388,
+      "credit": null,
+      "balance": 232145.9
+    },
+    {
+      "date": "2026-06-18",
+      "description": "NEFT DR-EXSB0004567-RAHUL SHARMA-NETBANK-N122092913824- LOAN EMI",
+      "debit": 45966.12,
+      "credit": null,
+      "balance": 186179.78
+    },
+    {
+      "date": "2026-06-23",
+      "description": "POS 4512XXXXXXXX1234 TATA POWER BENGALURU",
+      "debit": 2514.53,
+      "credit": null,
+      "balance": 183665.25
+    },
+    {
+      "date": "2026-06-27",
+      "description": "ATM WDL/MG ROAD BENGALURU/ 847313",
+      "debit": 9000,
+      "credit": null,
+      "balance": 174665.25
+    },
+    {
+      "date": "2026-06-28",
+      "description": "NEFT CR-SMPL0000456-ACME TECHNOLOGIES PVT LTD-JANE EXAMPLE-N511728321793",
+      "debit": null,
+      "credit": 96406.08,
+      "balance": 271071.33
+    },
+    {
+      "date": "2026-06-30",
+      "description": "UPI/CR/528836737658/ANIL KUMAR/EXSB/ anilkumar87@smplpay/dinner",
+      "debit": null,
+      "credit": 4963.54,
+      "balance": 276034.87
+    },
+    {
+      "date": "2026-06-30",
+      "description": "SAVINGS INTEREST CREDIT",
+      "debit": null,
+      "credit": 1063.13,
+      "balance": 277098
+    },
+    {
+      "date": "2026-06-30",
+      "description": "UPI/DR/956042035260/MEERA IYER/EXSB/meeraiyer90@smplpay/ tickets",
+      "debit": 1348.19,
+      "credit": null,
+      "balance": 275749.81
+    },
+    {
+      "date": "2026-06-30",
+      "description": "POS 4512XXXXXXXX1234 APOLLO PHARMACY BENGALURU",
+      "debit": 2243.2,
+      "credit": null,
+      "balance": 273506.61
+    }
+  ]
+}

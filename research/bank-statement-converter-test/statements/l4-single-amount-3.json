@@ -1,0 +1,1149 @@
+{
+  "id": "l4-single-amount-3",
+  "layout": "L4",
+  "layoutName": "Single signed amount column",
+  "synthetic": true,
+  "bank": "Example Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-03-31"
+  },
+  "pages": 3,
+  "paper": "A4",
+  "fontRequested": "'Courier New', Courier, monospace",
+  "fontsUsed": [
+    {
+      "family": "Courier New",
+      "glyphs": 8196
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 1146.25,
+  "closingBalance": 5587.83,
+  "balanceKind": "account balance",
+  "transactionCount": 160,
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 11.39,
+      "credit": null,
+      "balance": 1134.86
+    },
+    {
+      "date": "2026-01-03",
+      "description": "Transfer from Savings 4410",
+      "debit": null,
+      "credit": 900,
+      "balance": 2034.86
+    },
+    {
+      "date": "2026-01-03",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 18.45,
+      "credit": null,
+      "balance": 2016.41
+    },
+    {
+      "date": "2026-01-05",
+      "description": "ATM withdrawal Mall Level 2",
+      "debit": 80,
+      "credit": null,
+      "balance": 1936.41
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Card payment Harbor Fuel",
+      "debit": 65.44,
+      "credit": null,
+      "balance": 1870.97
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 72.68,
+      "credit": null,
+      "balance": 1798.29
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Card payment Bookworm Books",
+      "debit": 37.73,
+      "credit": null,
+      "balance": 1760.56
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 72.18,
+      "credit": null,
+      "balance": 1688.38
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Card payment Bookworm Books",
+      "debit": 20.33,
+      "credit": null,
+      "balance": 1668.05
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 47.84,
+      "credit": null,
+      "balance": 1620.21
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 17.66,
+      "credit": null,
+      "balance": 1602.55
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 15.13,
+      "credit": null,
+      "balance": 1587.42
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Direct debit City Power and Light",
+      "debit": 176.92,
+      "credit": null,
+      "balance": 1410.5
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 9.56,
+      "credit": null,
+      "balance": 1400.94
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Card payment Metro Transit",
+      "debit": 44.43,
+      "credit": null,
+      "balance": 1356.51
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Card payment Harbor Fuel",
+      "debit": 44.43,
+      "credit": null,
+      "balance": 1312.08
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Refund Bookworm Books",
+      "debit": null,
+      "credit": 29.33,
+      "balance": 1341.41
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 20.53,
+      "credit": null,
+      "balance": 1320.88
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 57.69,
+      "credit": null,
+      "balance": 1263.19
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Card payment Metro Transit",
+      "debit": 22.03,
+      "credit": null,
+      "balance": 1241.16
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Card payment Shopwell Online",
+      "debit": 71.17,
+      "credit": null,
+      "balance": 1169.99
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 115.12,
+      "credit": null,
+      "balance": 1054.87
+    },
+    {
+      "date": "2026-01-12",
+      "description": "ATM withdrawal Mall Level 2",
+      "debit": 60,
+      "credit": null,
+      "balance": 994.87
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Direct debit Harbour Insurance",
+      "debit": 53.52,
+      "credit": null,
+      "balance": 941.35
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 12.16,
+      "credit": null,
+      "balance": 929.19
+    },
+    {
+      "date": "2026-01-13",
+      "description": "ATM withdrawal Queen St",
+      "debit": 40,
+      "credit": null,
+      "balance": 889.19
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 138.3,
+      "credit": null,
+      "balance": 750.89
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 107.2,
+      "credit": null,
+      "balance": 643.69
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Direct debit City Power and Light",
+      "debit": 94.64,
+      "credit": null,
+      "balance": 549.05
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Direct debit Northwind Mobile",
+      "debit": 59.48,
+      "credit": null,
+      "balance": 489.57
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Direct debit Streamflix",
+      "debit": 12.99,
+      "credit": null,
+      "balance": 476.58
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Salary Acme Ltd",
+      "debit": null,
+      "credit": 3853.02,
+      "balance": 4329.6
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 36.47,
+      "credit": null,
+      "balance": 4293.13
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Card payment Metro Transit",
+      "debit": 12.98,
+      "credit": null,
+      "balance": 4280.15
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Direct debit Northwind Mobile",
+      "debit": 45.59,
+      "credit": null,
+      "balance": 4234.56
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 10.4,
+      "credit": null,
+      "balance": 4224.16
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Direct debit City Power and Light",
+      "debit": 170.86,
+      "credit": null,
+      "balance": 4053.3
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Direct debit Fitzone Gym",
+      "debit": 39,
+      "credit": null,
+      "balance": 4014.3
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 48.31,
+      "credit": null,
+      "balance": 3965.99
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Card payment Bookworm Books",
+      "debit": 13.31,
+      "credit": null,
+      "balance": 3952.68
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Transfer to Savings 4410",
+      "debit": 350,
+      "credit": null,
+      "balance": 3602.68
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 79.96,
+      "credit": null,
+      "balance": 3522.72
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Card payment Metro Transit",
+      "debit": 42.92,
+      "credit": null,
+      "balance": 3479.8
+    },
+    {
+      "date": "2026-01-25",
+      "description": "ATM withdrawal Station Rd",
+      "debit": 80,
+      "credit": null,
+      "balance": 3399.8
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card payment Bookworm Books",
+      "debit": 37.66,
+      "credit": null,
+      "balance": 3362.14
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Direct debit Northwind Mobile",
+      "debit": 37.62,
+      "credit": null,
+      "balance": 3324.52
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card payment Pizza Palace",
+      "debit": 35.65,
+      "credit": null,
+      "balance": 3288.87
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Direct debit Streamflix",
+      "debit": 12.99,
+      "credit": null,
+      "balance": 3275.88
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card payment Harbor Fuel",
+      "debit": 59.4,
+      "credit": null,
+      "balance": 3216.48
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Card payment Bookworm Books",
+      "debit": 22.53,
+      "credit": null,
+      "balance": 3193.95
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 17.35,
+      "credit": null,
+      "balance": 3176.6
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Card payment Bookworm Books",
+      "debit": 18.08,
+      "credit": null,
+      "balance": 3158.52
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer to Savings 4410",
+      "debit": 50,
+      "credit": null,
+      "balance": 3108.52
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 17.56,
+      "credit": null,
+      "balance": 3090.96
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Card payment Harbor Fuel",
+      "debit": 67.67,
+      "credit": null,
+      "balance": 3023.29
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 57.18,
+      "credit": null,
+      "balance": 2966.11
+    },
+    {
+      "date": "2026-02-01",
+      "description": "ATM withdrawal Mall Level 2",
+      "debit": 180,
+      "credit": null,
+      "balance": 2786.11
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 43.69,
+      "credit": null,
+      "balance": 2742.42
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 34.28,
+      "credit": null,
+      "balance": 2708.14
+    },
+    {
+      "date": "2026-02-02",
+      "description": "ATM withdrawal Station Rd",
+      "debit": 120,
+      "credit": null,
+      "balance": 2588.14
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Card payment Pizza Palace",
+      "debit": 39.25,
+      "credit": null,
+      "balance": 2548.89
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Direct debit Streamflix",
+      "debit": 12.99,
+      "credit": null,
+      "balance": 2535.9
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Card payment Shopwell Online",
+      "debit": 175.57,
+      "credit": null,
+      "balance": 2360.33
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Direct debit Riverside Rentals",
+      "debit": 1420,
+      "credit": null,
+      "balance": 940.33
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 192.67,
+      "balance": 1133
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Card payment Bookworm Books",
+      "debit": 47.11,
+      "credit": null,
+      "balance": 1085.89
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 57.59,
+      "credit": null,
+      "balance": 1028.3
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Card payment Metro Transit",
+      "debit": 11.64,
+      "credit": null,
+      "balance": 1016.66
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Card payment Shopwell Online",
+      "debit": 95.81,
+      "credit": null,
+      "balance": 920.85
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Card payment Metro Transit",
+      "debit": 8.25,
+      "credit": null,
+      "balance": 912.6
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Direct debit City Power and Light",
+      "debit": 159.84,
+      "credit": null,
+      "balance": 752.76
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Card payment Shopwell Online",
+      "debit": 129.46,
+      "credit": null,
+      "balance": 623.3
+    },
+    {
+      "date": "2026-02-06",
+      "description": "Card payment Pizza Palace",
+      "debit": 31.7,
+      "credit": null,
+      "balance": 591.6
+    },
+    {
+      "date": "2026-02-07",
+      "description": "Transfer from R Morgan",
+      "debit": null,
+      "credit": 140.56,
+      "balance": 732.16
+    },
+    {
+      "date": "2026-02-08",
+      "description": "Card payment Harbor Fuel",
+      "debit": 73.69,
+      "credit": null,
+      "balance": 658.47
+    },
+    {
+      "date": "2026-02-09",
+      "description": "Card payment Pizza Palace",
+      "debit": 32.9,
+      "credit": null,
+      "balance": 625.57
+    },
+    {
+      "date": "2026-02-10",
+      "description": "Card payment Harbor Fuel",
+      "debit": 47.01,
+      "credit": null,
+      "balance": 578.56
+    },
+    {
+      "date": "2026-02-10",
+      "description": "Direct debit Northwind Mobile",
+      "debit": 37.46,
+      "credit": null,
+      "balance": 541.1
+    },
+    {
+      "date": "2026-02-11",
+      "description": "Transfer to Savings 4410",
+      "debit": 400,
+      "credit": null,
+      "balance": 141.1
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Refund Northside Pharmacy",
+      "debit": null,
+      "credit": 44.5,
+      "balance": 185.6
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Card payment Shopwell Online",
+      "debit": 68.95,
+      "credit": null,
+      "balance": 116.65
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Card payment Harbor Fuel",
+      "debit": 60.29,
+      "credit": null,
+      "balance": 56.36
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Transfer from Savings 4410",
+      "debit": null,
+      "credit": 1000,
+      "balance": 1056.36
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Card payment Pizza Palace",
+      "debit": 21.8,
+      "credit": null,
+      "balance": 1034.56
+    },
+    {
+      "date": "2026-02-13",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 137.42,
+      "credit": null,
+      "balance": 897.14
+    },
+    {
+      "date": "2026-02-13",
+      "description": "Transfer to Savings 4410",
+      "debit": 250,
+      "credit": null,
+      "balance": 647.14
+    },
+    {
+      "date": "2026-02-14",
+      "description": "Card payment Harbor Fuel",
+      "debit": 37.22,
+      "credit": null,
+      "balance": 609.92
+    },
+    {
+      "date": "2026-02-15",
+      "description": "Transfer from R Morgan",
+      "debit": null,
+      "credit": 303.12,
+      "balance": 913.04
+    },
+    {
+      "date": "2026-02-15",
+      "description": "Salary Acme Ltd",
+      "debit": null,
+      "credit": 3853.02,
+      "balance": 4766.06
+    },
+    {
+      "date": "2026-02-16",
+      "description": "Card payment Pizza Palace",
+      "debit": 17.1,
+      "credit": null,
+      "balance": 4748.96
+    },
+    {
+      "date": "2026-02-16",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 102.18,
+      "credit": null,
+      "balance": 4646.78
+    },
+    {
+      "date": "2026-02-17",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 51.09,
+      "credit": null,
+      "balance": 4595.69
+    },
+    {
+      "date": "2026-02-18",
+      "description": "Direct debit Harbour Insurance",
+      "debit": 52.91,
+      "credit": null,
+      "balance": 4542.78
+    },
+    {
+      "date": "2026-02-20",
+      "description": "ATM withdrawal Station Rd",
+      "debit": 180,
+      "credit": null,
+      "balance": 4362.78
+    },
+    {
+      "date": "2026-02-22",
+      "description": "Transfer from R Morgan",
+      "debit": null,
+      "credit": 298.43,
+      "balance": 4661.21
+    },
+    {
+      "date": "2026-02-23",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 74.53,
+      "credit": null,
+      "balance": 4586.68
+    },
+    {
+      "date": "2026-02-24",
+      "description": "ATM withdrawal Queen St",
+      "debit": 300,
+      "credit": null,
+      "balance": 4286.68
+    },
+    {
+      "date": "2026-02-24",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 10.08,
+      "credit": null,
+      "balance": 4276.6
+    },
+    {
+      "date": "2026-02-25",
+      "description": "Refund Northside Pharmacy",
+      "debit": null,
+      "credit": 19.7,
+      "balance": 4296.3
+    },
+    {
+      "date": "2026-02-25",
+      "description": "Card payment Shopwell Online",
+      "debit": 12.15,
+      "credit": null,
+      "balance": 4284.15
+    },
+    {
+      "date": "2026-02-25",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 65.67,
+      "credit": null,
+      "balance": 4218.48
+    },
+    {
+      "date": "2026-02-26",
+      "description": "Card payment Harbor Fuel",
+      "debit": 54.07,
+      "credit": null,
+      "balance": 4164.41
+    },
+    {
+      "date": "2026-02-26",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 104.73,
+      "credit": null,
+      "balance": 4059.68
+    },
+    {
+      "date": "2026-02-27",
+      "description": "Card payment Bookworm Books",
+      "debit": 36.85,
+      "credit": null,
+      "balance": 4022.83
+    },
+    {
+      "date": "2026-02-28",
+      "description": "Card payment Metro Transit",
+      "debit": 25.03,
+      "credit": null,
+      "balance": 3997.8
+    },
+    {
+      "date": "2026-02-28",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 310.54,
+      "balance": 4308.34
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Direct debit City Power and Light",
+      "debit": 163.8,
+      "credit": null,
+      "balance": 4144.54
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Card payment Harbor Fuel",
+      "debit": 77.02,
+      "credit": null,
+      "balance": 4067.52
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 360.5,
+      "balance": 4428.02
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Card payment Shopwell Online",
+      "debit": 125.67,
+      "credit": null,
+      "balance": 4302.35
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Direct debit Riverside Rentals",
+      "debit": 1420,
+      "credit": null,
+      "balance": 2882.35
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Card payment Metro Transit",
+      "debit": 25.6,
+      "credit": null,
+      "balance": 2856.75
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Transfer from R Morgan",
+      "debit": null,
+      "credit": 232.44,
+      "balance": 3089.19
+    },
+    {
+      "date": "2026-03-04",
+      "description": "Refund Bookworm Books",
+      "debit": null,
+      "credit": 49,
+      "balance": 3138.19
+    },
+    {
+      "date": "2026-03-04",
+      "description": "Card payment Bookworm Books",
+      "debit": 51.12,
+      "credit": null,
+      "balance": 3087.07
+    },
+    {
+      "date": "2026-03-05",
+      "description": "ATM withdrawal Mall Level 2",
+      "debit": 120,
+      "credit": null,
+      "balance": 2967.07
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 27.98,
+      "credit": null,
+      "balance": 2939.09
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Direct debit Harbour Insurance",
+      "debit": 50.77,
+      "credit": null,
+      "balance": 2888.32
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 28.17,
+      "credit": null,
+      "balance": 2860.15
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 245.67,
+      "balance": 3105.82
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Card payment Shopwell Online",
+      "debit": 90.75,
+      "credit": null,
+      "balance": 3015.07
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Card payment Harbor Fuel",
+      "debit": 85.92,
+      "credit": null,
+      "balance": 2929.15
+    },
+    {
+      "date": "2026-03-08",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 36.22,
+      "credit": null,
+      "balance": 2892.93
+    },
+    {
+      "date": "2026-03-08",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 227.19,
+      "balance": 3120.12
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 111.6,
+      "balance": 3231.72
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 38.37,
+      "credit": null,
+      "balance": 3193.35
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 44.28,
+      "credit": null,
+      "balance": 3149.07
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Direct debit Northwind Mobile",
+      "debit": 61.74,
+      "credit": null,
+      "balance": 3087.33
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 119.78,
+      "credit": null,
+      "balance": 2967.55
+    },
+    {
+      "date": "2026-03-12",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 69.46,
+      "credit": null,
+      "balance": 2898.09
+    },
+    {
+      "date": "2026-03-13",
+      "description": "Refund Metro Transit",
+      "debit": null,
+      "credit": 44.61,
+      "balance": 2942.7
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Card payment Shopwell Online",
+      "debit": 26.55,
+      "credit": null,
+      "balance": 2916.15
+    },
+    {
+      "date": "2026-03-15",
+      "description": "Salary Acme Ltd",
+      "debit": null,
+      "credit": 3853.02,
+      "balance": 6769.17
+    },
+    {
+      "date": "2026-03-16",
+      "description": "Card payment Shopwell Online",
+      "debit": 179.07,
+      "credit": null,
+      "balance": 6590.1
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 9.51,
+      "credit": null,
+      "balance": 6580.59
+    },
+    {
+      "date": "2026-03-17",
+      "description": "ATM withdrawal Mall Level 2",
+      "debit": 80,
+      "credit": null,
+      "balance": 6500.59
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Transfer from R Morgan",
+      "debit": null,
+      "credit": 70.97,
+      "balance": 6571.56
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 3.75,
+      "credit": null,
+      "balance": 6567.81
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Card payment Bookworm Books",
+      "debit": 35.53,
+      "credit": null,
+      "balance": 6532.28
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Card payment Metro Transit",
+      "debit": 26.25,
+      "credit": null,
+      "balance": 6506.03
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Refund Corner Bakery Cafe",
+      "debit": null,
+      "credit": 3.15,
+      "balance": 6509.18
+    },
+    {
+      "date": "2026-03-18",
+      "description": "Direct debit City Power and Light",
+      "debit": 151.29,
+      "credit": null,
+      "balance": 6357.89
+    },
+    {
+      "date": "2026-03-19",
+      "description": "Transfer from Sam Example",
+      "debit": null,
+      "credit": 104.73,
+      "balance": 6462.62
+    },
+    {
+      "date": "2026-03-19",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 19.69,
+      "credit": null,
+      "balance": 6442.93
+    },
+    {
+      "date": "2026-03-20",
+      "description": "Card payment Shopwell Online",
+      "debit": 48.38,
+      "credit": null,
+      "balance": 6394.55
+    },
+    {
+      "date": "2026-03-20",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 20.39,
+      "credit": null,
+      "balance": 6374.16
+    },
+    {
+      "date": "2026-03-21",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 5.32,
+      "credit": null,
+      "balance": 6368.84
+    },
+    {
+      "date": "2026-03-21",
+      "description": "ATM withdrawal Queen St",
+      "debit": 160,
+      "credit": null,
+      "balance": 6208.84
+    },
+    {
+      "date": "2026-03-24",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 36.07,
+      "credit": null,
+      "balance": 6172.77
+    },
+    {
+      "date": "2026-03-24",
+      "description": "Direct debit Harbour Insurance",
+      "debit": 81.91,
+      "credit": null,
+      "balance": 6090.86
+    },
+    {
+      "date": "2026-03-25",
+      "description": "Card payment Pizza Palace",
+      "debit": 15.33,
+      "credit": null,
+      "balance": 6075.53
+    },
+    {
+      "date": "2026-03-26",
+      "description": "Card payment Metro Transit",
+      "debit": 10.72,
+      "credit": null,
+      "balance": 6064.81
+    },
+    {
+      "date": "2026-03-27",
+      "description": "Card payment Harbor Fuel",
+      "debit": 30.06,
+      "credit": null,
+      "balance": 6034.75
+    },
+    {
+      "date": "2026-03-27",
+      "description": "Card payment Corner Bakery Cafe",
+      "debit": 16.03,
+      "credit": null,
+      "balance": 6018.72
+    },
+    {
+      "date": "2026-03-28",
+      "description": "Card payment Shopwell Online",
+      "debit": 91.66,
+      "credit": null,
+      "balance": 5927.06
+    },
+    {
+      "date": "2026-03-29",
+      "description": "Card payment Northside Pharmacy",
+      "debit": 11.45,
+      "credit": null,
+      "balance": 5915.61
+    },
+    {
+      "date": "2026-03-29",
+      "description": "Card payment Pizza Palace",
+      "debit": 31,
+      "credit": null,
+      "balance": 5884.61
+    },
+    {
+      "date": "2026-03-30",
+      "description": "Card payment Harbor Fuel",
+      "debit": 87.69,
+      "credit": null,
+      "balance": 5796.92
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Card payment Shopwell Online",
+      "debit": 159.43,
+      "credit": null,
+      "balance": 5637.49
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Direct debit Northwind Mobile",
+      "debit": 49.66,
+      "credit": null,
+      "balance": 5587.83
+    }
+  ]
+}

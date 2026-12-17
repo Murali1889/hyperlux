@@ -1,0 +1,169 @@
+{
+  "id": "l5-cr-dr-newest-first-1",
+  "layout": "L5",
+  "layoutName": "Cr/Dr suffixes, newest first",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "pages": 1,
+  "paper": "A4",
+  "fontRequested": "Georgia, serif",
+  "fontsUsed": [
+    {
+      "family": "Georgia",
+      "glyphs": 1183
+    }
+  ],
+  "notes": null,
+  "order": "newest-first",
+  "openingBalance": 5870.37,
+  "closingBalance": 5776.42,
+  "balanceKind": "account balance",
+  "transactionCount": 20,
+  "transactions": [
+    {
+      "date": "2026-01-31",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 126.65,
+      "credit": null,
+      "balance": 5776.42
+    },
+    {
+      "date": "2026-01-25",
+      "description": "SALARY CREDIT ACME LTD",
+      "debit": null,
+      "credit": 2135.91,
+      "balance": 5903.07
+    },
+    {
+      "date": "2026-01-25",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 36.86,
+      "credit": null,
+      "balance": 3767.16
+    },
+    {
+      "date": "2026-01-23",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 32.69,
+      "credit": null,
+      "balance": 3804.02
+    },
+    {
+      "date": "2026-01-23",
+      "description": "REVERSAL POS PURCHASE BUYMART ONLINE",
+      "debit": null,
+      "credit": 32.56,
+      "balance": 3836.71
+    },
+    {
+      "date": "2026-01-21",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 20.51,
+      "credit": null,
+      "balance": 3804.15
+    },
+    {
+      "date": "2026-01-21",
+      "description": "ATM CASH WITHDRAWAL MAIN STREET BRANCH",
+      "debit": 380,
+      "credit": null,
+      "balance": 3824.66
+    },
+    {
+      "date": "2026-01-18",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 23.64,
+      "credit": null,
+      "balance": 4204.66
+    },
+    {
+      "date": "2026-01-17",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 116.83,
+      "credit": null,
+      "balance": 4228.3
+    },
+    {
+      "date": "2026-01-13",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 340,
+      "credit": null,
+      "balance": 4345.13
+    },
+    {
+      "date": "2026-01-13",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 22.97,
+      "credit": null,
+      "balance": 4685.13
+    },
+    {
+      "date": "2026-01-10",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 26.76,
+      "credit": null,
+      "balance": 4708.1
+    },
+    {
+      "date": "2026-01-10",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 206.94,
+      "credit": null,
+      "balance": 4734.86
+    },
+    {
+      "date": "2026-01-09",
+      "description": "WATER BILL PAYMENT",
+      "debit": 60.97,
+      "credit": null,
+      "balance": 4941.8
+    },
+    {
+      "date": "2026-01-07",
+      "description": "TRANSFER TO SAVINGS A/C 2210",
+      "debit": 348.69,
+      "credit": null,
+      "balance": 5002.77
+    },
+    {
+      "date": "2026-01-07",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 231.07,
+      "credit": null,
+      "balance": 5351.46
+    },
+    {
+      "date": "2026-01-03",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 13.74,
+      "credit": null,
+      "balance": 5582.53
+    },
+    {
+      "date": "2026-01-03",
+      "description": "ATM CASH WITHDRAWAL MAIN STREET BRANCH",
+      "debit": 80,
+      "credit": null,
+      "balance": 5596.27
+    },
+    {
+      "date": "2026-01-02",
+      "description": "CABLE TV SUBSCRIPTION",
+      "debit": 78.49,
+      "credit": null,
+      "balance": 5676.27
+    },
+    {
+      "date": "2026-01-02",
+      "description": "TRANSFER TO K MENSAH",
+      "debit": 115.61,
+      "credit": null,
+      "balance": 5754.76
+    }
+  ]
+}

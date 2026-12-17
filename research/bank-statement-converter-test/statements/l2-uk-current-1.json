@@ -1,0 +1,183 @@
+{
+  "id": "l2-uk-current-1",
+  "layout": "L2",
+  "layoutName": "UK current account",
+  "synthetic": true,
+  "bank": "Example Savings Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "pages": 1,
+  "paper": "A4",
+  "fontRequested": "Helvetica, Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Helvetica",
+      "glyphs": 953
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 2341.13,
+  "closingBalance": 2836.24,
+  "balanceKind": "account balance",
+  "transactionCount": 22,
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "description": "SO HOLMES LETTINGS RENT",
+      "debit": 1250,
+      "credit": null,
+      "balance": 1091.13
+    },
+    {
+      "date": "2026-01-03",
+      "description": "VIS TESCO STORES 3021 KINGS CROSS",
+      "debit": 45.55,
+      "credit": null,
+      "balance": 1045.58
+    },
+    {
+      "date": "2026-01-04",
+      "description": "ATM CASH STATION RD",
+      "debit": 110,
+      "credit": null,
+      "balance": 935.58
+    },
+    {
+      "date": "2026-01-04",
+      "description": "DD TV LICENCE MBP REF 576368019",
+      "debit": 14.25,
+      "credit": null,
+      "balance": 921.33
+    },
+    {
+      "date": "2026-01-07",
+      "description": "))) COSTA COFFEE 43012",
+      "debit": 6.94,
+      "credit": null,
+      "balance": 914.39
+    },
+    {
+      "date": "2026-01-08",
+      "description": "ATM CASH CAMDEN TOWN",
+      "debit": 20,
+      "credit": null,
+      "balance": 894.39
+    },
+    {
+      "date": "2026-01-10",
+      "description": "))) GREGGS LONDON",
+      "debit": 2.84,
+      "credit": null,
+      "balance": 891.55
+    },
+    {
+      "date": "2026-01-15",
+      "description": "VIS M&S SIMPLY FOOD",
+      "debit": 32.78,
+      "credit": null,
+      "balance": 858.77
+    },
+    {
+      "date": "2026-01-15",
+      "description": "DD VODAFONE LTD REF 665882213",
+      "debit": 27.81,
+      "credit": null,
+      "balance": 830.96
+    },
+    {
+      "date": "2026-01-15",
+      "description": "DD LB CAMDEN COUNCIL TAX",
+      "debit": 162,
+      "credit": null,
+      "balance": 668.96
+    },
+    {
+      "date": "2026-01-17",
+      "description": "BP A KOWALSKI FLAT BILLS REF 235400",
+      "debit": 157.72,
+      "credit": null,
+      "balance": 511.24
+    },
+    {
+      "date": "2026-01-22",
+      "description": "))) M&S SIMPLY FOOD",
+      "debit": 24.31,
+      "credit": null,
+      "balance": 486.93
+    },
+    {
+      "date": "2026-01-23",
+      "description": "))) SHELL CAMDEN CAMDEN TOWN",
+      "debit": 31.6,
+      "credit": null,
+      "balance": 455.33
+    },
+    {
+      "date": "2026-01-24",
+      "description": "))) TFL TRAVEL CH LONDON",
+      "debit": 13.83,
+      "credit": null,
+      "balance": 441.5
+    },
+    {
+      "date": "2026-01-27",
+      "description": "SO J EXAMPLE SAVINGS POT",
+      "debit": 150,
+      "credit": null,
+      "balance": 291.5
+    },
+    {
+      "date": "2026-01-28",
+      "description": "))) BOOTS 1182",
+      "debit": 36.73,
+      "credit": null,
+      "balance": 254.77
+    },
+    {
+      "date": "2026-01-28",
+      "description": "ATM CASH STATION RD",
+      "debit": 140,
+      "credit": null,
+      "balance": 114.77
+    },
+    {
+      "date": "2026-01-28",
+      "description": "CR ACME LTD SALARY",
+      "debit": null,
+      "credit": 3018.19,
+      "balance": 3132.96
+    },
+    {
+      "date": "2026-01-29",
+      "description": "))) TESCO STORES 3021",
+      "debit": 20.31,
+      "credit": null,
+      "balance": 3112.65
+    },
+    {
+      "date": "2026-01-29",
+      "description": "))) BOOTS 1182 LONDON",
+      "debit": 23.03,
+      "credit": null,
+      "balance": 3089.62
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM CASH CAMDEN TOWN",
+      "debit": 130,
+      "credit": null,
+      "balance": 2959.62
+    },
+    {
+      "date": "2026-01-31",
+      "description": "))) TRAINLINE",
+      "debit": 123.38,
+      "credit": null,
+      "balance": 2836.24
+    }
+  ]
+}

@@ -64,6 +64,7 @@ const CONTENT = {
   ],
   related: [
     { href: "/tools/free-ocr", label: "Free OCR tool: image and PDF to text in your browser" },
+    { href: "/tools/bank-statement-converter", label: "Free bank statement converter: PDF to Excel and CSV in your browser" },
     { href: "/resources/blogs/aws-textract-vs-docsapi", label: "AWS Textract vs DocsAPI: prices and limits compared" },
     { href: "/resources/blogs/paddleocr-vs-tesseract-vs-docsapi", label: "PaddleOCR vs Tesseract: our side-by-side test" },
     { href: "/resources/blogs/ocr-accuracy-benchmark-2026", label: "OCR accuracy benchmark 2026" },

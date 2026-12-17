@@ -38,6 +38,7 @@ const SEGMENT_NAMES: Record<string, string> = {
   author: "Authors",
   tools: "Tools",
   "which-ocr": "Which OCR Should I Use?",
+  "bank-statement-converter": "Bank Statement Converter",
 }
 
 for (const p of OCR_LANGUAGE_PAGES) SEGMENT_NAMES[p.slug] = `${p.name} OCR`

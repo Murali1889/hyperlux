@@ -1,0 +1,974 @@
+{
+  "id": "l5-cr-dr-newest-first-3",
+  "layout": "L5",
+  "layoutName": "Cr/Dr suffixes, newest first",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2025-10-01",
+    "end": "2025-12-31"
+  },
+  "pages": 3,
+  "paper": "A4",
+  "fontRequested": "Georgia, serif",
+  "fontsUsed": [
+    {
+      "family": "Georgia",
+      "glyphs": 7775
+    }
+  ],
+  "notes": null,
+  "order": "newest-first",
+  "openingBalance": 3954.23,
+  "closingBalance": 459.24,
+  "balanceKind": "account balance",
+  "transactionCount": 135,
+  "transactions": [
+    {
+      "date": "2025-12-31",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 233.59,
+      "credit": null,
+      "balance": 459.24
+    },
+    {
+      "date": "2025-12-31",
+      "description": "WATER BILL PAYMENT",
+      "debit": 21.86,
+      "credit": null,
+      "balance": 692.83
+    },
+    {
+      "date": "2025-12-30",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 218.67,
+      "credit": null,
+      "balance": 714.69
+    },
+    {
+      "date": "2025-12-29",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 84.75,
+      "credit": null,
+      "balance": 933.36
+    },
+    {
+      "date": "2025-12-29",
+      "description": "SMS ALERT CHARGES",
+      "debit": 1.47,
+      "credit": null,
+      "balance": 1018.11
+    },
+    {
+      "date": "2025-12-29",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 49.53,
+      "credit": null,
+      "balance": 1019.58
+    },
+    {
+      "date": "2025-12-28",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 118.29,
+      "credit": null,
+      "balance": 1069.11
+    },
+    {
+      "date": "2025-12-27",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 204.28,
+      "credit": null,
+      "balance": 1187.4
+    },
+    {
+      "date": "2025-12-27",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 177.68,
+      "credit": null,
+      "balance": 1391.68
+    },
+    {
+      "date": "2025-12-26",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 105.89,
+      "credit": null,
+      "balance": 1569.36
+    },
+    {
+      "date": "2025-12-26",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 135.31,
+      "credit": null,
+      "balance": 1675.25
+    },
+    {
+      "date": "2025-12-25",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 160,
+      "credit": null,
+      "balance": 1810.56
+    },
+    {
+      "date": "2025-12-25",
+      "description": "TRANSFER TO SAVINGS A/C 2210",
+      "debit": 575.97,
+      "credit": null,
+      "balance": 1970.56
+    },
+    {
+      "date": "2025-12-25",
+      "description": "SALARY CREDIT ACME LTD",
+      "debit": null,
+      "credit": 2019.72,
+      "balance": 2546.53
+    },
+    {
+      "date": "2025-12-23",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 130.18,
+      "credit": null,
+      "balance": 526.81
+    },
+    {
+      "date": "2025-12-21",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 154.95,
+      "credit": null,
+      "balance": 656.99
+    },
+    {
+      "date": "2025-12-20",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 500,
+      "balance": 811.94
+    },
+    {
+      "date": "2025-12-20",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 36.86,
+      "credit": null,
+      "balance": 311.94
+    },
+    {
+      "date": "2025-12-19",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 35.03,
+      "credit": null,
+      "balance": 348.8
+    },
+    {
+      "date": "2025-12-19",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 78.9,
+      "credit": null,
+      "balance": 383.83
+    },
+    {
+      "date": "2025-12-17",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 29.34,
+      "credit": null,
+      "balance": 462.73
+    },
+    {
+      "date": "2025-12-17",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 201.86,
+      "credit": null,
+      "balance": 492.07
+    },
+    {
+      "date": "2025-12-17",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 130.82,
+      "credit": null,
+      "balance": 693.93
+    },
+    {
+      "date": "2025-12-16",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 59.61,
+      "credit": null,
+      "balance": 824.75
+    },
+    {
+      "date": "2025-12-13",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 144.49,
+      "credit": null,
+      "balance": 884.36
+    },
+    {
+      "date": "2025-12-13",
+      "description": "ELECTRICITY BILL PAYMENT",
+      "debit": 32.2,
+      "credit": null,
+      "balance": 1028.85
+    },
+    {
+      "date": "2025-12-13",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 130.23,
+      "credit": null,
+      "balance": 1061.05
+    },
+    {
+      "date": "2025-12-12",
+      "description": "INWARD TRANSFER FROM A OWUSU",
+      "debit": null,
+      "credit": 644.45,
+      "balance": 1191.28
+    },
+    {
+      "date": "2025-12-12",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 380,
+      "credit": null,
+      "balance": 546.83
+    },
+    {
+      "date": "2025-12-10",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 800,
+      "balance": 926.83
+    },
+    {
+      "date": "2025-12-09",
+      "description": "CHEQUE NO 004514",
+      "debit": 72.68,
+      "credit": null,
+      "balance": 126.83
+    },
+    {
+      "date": "2025-12-08",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 120,
+      "credit": null,
+      "balance": 199.51
+    },
+    {
+      "date": "2025-12-08",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 80,
+      "credit": null,
+      "balance": 319.51
+    },
+    {
+      "date": "2025-12-07",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 69.6,
+      "credit": null,
+      "balance": 399.51
+    },
+    {
+      "date": "2025-12-07",
+      "description": "CASH DEPOSIT MAIN STREET BRANCH",
+      "debit": null,
+      "credit": 270,
+      "balance": 469.11
+    },
+    {
+      "date": "2025-12-07",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 136.8,
+      "credit": null,
+      "balance": 199.11
+    },
+    {
+      "date": "2025-12-06",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 84.36,
+      "credit": null,
+      "balance": 335.91
+    },
+    {
+      "date": "2025-12-06",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 126.86,
+      "credit": null,
+      "balance": 420.27
+    },
+    {
+      "date": "2025-12-05",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 196.18,
+      "credit": null,
+      "balance": 547.13
+    },
+    {
+      "date": "2025-12-04",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 40,
+      "credit": null,
+      "balance": 743.31
+    },
+    {
+      "date": "2025-12-02",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 20,
+      "credit": null,
+      "balance": 783.31
+    },
+    {
+      "date": "2025-12-02",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 134.91,
+      "credit": null,
+      "balance": 803.31
+    },
+    {
+      "date": "2025-12-01",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 227.59,
+      "credit": null,
+      "balance": 938.22
+    },
+    {
+      "date": "2025-12-01",
+      "description": "SMS ALERT CHARGES",
+      "debit": 1.61,
+      "credit": null,
+      "balance": 1165.81
+    },
+    {
+      "date": "2025-12-01",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 139.78,
+      "credit": null,
+      "balance": 1167.42
+    },
+    {
+      "date": "2025-12-01",
+      "description": "REVERSAL POS PURCHASE BUYMART ONLINE",
+      "debit": null,
+      "credit": 27.68,
+      "balance": 1307.2
+    },
+    {
+      "date": "2025-12-01",
+      "description": "TRANSFER TO A OWUSU",
+      "debit": 560.28,
+      "credit": null,
+      "balance": 1279.52
+    },
+    {
+      "date": "2025-11-30",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 193.29,
+      "credit": null,
+      "balance": 1839.8
+    },
+    {
+      "date": "2025-11-30",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 200.59,
+      "credit": null,
+      "balance": 2033.09
+    },
+    {
+      "date": "2025-11-30",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 155.87,
+      "credit": null,
+      "balance": 2233.68
+    },
+    {
+      "date": "2025-11-28",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 100,
+      "credit": null,
+      "balance": 2389.55
+    },
+    {
+      "date": "2025-11-25",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 175.23,
+      "credit": null,
+      "balance": 2489.55
+    },
+    {
+      "date": "2025-11-25",
+      "description": "SALARY CREDIT ACME LTD",
+      "debit": null,
+      "credit": 2339.47,
+      "balance": 2664.78
+    },
+    {
+      "date": "2025-11-24",
+      "description": "SMS ALERT CHARGES",
+      "debit": 1.33,
+      "credit": null,
+      "balance": 325.31
+    },
+    {
+      "date": "2025-11-22",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 227.23,
+      "credit": null,
+      "balance": 326.64
+    },
+    {
+      "date": "2025-11-22",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 141.3,
+      "credit": null,
+      "balance": 553.87
+    },
+    {
+      "date": "2025-11-21",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 500,
+      "balance": 695.17
+    },
+    {
+      "date": "2025-11-20",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 87.98,
+      "credit": null,
+      "balance": 195.17
+    },
+    {
+      "date": "2025-11-19",
+      "description": "ATM CASH WITHDRAWAL MAIN STREET BRANCH",
+      "debit": 160,
+      "credit": null,
+      "balance": 283.15
+    },
+    {
+      "date": "2025-11-19",
+      "description": "ELECTRICITY BILL PAYMENT",
+      "debit": 93.89,
+      "credit": null,
+      "balance": 443.15
+    },
+    {
+      "date": "2025-11-18",
+      "description": "REVERSAL POS PURCHASE BUYMART ONLINE",
+      "debit": null,
+      "credit": 84.5,
+      "balance": 537.04
+    },
+    {
+      "date": "2025-11-18",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 236.12,
+      "credit": null,
+      "balance": 452.54
+    },
+    {
+      "date": "2025-11-17",
+      "description": "SMS ALERT CHARGES",
+      "debit": 1.19,
+      "credit": null,
+      "balance": 688.66
+    },
+    {
+      "date": "2025-11-16",
+      "description": "ATM CASH WITHDRAWAL MAIN STREET BRANCH",
+      "debit": 40,
+      "credit": null,
+      "balance": 689.85
+    },
+    {
+      "date": "2025-11-15",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 400,
+      "balance": 729.85
+    },
+    {
+      "date": "2025-11-14",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 76.93,
+      "credit": null,
+      "balance": 329.85
+    },
+    {
+      "date": "2025-11-13",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 300,
+      "balance": 406.78
+    },
+    {
+      "date": "2025-11-13",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 116.26,
+      "credit": null,
+      "balance": 106.78
+    },
+    {
+      "date": "2025-11-13",
+      "description": "ATM CASH WITHDRAWAL MAIN STREET BRANCH",
+      "debit": 60,
+      "credit": null,
+      "balance": 223.04
+    },
+    {
+      "date": "2025-11-12",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 189.29,
+      "credit": null,
+      "balance": 283.04
+    },
+    {
+      "date": "2025-11-12",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 141.18,
+      "credit": null,
+      "balance": 472.33
+    },
+    {
+      "date": "2025-11-11",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 400,
+      "balance": 613.51
+    },
+    {
+      "date": "2025-11-11",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 221.28,
+      "credit": null,
+      "balance": 213.51
+    },
+    {
+      "date": "2025-11-11",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 161.34,
+      "credit": null,
+      "balance": 434.79
+    },
+    {
+      "date": "2025-11-11",
+      "description": "TRANSFER TO A OWUSU",
+      "debit": 494.78,
+      "credit": null,
+      "balance": 596.13
+    },
+    {
+      "date": "2025-11-11",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 23.92,
+      "credit": null,
+      "balance": 1090.91
+    },
+    {
+      "date": "2025-11-09",
+      "description": "INWARD TRANSFER FROM K MENSAH",
+      "debit": null,
+      "credit": 192.8,
+      "balance": 1114.83
+    },
+    {
+      "date": "2025-11-04",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 101.73,
+      "credit": null,
+      "balance": 922.03
+    },
+    {
+      "date": "2025-11-04",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 147.11,
+      "credit": null,
+      "balance": 1023.76
+    },
+    {
+      "date": "2025-11-03",
+      "description": "CABLE TV SUBSCRIPTION",
+      "debit": 110.87,
+      "credit": null,
+      "balance": 1170.87
+    },
+    {
+      "date": "2025-11-03",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 19.89,
+      "credit": null,
+      "balance": 1281.74
+    },
+    {
+      "date": "2025-11-03",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 1000,
+      "balance": 1301.63
+    },
+    {
+      "date": "2025-11-02",
+      "description": "TRANSFER TO SAVINGS A/C 2210",
+      "debit": 318.2,
+      "credit": null,
+      "balance": 301.63
+    },
+    {
+      "date": "2025-11-01",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 217.53,
+      "credit": null,
+      "balance": 619.83
+    },
+    {
+      "date": "2025-10-31",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 229.49,
+      "credit": null,
+      "balance": 837.36
+    },
+    {
+      "date": "2025-10-30",
+      "description": "TRANSFER TO K MENSAH",
+      "debit": 342.85,
+      "credit": null,
+      "balance": 1066.85
+    },
+    {
+      "date": "2025-10-29",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 157.6,
+      "credit": null,
+      "balance": 1409.7
+    },
+    {
+      "date": "2025-10-29",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 84.77,
+      "credit": null,
+      "balance": 1567.3
+    },
+    {
+      "date": "2025-10-28",
+      "description": "INWARD TRANSFER FROM K MENSAH",
+      "debit": null,
+      "credit": 601.6,
+      "balance": 1652.07
+    },
+    {
+      "date": "2025-10-28",
+      "description": "CHEQUE NO 004513",
+      "debit": 643.06,
+      "credit": null,
+      "balance": 1050.47
+    },
+    {
+      "date": "2025-10-27",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 360,
+      "credit": null,
+      "balance": 1693.53
+    },
+    {
+      "date": "2025-10-27",
+      "description": "CHEQUE NO 004511",
+      "debit": 846.31,
+      "credit": null,
+      "balance": 2053.53
+    },
+    {
+      "date": "2025-10-25",
+      "description": "SALARY CREDIT ACME LTD",
+      "debit": null,
+      "credit": 2272.93,
+      "balance": 2899.84
+    },
+    {
+      "date": "2025-10-24",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 500,
+      "balance": 626.91
+    },
+    {
+      "date": "2025-10-24",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 93.06,
+      "credit": null,
+      "balance": 126.91
+    },
+    {
+      "date": "2025-10-20",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 360,
+      "credit": null,
+      "balance": 219.97
+    },
+    {
+      "date": "2025-10-20",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 56.26,
+      "credit": null,
+      "balance": 579.97
+    },
+    {
+      "date": "2025-10-19",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 10.7,
+      "credit": null,
+      "balance": 636.23
+    },
+    {
+      "date": "2025-10-19",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 226.51,
+      "credit": null,
+      "balance": 646.93
+    },
+    {
+      "date": "2025-10-19",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 119.72,
+      "credit": null,
+      "balance": 873.44
+    },
+    {
+      "date": "2025-10-18",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 117.23,
+      "credit": null,
+      "balance": 993.16
+    },
+    {
+      "date": "2025-10-18",
+      "description": "SMS ALERT CHARGES",
+      "debit": 0.78,
+      "credit": null,
+      "balance": 1110.39
+    },
+    {
+      "date": "2025-10-17",
+      "description": "REVERSAL POS PURCHASE BUYMART ONLINE",
+      "debit": null,
+      "credit": 63.7,
+      "balance": 1111.17
+    },
+    {
+      "date": "2025-10-17",
+      "description": "MOBILE AIRTIME PURCHASE",
+      "debit": 106.79,
+      "credit": null,
+      "balance": 1047.47
+    },
+    {
+      "date": "2025-10-17",
+      "description": "INWARD TRANSFER FROM SAVINGS A/C 2210",
+      "debit": null,
+      "credit": 1000,
+      "balance": 1154.26
+    },
+    {
+      "date": "2025-10-16",
+      "description": "CABLE TV SUBSCRIPTION",
+      "debit": 70.23,
+      "credit": null,
+      "balance": 154.26
+    },
+    {
+      "date": "2025-10-16",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 90.26,
+      "credit": null,
+      "balance": 224.49
+    },
+    {
+      "date": "2025-10-15",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 215.46,
+      "credit": null,
+      "balance": 314.75
+    },
+    {
+      "date": "2025-10-14",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 80,
+      "credit": null,
+      "balance": 530.21
+    },
+    {
+      "date": "2025-10-14",
+      "description": "CHEQUE NO 004512",
+      "debit": 621.82,
+      "credit": null,
+      "balance": 610.21
+    },
+    {
+      "date": "2025-10-13",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 48.88,
+      "credit": null,
+      "balance": 1232.03
+    },
+    {
+      "date": "2025-10-13",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 280,
+      "credit": null,
+      "balance": 1280.91
+    },
+    {
+      "date": "2025-10-12",
+      "description": "ATM CASH WITHDRAWAL MAIN STREET BRANCH",
+      "debit": 60,
+      "credit": null,
+      "balance": 1560.91
+    },
+    {
+      "date": "2025-10-11",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 231.1,
+      "credit": null,
+      "balance": 1620.91
+    },
+    {
+      "date": "2025-10-10",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 185.15,
+      "credit": null,
+      "balance": 1852.01
+    },
+    {
+      "date": "2025-10-10",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 46.54,
+      "credit": null,
+      "balance": 2037.16
+    },
+    {
+      "date": "2025-10-10",
+      "description": "TRANSFER TO K MENSAH",
+      "debit": 108.61,
+      "credit": null,
+      "balance": 2083.7
+    },
+    {
+      "date": "2025-10-09",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 75.44,
+      "credit": null,
+      "balance": 2192.31
+    },
+    {
+      "date": "2025-10-09",
+      "description": "INWARD TRANSFER FROM K MENSAH",
+      "debit": null,
+      "credit": 553.33,
+      "balance": 2267.75
+    },
+    {
+      "date": "2025-10-08",
+      "description": "REVERSAL POS PURCHASE BUYMART ONLINE",
+      "debit": null,
+      "credit": 88.68,
+      "balance": 1714.42
+    },
+    {
+      "date": "2025-10-08",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 171.94,
+      "credit": null,
+      "balance": 1625.74
+    },
+    {
+      "date": "2025-10-07",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 31.41,
+      "credit": null,
+      "balance": 1797.68
+    },
+    {
+      "date": "2025-10-07",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 161.23,
+      "credit": null,
+      "balance": 1829.09
+    },
+    {
+      "date": "2025-10-07",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 233.04,
+      "credit": null,
+      "balance": 1990.32
+    },
+    {
+      "date": "2025-10-06",
+      "description": "ELECTRICITY BILL PAYMENT",
+      "debit": 73.76,
+      "credit": null,
+      "balance": 2223.36
+    },
+    {
+      "date": "2025-10-06",
+      "description": "TRANSFER TO K MENSAH",
+      "debit": 506.03,
+      "credit": null,
+      "balance": 2297.12
+    },
+    {
+      "date": "2025-10-06",
+      "description": "WATER BILL PAYMENT",
+      "debit": 35.95,
+      "credit": null,
+      "balance": 2803.15
+    },
+    {
+      "date": "2025-10-06",
+      "description": "POS PURCHASE CITY PHARMACY",
+      "debit": 107.09,
+      "credit": null,
+      "balance": 2839.1
+    },
+    {
+      "date": "2025-10-05",
+      "description": "POS PURCHASE FRESHMART SUPERSTORE",
+      "debit": 198.97,
+      "credit": null,
+      "balance": 2946.19
+    },
+    {
+      "date": "2025-10-04",
+      "description": "ELECTRICITY BILL PAYMENT",
+      "debit": 43.63,
+      "credit": null,
+      "balance": 3145.16
+    },
+    {
+      "date": "2025-10-04",
+      "description": "ATM CASH WITHDRAWAL CITY MALL",
+      "debit": 200,
+      "credit": null,
+      "balance": 3188.79
+    },
+    {
+      "date": "2025-10-03",
+      "description": "ATM CASH WITHDRAWAL AIRPORT ROAD",
+      "debit": 280,
+      "credit": null,
+      "balance": 3388.79
+    },
+    {
+      "date": "2025-10-02",
+      "description": "POS PURCHASE GOLDEN SPOON RESTAURANT",
+      "debit": 51.02,
+      "credit": null,
+      "balance": 3668.79
+    },
+    {
+      "date": "2025-10-01",
+      "description": "POS PURCHASE BUYMART ONLINE",
+      "debit": 147.34,
+      "credit": null,
+      "balance": 3719.81
+    },
+    {
+      "date": "2025-10-01",
+      "description": "POS PURCHASE HOMEPLUS HARDWARE",
+      "debit": 87.08,
+      "credit": null,
+      "balance": 3867.15
+    }
+  ]
+}

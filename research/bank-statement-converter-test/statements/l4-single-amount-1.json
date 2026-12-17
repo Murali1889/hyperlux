@@ -1,0 +1,134 @@
+{
+  "id": "l4-single-amount-1",
+  "layout": "L4",
+  "layoutName": "Single signed amount column",
+  "synthetic": true,
+  "bank": "Example Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-02-01",
+    "end": "2026-02-28"
+  },
+  "pages": 1,
+  "paper": "A4",
+  "fontRequested": "'Courier New', Courier, monospace",
+  "fontsUsed": [
+    {
+      "family": "Courier New",
+      "glyphs": 756
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 1805.41,
+  "closingBalance": 3480.74,
+  "balanceKind": "account balance",
+  "transactionCount": 15,
+  "transactions": [
+    {
+      "date": "2026-02-02",
+      "description": "Transfer to Savings 4410",
+      "debit": 300,
+      "credit": null,
+      "balance": 1505.41
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Direct debit Riverside Rentals",
+      "debit": 1420,
+      "credit": null,
+      "balance": 85.41
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Transfer from Savings 4410",
+      "debit": null,
+      "credit": 1300,
+      "balance": 1385.41
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Transfer to Savings 4410",
+      "debit": 250,
+      "credit": null,
+      "balance": 1135.41
+    },
+    {
+      "date": "2026-02-07",
+      "description": "Card payment Shopwell Online",
+      "debit": 25.16,
+      "credit": null,
+      "balance": 1110.25
+    },
+    {
+      "date": "2026-02-09",
+      "description": "Card payment Pizza Palace",
+      "debit": 36.24,
+      "credit": null,
+      "balance": 1074.01
+    },
+    {
+      "date": "2026-02-09",
+      "description": "Card payment Fresh Fields Market",
+      "debit": 130.17,
+      "credit": null,
+      "balance": 943.84
+    },
+    {
+      "date": "2026-02-12",
+      "description": "ATM withdrawal Queen St",
+      "debit": 280,
+      "credit": null,
+      "balance": 663.84
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Direct debit City Power and Light",
+      "debit": 164.32,
+      "credit": null,
+      "balance": 499.52
+    },
+    {
+      "date": "2026-02-15",
+      "description": "ATM withdrawal Queen St",
+      "debit": 260,
+      "credit": null,
+      "balance": 239.52
+    },
+    {
+      "date": "2026-02-15",
+      "description": "Salary Acme Ltd",
+      "debit": null,
+      "credit": 3370.39,
+      "balance": 3609.91
+    },
+    {
+      "date": "2026-02-22",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 40.47,
+      "credit": null,
+      "balance": 3569.44
+    },
+    {
+      "date": "2026-02-24",
+      "description": "Card payment Harbor Fuel",
+      "debit": 42.43,
+      "credit": null,
+      "balance": 3527.01
+    },
+    {
+      "date": "2026-02-25",
+      "description": "Card payment Pizza Palace",
+      "debit": 22.75,
+      "credit": null,
+      "balance": 3504.26
+    },
+    {
+      "date": "2026-02-25",
+      "description": "Card payment Green Leaf Grocers",
+      "debit": 23.52,
+      "credit": null,
+      "balance": 3480.74
+    }
+  ]
+}

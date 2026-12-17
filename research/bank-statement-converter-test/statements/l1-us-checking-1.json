@@ -1,0 +1,141 @@
+{
+  "id": "l1-us-checking-1",
+  "layout": "L1",
+  "layoutName": "US checking",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "pages": 1,
+  "paper": "Letter",
+  "fontRequested": "Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Arial",
+      "glyphs": 1041
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 3548.33,
+  "closingBalance": 6024.51,
+  "balanceKind": "account balance",
+  "transactionCount": 16,
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "description": "Online Payment Example Property Mgmt Rent",
+      "debit": 1850,
+      "credit": null,
+      "balance": 1698.33
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 250,
+      "credit": null,
+      "balance": 1448.33
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Direct Deposit Acme Corp Payroll",
+      "debit": null,
+      "credit": 2558.13,
+      "balance": 4006.46
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Zelle Payment From Alex Rivera Conf# NG6LMLSB",
+      "debit": null,
+      "credit": 46.4,
+      "balance": 4052.86
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Card Purchase 01/12 Amazon Mktpl*2K4L91Q03 Amzn.com/bill WA",
+      "debit": 112.01,
+      "credit": null,
+      "balance": 3940.85
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Card Purchase Uber *Trip Help.uber.com CA",
+      "debit": 44.68,
+      "credit": null,
+      "balance": 3896.17
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Card Refund Whole Foods Market #10234 Austin TX",
+      "debit": null,
+      "credit": 82.38,
+      "balance": 3978.55
+    },
+    {
+      "date": "2026-01-13",
+      "description": "ATM Withdrawal 1200 S Congress Ave Austin TX",
+      "debit": 240,
+      "credit": null,
+      "balance": 3738.55
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Card Purchase 01/17 H-E-B #612 Austin TX",
+      "debit": 61.1,
+      "credit": null,
+      "balance": 3677.45
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Card Purchase 01/17 Starbucks Store 08812 Austin TX",
+      "debit": 11.25,
+      "credit": null,
+      "balance": 3666.2
+    },
+    {
+      "date": "2026-01-20",
+      "description": "ATM Withdrawal 1200 S Congress Ave Austin TX",
+      "debit": 80,
+      "credit": null,
+      "balance": 3586.2
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Direct Deposit Acme Corp Payroll",
+      "debit": null,
+      "credit": 2558.13,
+      "balance": 6144.33
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Card Purchase Starbucks Store 08812 Austin TX",
+      "debit": 16.5,
+      "credit": null,
+      "balance": 6127.83
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Card Purchase Walgreens #11871 Austin TX",
+      "debit": 46.04,
+      "credit": null,
+      "balance": 6081.79
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Card Purchase 01/26 Amazon Mktpl*2K4L91Q03 Amzn.com/bill WA",
+      "debit": 59.45,
+      "credit": null,
+      "balance": 6022.34
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Interest Payment",
+      "debit": null,
+      "credit": 2.17,
+      "balance": 6024.51
+    }
+  ]
+}

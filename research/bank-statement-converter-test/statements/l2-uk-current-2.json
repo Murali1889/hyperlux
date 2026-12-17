@@ -1,0 +1,547 @@
+{
+  "id": "l2-uk-current-2",
+  "layout": "L2",
+  "layoutName": "UK current account",
+  "synthetic": true,
+  "bank": "Example Savings Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-02-10",
+    "end": "2026-03-09"
+  },
+  "pages": 2,
+  "paper": "A4",
+  "fontRequested": "Helvetica, Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Helvetica",
+      "glyphs": 2672
+    }
+  ],
+  "notes": "no currency symbol anywhere in the table",
+  "order": "oldest-first",
+  "openingBalance": 3222.55,
+  "closingBalance": 933.87,
+  "balanceKind": "account balance",
+  "transactionCount": 74,
+  "transactions": [
+    {
+      "date": "2026-02-10",
+      "description": "VIS AMAZON.CO.UK*1X2Y3",
+      "debit": 57.5,
+      "credit": null,
+      "balance": 3165.05
+    },
+    {
+      "date": "2026-02-10",
+      "description": "))) WHSMITH",
+      "debit": 8.05,
+      "credit": null,
+      "balance": 3157
+    },
+    {
+      "date": "2026-02-10",
+      "description": "))) TRAINLINE ISLINGTON",
+      "debit": 41.29,
+      "credit": null,
+      "balance": 3115.71
+    },
+    {
+      "date": "2026-02-11",
+      "description": "DD VODAFONE LTD REF 568885106",
+      "debit": 27.74,
+      "credit": null,
+      "balance": 3087.97
+    },
+    {
+      "date": "2026-02-11",
+      "description": "CR A KOWALSKI TICKETS",
+      "debit": null,
+      "credit": 110.81,
+      "balance": 3198.78
+    },
+    {
+      "date": "2026-02-14",
+      "description": "))) TESCO STORES 3021",
+      "debit": 40.95,
+      "credit": null,
+      "balance": 3157.83
+    },
+    {
+      "date": "2026-02-14",
+      "description": "VIS SAINSBURYS S/MKT",
+      "debit": 73.89,
+      "credit": null,
+      "balance": 3083.94
+    },
+    {
+      "date": "2026-02-15",
+      "description": "DD LB CAMDEN COUNCIL TAX",
+      "debit": 162,
+      "credit": null,
+      "balance": 2921.94
+    },
+    {
+      "date": "2026-02-15",
+      "description": "))) PRET A MANGER",
+      "debit": 7.62,
+      "credit": null,
+      "balance": 2914.32
+    },
+    {
+      "date": "2026-02-15",
+      "description": "CR SHELL CAMDEN REFUND",
+      "debit": null,
+      "credit": 26.37,
+      "balance": 2940.69
+    },
+    {
+      "date": "2026-02-16",
+      "description": "ATM CASH HIGH ST",
+      "debit": 70,
+      "credit": null,
+      "balance": 2870.69
+    },
+    {
+      "date": "2026-02-17",
+      "description": "))) WAITROSE 617",
+      "debit": 108.44,
+      "credit": null,
+      "balance": 2762.25
+    },
+    {
+      "date": "2026-02-17",
+      "description": "VIS BOOTS 1182",
+      "debit": 22.53,
+      "credit": null,
+      "balance": 2739.72
+    },
+    {
+      "date": "2026-02-17",
+      "description": "VIS WAITROSE 617",
+      "debit": 97.02,
+      "credit": null,
+      "balance": 2642.7
+    },
+    {
+      "date": "2026-02-17",
+      "description": "DD TV LICENCE MBP",
+      "debit": 14.25,
+      "credit": null,
+      "balance": 2628.45
+    },
+    {
+      "date": "2026-02-17",
+      "description": "VIS JUST EAT",
+      "debit": 30.59,
+      "credit": null,
+      "balance": 2597.86
+    },
+    {
+      "date": "2026-02-17",
+      "description": "SO J EXAMPLE SAVINGS POT",
+      "debit": 50,
+      "credit": null,
+      "balance": 2547.86
+    },
+    {
+      "date": "2026-02-18",
+      "description": "DD PUREGYM",
+      "debit": 24.99,
+      "credit": null,
+      "balance": 2522.87
+    },
+    {
+      "date": "2026-02-18",
+      "description": "BP M PATEL FLAT BILLS",
+      "debit": 20.89,
+      "credit": null,
+      "balance": 2501.98
+    },
+    {
+      "date": "2026-02-18",
+      "description": "VIS TESCO STORES 3021",
+      "debit": 32.86,
+      "credit": null,
+      "balance": 2469.12
+    },
+    {
+      "date": "2026-02-19",
+      "description": "BP R CHEN FLAT BILLS",
+      "debit": 285.08,
+      "credit": null,
+      "balance": 2184.04
+    },
+    {
+      "date": "2026-02-20",
+      "description": "VIS M&S SIMPLY FOOD ISLINGTON",
+      "debit": 10.31,
+      "credit": null,
+      "balance": 2173.73
+    },
+    {
+      "date": "2026-02-20",
+      "description": "))) JUST EAT",
+      "debit": 17.51,
+      "credit": null,
+      "balance": 2156.22
+    },
+    {
+      "date": "2026-02-21",
+      "description": "))) TRAINLINE",
+      "debit": 51.42,
+      "credit": null,
+      "balance": 2104.8
+    },
+    {
+      "date": "2026-02-21",
+      "description": "DD TV LICENCE MBP",
+      "debit": 14.25,
+      "credit": null,
+      "balance": 2090.55
+    },
+    {
+      "date": "2026-02-22",
+      "description": "CR S OKAFOR TICKETS",
+      "debit": null,
+      "credit": 150.2,
+      "balance": 2240.75
+    },
+    {
+      "date": "2026-02-22",
+      "description": "))) TESCO STORES 3021",
+      "debit": 53.23,
+      "credit": null,
+      "balance": 2187.52
+    },
+    {
+      "date": "2026-02-22",
+      "description": "VIS GREGGS CAMDEN TOWN",
+      "debit": 2.73,
+      "credit": null,
+      "balance": 2184.79
+    },
+    {
+      "date": "2026-02-23",
+      "description": "VIS TRAINLINE ISLINGTON",
+      "debit": 14.15,
+      "credit": null,
+      "balance": 2170.64
+    },
+    {
+      "date": "2026-02-23",
+      "description": "))) PRET A MANGER CAMDEN TOWN",
+      "debit": 8.18,
+      "credit": null,
+      "balance": 2162.46
+    },
+    {
+      "date": "2026-02-24",
+      "description": "VIS TRAINLINE",
+      "debit": 108.4,
+      "credit": null,
+      "balance": 2054.06
+    },
+    {
+      "date": "2026-02-24",
+      "description": "BP S OKAFOR FLAT BILLS",
+      "debit": 145.2,
+      "credit": null,
+      "balance": 1908.86
+    },
+    {
+      "date": "2026-02-24",
+      "description": "VIS BOOTS 1182",
+      "debit": 15.93,
+      "credit": null,
+      "balance": 1892.93
+    },
+    {
+      "date": "2026-02-25",
+      "description": "))) DELIVEROO",
+      "debit": 16.31,
+      "credit": null,
+      "balance": 1876.62
+    },
+    {
+      "date": "2026-02-25",
+      "description": "))) GREGGS CAMDEN TOWN",
+      "debit": 2.91,
+      "credit": null,
+      "balance": 1873.71
+    },
+    {
+      "date": "2026-02-25",
+      "description": "VIS AMAZON.CO.UK*1X2Y3",
+      "debit": 23.59,
+      "credit": null,
+      "balance": 1850.12
+    },
+    {
+      "date": "2026-02-25",
+      "description": "VIS TFL TRAVEL CH",
+      "debit": 3.21,
+      "credit": null,
+      "balance": 1846.91
+    },
+    {
+      "date": "2026-02-25",
+      "description": "))) NANDOS",
+      "debit": 52.34,
+      "credit": null,
+      "balance": 1794.57
+    },
+    {
+      "date": "2026-02-26",
+      "description": "ATM CASH HIGH ST",
+      "debit": 180,
+      "credit": null,
+      "balance": 1614.57
+    },
+    {
+      "date": "2026-02-26",
+      "description": "VIS JUST EAT",
+      "debit": 20.98,
+      "credit": null,
+      "balance": 1593.59
+    },
+    {
+      "date": "2026-02-26",
+      "description": "ATM CASH STATION RD",
+      "debit": 140,
+      "credit": null,
+      "balance": 1453.59
+    },
+    {
+      "date": "2026-02-26",
+      "description": "))) JUST EAT KINGS CROSS",
+      "debit": 16.86,
+      "credit": null,
+      "balance": 1436.73
+    },
+    {
+      "date": "2026-02-27",
+      "description": "BP S OKAFOR HOLIDAY DEPOSIT REF 155263",
+      "debit": 229.57,
+      "credit": null,
+      "balance": 1207.16
+    },
+    {
+      "date": "2026-02-27",
+      "description": "BP M PATEL CONCERT TICKETS REF 553788",
+      "debit": 230.7,
+      "credit": null,
+      "balance": 976.46
+    },
+    {
+      "date": "2026-02-27",
+      "description": "))) JUST EAT LONDON",
+      "debit": 36.88,
+      "credit": null,
+      "balance": 939.58
+    },
+    {
+      "date": "2026-02-28",
+      "description": "VIS DELIVEROO",
+      "debit": 38.26,
+      "credit": null,
+      "balance": 901.32
+    },
+    {
+      "date": "2026-02-28",
+      "description": "DD SKY DIGITAL",
+      "debit": 58.76,
+      "credit": null,
+      "balance": 842.56
+    },
+    {
+      "date": "2026-02-28",
+      "description": "BP R CHEN FLAT BILLS",
+      "debit": 115.92,
+      "credit": null,
+      "balance": 726.64
+    },
+    {
+      "date": "2026-02-28",
+      "description": "))) TFL TRAVEL CH",
+      "debit": 6.72,
+      "credit": null,
+      "balance": 719.92
+    },
+    {
+      "date": "2026-02-28",
+      "description": "CR ACME LTD SALARY",
+      "debit": null,
+      "credit": 2821.2,
+      "balance": 3541.12
+    },
+    {
+      "date": "2026-02-28",
+      "description": "VIS JUST EAT",
+      "debit": 25.01,
+      "credit": null,
+      "balance": 3516.11
+    },
+    {
+      "date": "2026-02-28",
+      "description": "))) SAINSBURYS S/MKT KINGS CROSS",
+      "debit": 18.26,
+      "credit": null,
+      "balance": 3497.85
+    },
+    {
+      "date": "2026-03-01",
+      "description": "))) SAINSBURYS S/MKT ISLINGTON",
+      "debit": 45.19,
+      "credit": null,
+      "balance": 3452.66
+    },
+    {
+      "date": "2026-03-01",
+      "description": "SO HOLMES LETTINGS RENT",
+      "debit": 1250,
+      "credit": null,
+      "balance": 2202.66
+    },
+    {
+      "date": "2026-03-02",
+      "description": "))) BOOTS 1182",
+      "debit": 7.26,
+      "credit": null,
+      "balance": 2195.4
+    },
+    {
+      "date": "2026-03-02",
+      "description": "))) AMAZON.CO.UK*1X2Y3",
+      "debit": 96.55,
+      "credit": null,
+      "balance": 2098.85
+    },
+    {
+      "date": "2026-03-03",
+      "description": "ATM CASH CAMDEN TOWN",
+      "debit": 100,
+      "credit": null,
+      "balance": 1998.85
+    },
+    {
+      "date": "2026-03-03",
+      "description": "))) TRAINLINE ISLINGTON",
+      "debit": 25.79,
+      "credit": null,
+      "balance": 1973.06
+    },
+    {
+      "date": "2026-03-04",
+      "description": "VIS DELIVEROO",
+      "debit": 20.52,
+      "credit": null,
+      "balance": 1952.54
+    },
+    {
+      "date": "2026-03-04",
+      "description": "VIS TFL TRAVEL CH KINGS CROSS",
+      "debit": 10.51,
+      "credit": null,
+      "balance": 1942.03
+    },
+    {
+      "date": "2026-03-04",
+      "description": "DD SKY DIGITAL REF 205454285",
+      "debit": 36.94,
+      "credit": null,
+      "balance": 1905.09
+    },
+    {
+      "date": "2026-03-05",
+      "description": "))) SAINSBURYS S/MKT",
+      "debit": 8.88,
+      "credit": null,
+      "balance": 1896.21
+    },
+    {
+      "date": "2026-03-05",
+      "description": "VIS TFL TRAVEL CH LONDON",
+      "debit": 8.18,
+      "credit": null,
+      "balance": 1888.03
+    },
+    {
+      "date": "2026-03-06",
+      "description": "VIS WAITROSE 617 CAMDEN TOWN",
+      "debit": 75.48,
+      "credit": null,
+      "balance": 1812.55
+    },
+    {
+      "date": "2026-03-07",
+      "description": "))) NANDOS",
+      "debit": 15.91,
+      "credit": null,
+      "balance": 1796.64
+    },
+    {
+      "date": "2026-03-07",
+      "description": "VIS M&S SIMPLY FOOD KINGS CROSS",
+      "debit": 8.5,
+      "credit": null,
+      "balance": 1788.14
+    },
+    {
+      "date": "2026-03-07",
+      "description": "ATM CASH STATION RD",
+      "debit": 120,
+      "credit": null,
+      "balance": 1668.14
+    },
+    {
+      "date": "2026-03-08",
+      "description": "))) DELIVEROO",
+      "debit": 34.44,
+      "credit": null,
+      "balance": 1633.7
+    },
+    {
+      "date": "2026-03-08",
+      "description": "VIS BOOTS 1182",
+      "debit": 40.69,
+      "credit": null,
+      "balance": 1593.01
+    },
+    {
+      "date": "2026-03-08",
+      "description": "))) TRAINLINE",
+      "debit": 123.16,
+      "credit": null,
+      "balance": 1469.85
+    },
+    {
+      "date": "2026-03-09",
+      "description": "DD THAMES WATER",
+      "debit": 33.98,
+      "credit": null,
+      "balance": 1435.87
+    },
+    {
+      "date": "2026-03-09",
+      "description": "BP S OKAFOR FLAT BILLS",
+      "debit": 277.62,
+      "credit": null,
+      "balance": 1158.25
+    },
+    {
+      "date": "2026-03-09",
+      "description": "SO J EXAMPLE SAVINGS POT",
+      "debit": 200,
+      "credit": null,
+      "balance": 958.25
+    },
+    {
+      "date": "2026-03-09",
+      "description": "VIS DELIVEROO",
+      "debit": 24.38,
+      "credit": null,
+      "balance": 933.87
+    }
+  ]
+}

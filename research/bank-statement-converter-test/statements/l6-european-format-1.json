@@ -1,0 +1,148 @@
+{
+  "id": "l6-european-format-1",
+  "layout": "L6",
+  "layoutName": "European number format",
+  "synthetic": true,
+  "bank": "Example Savings Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "pages": 1,
+  "paper": "A4",
+  "fontRequested": "Helvetica, Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Helvetica",
+      "glyphs": 1003
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 2716.78,
+  "closingBalance": 4367.05,
+  "balanceKind": "account balance",
+  "transactionCount": 17,
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "description": "Standing order Rent Hausverwaltung Klein",
+      "debit": 980,
+      "credit": null,
+      "balance": 1736.78
+    },
+    {
+      "date": "2026-01-01",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 40.35,
+      "credit": null,
+      "balance": 1696.43
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 44.09,
+      "credit": null,
+      "balance": 1652.34
+    },
+    {
+      "date": "2026-01-03",
+      "description": "SEPA direct debit Fitnessclub Aktiv",
+      "debit": 29.9,
+      "credit": null,
+      "balance": 1622.44
+    },
+    {
+      "date": "2026-01-04",
+      "description": "SEPA direct debit Fitnessclub Aktiv",
+      "debit": 29.9,
+      "credit": null,
+      "balance": 1592.54
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 31.18,
+      "credit": null,
+      "balance": 1561.36
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 19.49,
+      "credit": null,
+      "balance": 1541.87
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Card payment Modehaus Weber",
+      "debit": 104.27,
+      "credit": null,
+      "balance": 1437.6
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 31.22,
+      "credit": null,
+      "balance": 1406.38
+    },
+    {
+      "date": "2026-01-12",
+      "description": "SEPA direct debit Versicherung Adler AG",
+      "debit": 62.17,
+      "credit": null,
+      "balance": 1344.21
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 11.3,
+      "credit": null,
+      "balance": 1332.91
+    },
+    {
+      "date": "2026-01-17",
+      "description": "SEPA direct debit Mobilfunk Nord GmbH",
+      "debit": 29.94,
+      "credit": null,
+      "balance": 1302.97
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 46.72,
+      "credit": null,
+      "balance": 1256.25
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Transfer from Lukas Becker",
+      "debit": null,
+      "credit": 31.4,
+      "balance": 1287.65
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Salary Acme GmbH",
+      "debit": null,
+      "credit": 3182.91,
+      "balance": 4470.56
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 38.25,
+      "credit": null,
+      "balance": 4432.31
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Transfer to Mia Wagner",
+      "debit": 65.26,
+      "credit": null,
+      "balance": 4367.05
+    }
+  ]
+}

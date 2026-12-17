@@ -40,6 +40,7 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
   { path: "/resources/blogs", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-08-08" },
   { path: "/tools/which-ocr", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-10-08" },
   { path: "/tools/free-ocr", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-17" },
+  { path: "/tools/bank-statement-converter", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-17" },
   ...OCR_LANGUAGE_PAGES.map((p) => ({ path: `/tools/${p.slug}`, priority: 0.7, changeFrequency: "monthly" as const, lastModified: "2026-12-17" })),
   { path: "/pricing", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-10-28" },
   { path: "/about", priority: 0.6, changeFrequency: "monthly", lastModified: "2026-11-25" },

@@ -48,7 +48,7 @@ const FAQS = [
   {
     question: "Does it keep tables and layout?",
     answer:
-      "No. You get plain text. Columns and tables usually come out as lines of text in reading order, so a bank statement or invoice table will need cleanup. Extracting tables reliably needs a document AI tool, which reads structure as well as characters.",
+      "No. You get plain text. Columns and tables usually come out as lines of text in reading order, so a bank statement or invoice table will need cleanup. For a digital bank statement PDF, our free bank statement converter (docsapi.co/tools/bank-statement-converter) pulls the transactions into Excel instead. Extracting tables from scans reliably needs a document AI tool, which reads structure as well as characters.",
   },
   {
     question: "Why is my text wrong or full of strange characters?",
@@ -240,6 +240,9 @@ export default function FreeOcrPage() {
               fields, and you can see how it compares in the <Link href="/resources/blogs/aws-textract-vs-docsapi">AWS Textract comparison</Link> and
               on the <Link href="/products">products page</Link>. If your text keeps coming out wrong, the guide to{" "}
               <Link href="/resources/blogs/ocr-pdf-honest-guide">OCR from 4 million pages a month</Link> explains why and what to try.
+              If the table you need is a bank statement downloaded as a PDF, the free{" "}
+              <Link href="/tools/bank-statement-converter">bank statement converter</Link> pulls the transactions into Excel
+              without OCR.
             </p>
 
             <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">Frequently asked questions</h2>

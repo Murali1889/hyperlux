@@ -1,0 +1,435 @@
+{
+  "id": "l1-us-checking-2",
+  "layout": "L1",
+  "layoutName": "US checking",
+  "synthetic": true,
+  "bank": "Sample Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-03-01",
+    "end": "2026-03-31"
+  },
+  "pages": 2,
+  "paper": "Letter",
+  "fontRequested": "Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Arial",
+      "glyphs": 3542
+    }
+  ],
+  "notes": "$ sign on every amount",
+  "order": "oldest-first",
+  "openingBalance": 4142.39,
+  "closingBalance": 3699.62,
+  "balanceKind": "account balance",
+  "transactionCount": 58,
+  "transactions": [
+    {
+      "date": "2026-03-01",
+      "description": "Check #1043",
+      "debit": 88.29,
+      "credit": null,
+      "balance": 4054.1
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Check #1042",
+      "debit": 782.57,
+      "credit": null,
+      "balance": 3271.53
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Online Payment Example Property Mgmt Rent",
+      "debit": 1850,
+      "credit": null,
+      "balance": 1421.53
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 500,
+      "credit": null,
+      "balance": 921.53
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Card Refund Amazon Mktpl*2K4L91Q03 Amzn.com/bill WA",
+      "debit": null,
+      "credit": 74.62,
+      "balance": 996.15
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Card Purchase Panera Bread #204417 Austin TX",
+      "debit": 13.4,
+      "credit": null,
+      "balance": 982.75
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Zelle Payment From Taylor Brooks Conf# 27MHUAA8",
+      "debit": null,
+      "credit": 98.65,
+      "balance": 1081.4
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 50,
+      "credit": null,
+      "balance": 1031.4
+    },
+    {
+      "date": "2026-03-04",
+      "description": "Card Purchase CVS/Pharmacy #07713 Austin TX",
+      "debit": 24.64,
+      "credit": null,
+      "balance": 1006.76
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 50,
+      "credit": null,
+      "balance": 956.76
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Card Purchase 03/04 Target T-1842 Austin TX",
+      "debit": 19.79,
+      "credit": null,
+      "balance": 936.97
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 200,
+      "credit": null,
+      "balance": 736.97
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Direct Deposit Acme Corp Payroll",
+      "debit": null,
+      "credit": 2967.41,
+      "balance": 3704.38
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Card Purchase H-E-B #612 Austin TX",
+      "debit": 193.78,
+      "credit": null,
+      "balance": 3510.6
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Card Purchase 03/05 Uber *Trip Help.uber.com CA",
+      "debit": 19.26,
+      "credit": null,
+      "balance": 3491.34
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Card Purchase DoorDash*Thai Basil San Francisco CA",
+      "debit": 35.2,
+      "credit": null,
+      "balance": 3456.14
+    },
+    {
+      "date": "2026-03-07",
+      "description": "ACH Debit Student Loan Servicing",
+      "debit": 210,
+      "credit": null,
+      "balance": 3246.14
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Card Purchase 03/05 CVS/Pharmacy #07713 Austin TX",
+      "debit": 66.03,
+      "credit": null,
+      "balance": 3180.11
+    },
+    {
+      "date": "2026-03-08",
+      "description": "Card Purchase Walgreens #11871 Austin TX",
+      "debit": 39.31,
+      "credit": null,
+      "balance": 3140.8
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Card Purchase Target T-1842 Austin TX",
+      "debit": 22.08,
+      "credit": null,
+      "balance": 3118.72
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Card Purchase Amazon Mktpl*2K4L91Q03 Amzn.com/bill WA",
+      "debit": 34.98,
+      "credit": null,
+      "balance": 3083.74
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Card Purchase CVS/Pharmacy #07713 Austin TX",
+      "debit": 45.8,
+      "credit": null,
+      "balance": 3037.94
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Mobile Deposit Ref 235277",
+      "debit": null,
+      "credit": 415.9,
+      "balance": 3453.84
+    },
+    {
+      "date": "2026-03-12",
+      "description": "Card Purchase Whole Foods Market #10234 Austin TX",
+      "debit": 159.27,
+      "credit": null,
+      "balance": 3294.57
+    },
+    {
+      "date": "2026-03-13",
+      "description": "Card Purchase 03/12 DoorDash*Thai Basil San Francisco CA",
+      "debit": 50.8,
+      "credit": null,
+      "balance": 3243.77
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Zelle Payment From Chris Nguyen Conf# 2XBUYCMM",
+      "debit": null,
+      "credit": 104.32,
+      "balance": 3348.09
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Card Purchase Starbucks Store 08812 Austin TX",
+      "debit": 13.16,
+      "credit": null,
+      "balance": 3334.93
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Zelle Payment From Chris Nguyen Conf# WSULHBJU",
+      "debit": null,
+      "credit": 28.32,
+      "balance": 3363.25
+    },
+    {
+      "date": "2026-03-14",
+      "description": "ATM Withdrawal 1200 S Congress Ave Austin TX",
+      "debit": 60,
+      "credit": null,
+      "balance": 3303.25
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Card Purchase Chipotle 1971 Austin TX",
+      "debit": 20.12,
+      "credit": null,
+      "balance": 3283.13
+    },
+    {
+      "date": "2026-03-15",
+      "description": "Zelle Payment To Alex Rivera Conf# 2FAGNK7Y",
+      "debit": 245.41,
+      "credit": null,
+      "balance": 3037.72
+    },
+    {
+      "date": "2026-03-16",
+      "description": "Card Purchase Shell Oil 57442389 Round Rock TX",
+      "debit": 50.4,
+      "credit": null,
+      "balance": 2987.32
+    },
+    {
+      "date": "2026-03-16",
+      "description": "Card Purchase 03/16 Walgreens #11871 Austin TX",
+      "debit": 17.74,
+      "credit": null,
+      "balance": 2969.58
+    },
+    {
+      "date": "2026-03-16",
+      "description": "Card Purchase Chevron 0204417 Austin TX",
+      "debit": 41.23,
+      "credit": null,
+      "balance": 2928.35
+    },
+    {
+      "date": "2026-03-16",
+      "description": "Card Purchase 03/15 Costco Whse #0681 Austin TX",
+      "debit": 65.16,
+      "credit": null,
+      "balance": 2863.19
+    },
+    {
+      "date": "2026-03-18",
+      "description": "ACH Debit Student Loan Servicing",
+      "debit": 210,
+      "credit": null,
+      "balance": 2653.19
+    },
+    {
+      "date": "2026-03-19",
+      "description": "Mobile Deposit Ref 424701",
+      "debit": null,
+      "credit": 1199.71,
+      "balance": 3852.9
+    },
+    {
+      "date": "2026-03-19",
+      "description": "Direct Deposit Acme Corp Payroll",
+      "debit": null,
+      "credit": 2967.41,
+      "balance": 6820.31
+    },
+    {
+      "date": "2026-03-20",
+      "description": "ACH Debit Lone Star Auto Insurance",
+      "debit": 116.59,
+      "credit": null,
+      "balance": 6703.72
+    },
+    {
+      "date": "2026-03-20",
+      "description": "ATM Withdrawal 1200 S Congress Ave Austin TX",
+      "debit": 60,
+      "credit": null,
+      "balance": 6643.72
+    },
+    {
+      "date": "2026-03-21",
+      "description": "Card Purchase DoorDash*Thai Basil San Francisco CA",
+      "debit": 29.98,
+      "credit": null,
+      "balance": 6613.74
+    },
+    {
+      "date": "2026-03-21",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 200,
+      "credit": null,
+      "balance": 6413.74
+    },
+    {
+      "date": "2026-03-23",
+      "description": "Card Purchase Shell Oil 57442389 Round Rock TX",
+      "debit": 37.44,
+      "credit": null,
+      "balance": 6376.3
+    },
+    {
+      "date": "2026-03-25",
+      "description": "Card Purchase 03/25 Uber *Trip Help.uber.com CA",
+      "debit": 17.72,
+      "credit": null,
+      "balance": 6358.58
+    },
+    {
+      "date": "2026-03-25",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 500,
+      "credit": null,
+      "balance": 5858.58
+    },
+    {
+      "date": "2026-03-25",
+      "description": "Card Purchase Panera Bread #204417 Austin TX",
+      "debit": 9.05,
+      "credit": null,
+      "balance": 5849.53
+    },
+    {
+      "date": "2026-03-26",
+      "description": "Card Purchase Starbucks Store 08812 Austin TX",
+      "debit": 4.33,
+      "credit": null,
+      "balance": 5845.2
+    },
+    {
+      "date": "2026-03-26",
+      "description": "Card Purchase 03/26 Home Depot #6538 Austin TX",
+      "debit": 330.78,
+      "credit": null,
+      "balance": 5514.42
+    },
+    {
+      "date": "2026-03-27",
+      "description": "Card Purchase Starbucks Store 08812 Austin TX",
+      "debit": 12.95,
+      "credit": null,
+      "balance": 5501.47
+    },
+    {
+      "date": "2026-03-28",
+      "description": "ACH Debit Comcast Cable Comm",
+      "debit": 84.9,
+      "credit": null,
+      "balance": 5416.57
+    },
+    {
+      "date": "2026-03-28",
+      "description": "Card Purchase Trader Joe's #552 Austin TX",
+      "debit": 141.96,
+      "credit": null,
+      "balance": 5274.61
+    },
+    {
+      "date": "2026-03-29",
+      "description": "ATM Withdrawal 1200 S Congress Ave Austin TX",
+      "debit": 200,
+      "credit": null,
+      "balance": 5074.61
+    },
+    {
+      "date": "2026-03-29",
+      "description": "Online Transfer to Savings xxxx6620",
+      "debit": 350,
+      "credit": null,
+      "balance": 4724.61
+    },
+    {
+      "date": "2026-03-30",
+      "description": "Zelle Payment To Maria Lopez Conf# EALV4KYT",
+      "debit": 153.14,
+      "credit": null,
+      "balance": 4571.47
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Card Purchase 03/30 Whole Foods Market #10234 Austin TX",
+      "debit": 50.42,
+      "credit": null,
+      "balance": 4521.05
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Interest Payment",
+      "debit": null,
+      "credit": 2.1,
+      "balance": 4523.15
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Zelle Payment To Jordan Lee Conf# YXWRZJGQ",
+      "debit": 172.09,
+      "credit": null,
+      "balance": 4351.06
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Check #1041",
+      "debit": 651.44,
+      "credit": null,
+      "balance": 3699.62
+    }
+  ]
+}

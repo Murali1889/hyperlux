@@ -1,0 +1,519 @@
+{
+  "id": "l6-european-format-2",
+  "layout": "L6",
+  "layoutName": "European number format",
+  "synthetic": true,
+  "bank": "Example Savings Bank",
+  "accountHolder": "Jane Example",
+  "statementPeriod": {
+    "start": "2026-02-01",
+    "end": "2026-03-31"
+  },
+  "pages": 2,
+  "paper": "A4",
+  "fontRequested": "Helvetica, Arial, sans-serif",
+  "fontsUsed": [
+    {
+      "family": "Helvetica",
+      "glyphs": 3760
+    }
+  ],
+  "notes": null,
+  "order": "oldest-first",
+  "openingBalance": 5045.19,
+  "closingBalance": 6780.82,
+  "balanceKind": "account balance",
+  "transactionCount": 70,
+  "transactions": [
+    {
+      "date": "2026-02-01",
+      "description": "Card payment Modehaus Weber",
+      "debit": 41.15,
+      "credit": null,
+      "balance": 5004.04
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Standing order Rent Hausverwaltung Klein",
+      "debit": 980,
+      "credit": null,
+      "balance": 4024.04
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer from Lukas Becker",
+      "debit": null,
+      "credit": 29.26,
+      "balance": 4053.3
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 3.59,
+      "credit": null,
+      "balance": 4049.71
+    },
+    {
+      "date": "2026-02-07",
+      "description": "Card payment REWE Markt Musterstadt",
+      "debit": 10.57,
+      "credit": null,
+      "balance": 4039.14
+    },
+    {
+      "date": "2026-02-11",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 15.42,
+      "credit": null,
+      "balance": 4023.72
+    },
+    {
+      "date": "2026-02-11",
+      "description": "SEPA direct debit Streamingdienst Kino+",
+      "debit": 9.99,
+      "credit": null,
+      "balance": 4013.73
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Transfer from Lukas Becker",
+      "debit": null,
+      "credit": 145.91,
+      "balance": 4159.64
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 10.77,
+      "credit": null,
+      "balance": 4148.87
+    },
+    {
+      "date": "2026-02-12",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 13.46,
+      "credit": null,
+      "balance": 4135.41
+    },
+    {
+      "date": "2026-02-13",
+      "description": "SEPA direct debit Stadtwerke Musterstadt",
+      "debit": 70.11,
+      "credit": null,
+      "balance": 4065.3
+    },
+    {
+      "date": "2026-02-14",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 12.61,
+      "credit": null,
+      "balance": 4052.69
+    },
+    {
+      "date": "2026-02-16",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 8.34,
+      "credit": null,
+      "balance": 4044.35
+    },
+    {
+      "date": "2026-02-17",
+      "description": "SEPA direct debit Stadtwerke Musterstadt",
+      "debit": 61.64,
+      "credit": null,
+      "balance": 3982.71
+    },
+    {
+      "date": "2026-02-18",
+      "description": "SEPA direct debit Mobilfunk Nord GmbH",
+      "debit": 27.84,
+      "credit": null,
+      "balance": 3954.87
+    },
+    {
+      "date": "2026-02-19",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 33.38,
+      "credit": null,
+      "balance": 3921.49
+    },
+    {
+      "date": "2026-02-25",
+      "description": "Transfer from Mia Wagner",
+      "debit": null,
+      "credit": 22.75,
+      "balance": 3944.24
+    },
+    {
+      "date": "2026-02-26",
+      "description": "Transfer to Lukas Becker",
+      "debit": 119.99,
+      "credit": null,
+      "balance": 3824.25
+    },
+    {
+      "date": "2026-02-27",
+      "description": "SEPA direct debit Mobilfunk Nord GmbH",
+      "debit": 37.95,
+      "credit": null,
+      "balance": 3786.3
+    },
+    {
+      "date": "2026-02-27",
+      "description": "Transfer from Lukas Becker",
+      "debit": null,
+      "credit": 134.97,
+      "balance": 3921.27
+    },
+    {
+      "date": "2026-02-28",
+      "description": "Salary Acme GmbH",
+      "debit": null,
+      "credit": 2827.15,
+      "balance": 6748.42
+    },
+    {
+      "date": "2026-02-28",
+      "description": "Card payment REWE Markt Musterstadt",
+      "debit": 62.06,
+      "credit": null,
+      "balance": 6686.36
+    },
+    {
+      "date": "2026-02-28",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 13.3,
+      "credit": null,
+      "balance": 6673.06
+    },
+    {
+      "date": "2026-03-01",
+      "description": "SEPA direct debit Fitnessclub Aktiv",
+      "debit": 29.9,
+      "credit": null,
+      "balance": 6643.16
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Standing order Rent Hausverwaltung Klein",
+      "debit": 980,
+      "credit": null,
+      "balance": 5663.16
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 15.89,
+      "credit": null,
+      "balance": 5647.27
+    },
+    {
+      "date": "2026-03-02",
+      "description": "SEPA direct debit Versicherung Adler AG",
+      "debit": 59.92,
+      "credit": null,
+      "balance": 5587.35
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 7.14,
+      "credit": null,
+      "balance": 5580.21
+    },
+    {
+      "date": "2026-03-04",
+      "description": "Transfer from Lukas Becker",
+      "debit": null,
+      "credit": 67.31,
+      "balance": 5647.52
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 100,
+      "credit": null,
+      "balance": 5547.52
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 20,
+      "credit": null,
+      "balance": 5527.52
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Transfer to Jonas Hoffmann",
+      "debit": 74.79,
+      "credit": null,
+      "balance": 5452.73
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 140,
+      "credit": null,
+      "balance": 5312.73
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Refund Modehaus Weber",
+      "debit": null,
+      "credit": 92.48,
+      "balance": 5405.21
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Transfer to Mia Wagner",
+      "debit": 113.9,
+      "credit": null,
+      "balance": 5291.31
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Refund Modehaus Weber",
+      "debit": null,
+      "credit": 123.62,
+      "balance": 5414.93
+    },
+    {
+      "date": "2026-03-08",
+      "description": "Card payment Café Zentral",
+      "debit": 17.3,
+      "credit": null,
+      "balance": 5397.63
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Card payment Café Zentral",
+      "debit": 17.38,
+      "credit": null,
+      "balance": 5380.25
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 13.44,
+      "credit": null,
+      "balance": 5366.81
+    },
+    {
+      "date": "2026-03-10",
+      "description": "SEPA direct debit Streamingdienst Kino+",
+      "debit": 9.99,
+      "credit": null,
+      "balance": 5356.82
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 7.16,
+      "credit": null,
+      "balance": 5349.66
+    },
+    {
+      "date": "2026-03-12",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 7.04,
+      "credit": null,
+      "balance": 5342.62
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 13.69,
+      "credit": null,
+      "balance": 5328.93
+    },
+    {
+      "date": "2026-03-15",
+      "description": "Card payment Café Zentral",
+      "debit": 5.7,
+      "credit": null,
+      "balance": 5323.23
+    },
+    {
+      "date": "2026-03-16",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 7.78,
+      "credit": null,
+      "balance": 5315.45
+    },
+    {
+      "date": "2026-03-17",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 170,
+      "credit": null,
+      "balance": 5145.45
+    },
+    {
+      "date": "2026-03-19",
+      "description": "Card payment Modehaus Weber",
+      "debit": 28.68,
+      "credit": null,
+      "balance": 5116.77
+    },
+    {
+      "date": "2026-03-21",
+      "description": "Card payment Lidl Filiale 4471",
+      "debit": 6.02,
+      "credit": null,
+      "balance": 5110.75
+    },
+    {
+      "date": "2026-03-22",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 34.98,
+      "credit": null,
+      "balance": 5075.77
+    },
+    {
+      "date": "2026-03-22",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 6.01,
+      "credit": null,
+      "balance": 5069.76
+    },
+    {
+      "date": "2026-03-22",
+      "description": "Card payment Tankstelle Nord",
+      "debit": 73.92,
+      "credit": null,
+      "balance": 4995.84
+    },
+    {
+      "date": "2026-03-23",
+      "description": "Card payment REWE Markt Musterstadt",
+      "debit": 84.52,
+      "credit": null,
+      "balance": 4911.32
+    },
+    {
+      "date": "2026-03-23",
+      "description": "Transfer from Anna Fischer",
+      "debit": null,
+      "credit": 182.92,
+      "balance": 5094.24
+    },
+    {
+      "date": "2026-03-23",
+      "description": "Card payment Tankstelle Nord",
+      "debit": 84.8,
+      "credit": null,
+      "balance": 5009.44
+    },
+    {
+      "date": "2026-03-23",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 38.15,
+      "credit": null,
+      "balance": 4971.29
+    },
+    {
+      "date": "2026-03-24",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 35.25,
+      "credit": null,
+      "balance": 4936.04
+    },
+    {
+      "date": "2026-03-24",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 80,
+      "credit": null,
+      "balance": 4856.04
+    },
+    {
+      "date": "2026-03-24",
+      "description": "SEPA direct debit Fitnessclub Aktiv",
+      "debit": 29.9,
+      "credit": null,
+      "balance": 4826.14
+    },
+    {
+      "date": "2026-03-24",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 30,
+      "credit": null,
+      "balance": 4796.14
+    },
+    {
+      "date": "2026-03-25",
+      "description": "Card payment Tankstelle Nord",
+      "debit": 63.89,
+      "credit": null,
+      "balance": 4732.25
+    },
+    {
+      "date": "2026-03-26",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 43.66,
+      "credit": null,
+      "balance": 4688.59
+    },
+    {
+      "date": "2026-03-27",
+      "description": "Transfer to Mia Wagner",
+      "debit": 201.56,
+      "credit": null,
+      "balance": 4487.03
+    },
+    {
+      "date": "2026-03-28",
+      "description": "Salary Acme GmbH",
+      "debit": null,
+      "credit": 2827.15,
+      "balance": 7314.18
+    },
+    {
+      "date": "2026-03-29",
+      "description": "Cash withdrawal ATM Hauptbahnhof",
+      "debit": 240,
+      "credit": null,
+      "balance": 7074.18
+    },
+    {
+      "date": "2026-03-29",
+      "description": "Transfer to Mia Wagner",
+      "debit": 182.99,
+      "credit": null,
+      "balance": 6891.19
+    },
+    {
+      "date": "2026-03-30",
+      "description": "Card payment Café Zentral",
+      "debit": 4.39,
+      "credit": null,
+      "balance": 6886.8
+    },
+    {
+      "date": "2026-03-30",
+      "description": "Card payment Modehaus Weber",
+      "debit": 57.12,
+      "credit": null,
+      "balance": 6829.68
+    },
+    {
+      "date": "2026-03-30",
+      "description": "Card payment Drogerie Sonne",
+      "debit": 28.42,
+      "credit": null,
+      "balance": 6801.26
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Card payment Bäckerei Schäfer",
+      "debit": 7.61,
+      "credit": null,
+      "balance": 6793.65
+    },
+    {
+      "date": "2026-03-31",
+      "description": "Card payment Buchhandlung Lorenz",
+      "debit": 12.83,
+      "credit": null,
+      "balance": 6780.82
+    }
+  ]
+}
