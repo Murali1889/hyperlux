@@ -15,7 +15,7 @@ export const blog21: BlogPost = {
   content: `
     <p>Start OCR accounting with vendor invoices, then receipts, then bank statements, and put a check on every extracted total before anything posts to the ledger. Invoices are the highest-volume document and read well. Statements and photos need more review. In our 2026 benchmark of 1,700 real documents, accuracy ran from 76% on phone receipts to 97 to 99% on clean typed pages.</p>
 
-    <p>OCR is optical character recognition: software that reads an image of a document and returns its text and numbers as data. In accounting, that data becomes a bill, an expense or a bank transaction, instead of someone typing it.</p>
+    <p>OCR is optical character recognition: software that reads an image of a document and returns its text and numbers as data. In accounting, that data becomes a bill, an expense or a bank transaction, instead of someone typing it. For lending, audit and the rest of the finance function, see our guide to <a href="/resources/blogs/ocr-finance">OCR in finance</a>.</p>
 
     <h2>Which accounting documents should you automate first?</h2>
 

@@ -19,7 +19,9 @@ export const blog29: BlogPost = {
 
     <h2>What is OCR in finance?</h2>
 
-    <p>OCR in finance turns scanned invoices, PDF bank statements, photographed receipts and loan packets into structured data for AP, lending, ERP or audit systems. Finance work needs more than text. It needs transaction tables that run across pages, invoice line items, totals that reconcile, and a confidence score per field so doubtful values go to a person.</p>
+    <p>OCR in finance means using optical character recognition (that is what the letters OCR stand for) to turn scanned invoices, PDF bank statements, photographed receipts and loan packets into structured data for AP, lending, ERP or audit systems. Plain OCR gives you a block of text. Finance OCR gives you named fields and tables that your systems can check and post.</p>
+<p>Finance work needs more than text. It needs transaction tables that run across pages, invoice line items, totals that reconcile, and a confidence score per field so doubtful values go to a person.</p>
+<p>So when people say "finance OCR software" they usually mean the whole job, reading plus checking, which vendors also sell as intelligent document processing. The reading part is now cheap. The cost and the risk sit in the checks, which is why most of this guide is about accuracy by document type and how to test it.</p>
 
     <h2>How does a finance OCR pipeline work?</h2>
 
@@ -85,7 +87,21 @@ export const blog29: BlogPost = {
 
     <p>At a few hundred documents a month, setup cost can exceed the savings. A script around free Tesseract plus your own validation may be enough there.</p>
 
-    <h2>How do you choose a finance OCR vendor?</h2>
+    <h2>Which finance OCR software is there?</h2>
+<p>Finance OCR software comes in five kinds. They differ less in how well they read than in how much of the checking, approval and posting they do for you.</p>
+<table>
+<thead><tr><th>Kind</th><th>Examples</th><th>How it is priced</th><th>Fits</th></tr></thead>
+<tbody>
+<tr><td>Cloud document APIs</td><td>AWS Textract AnalyzeExpense, Azure prebuilt invoice model, Google Document AI Invoice Parser, Mindee, DocsAPI</td><td>Per page or per document: $10 per 1,000 pages on AWS and Azure, $0.10 per document of up to 10 pages on Google, Mindee from $44 a month for 6,000 page credits, DocsAPI from $0.02 per page with classification and tables included</td><td>Teams with developers who will build the checks, review queue and posting</td></tr>
+<tr><td>AP automation suites</td><td>BILL, Melio, Tipalti, AvidXchange, Basware, Coupa</td><td>Per user, per payment, per invoice or by quote. BILL starts at $49 per user a month and Tipalti's AP plans at $99 a month</td><td>Finance teams that want intake, approvals and payments in one product</td></tr>
+<tr><td>Capture built into your ERP</td><td>NetSuite Bill Capture and similar features</td><td>Part of the ERP subscription</td><td>Modest invoice volume on that ERP. Oracle lists Bill Capture as US only, and a person confirms each bill</td></tr>
+<tr><td>Lending and statement specialists</td><td>Ocrolus</td><td>By quote</td><td>Lenders who want statement analysis delivered as a service</td></tr>
+<tr><td>Open-source engines</td><td>Tesseract, PaddleOCR</td><td>Free to use; you pay in engineering time and servers</td><td>Clean documents at low volume, or teams that want full control</td></tr>
+</tbody>
+</table>
+<p>These are list prices from the vendors' own pages: the APIs read on September 28, 2026 and the AP suites on October 22, 2026. They change, so check them before you buy, and remember that DocsAPI is our product. Our <a href="/resources/blogs/invoice-ocr-api">invoice OCR API comparison</a> sets the APIs side by side by field name, limits and price, and our <a href="/resources/blogs/paddleocr-vs-tesseract-vs-docsapi">PaddleOCR vs Tesseract test</a> shows what the free engines get wrong on receipts and tables. If you mainly need statements in a spreadsheet, our free <a href="/tools/bank-statement-converter">bank statement converter</a> handles digital PDFs in the browser. Bookkeeping and month-end work have their own guide: <a href="/resources/blogs/ocr-accounting">OCR for accounting</a>.</p>
+
+<h2>How do you choose a finance OCR vendor?</h2>
 
     <p>Test on your worst real documents, not the vendor's demo files. Five checks separate a usable tool from a good demo.</p>
 
@@ -140,9 +156,9 @@ export const blog29: BlogPost = {
   category: "AI Document Intelligence",
   date: "June 25, 2026",
   datePublished: "2026-06-25T00:00:00.000Z",
-  dateModified: "2026-11-30T00:00:00.000Z",
-  last_updated: "November 30, 2026",
-  readTime: "9 min read",
+  dateModified: "2026-12-21T00:00:00.000Z",
+  last_updated: "December 21, 2026",
+  readTime: "10 min read",
   author: nupuraUghade,
   primary_keyword: "ocr finance",
   secondary_keywords: [
