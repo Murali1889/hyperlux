@@ -211,7 +211,7 @@ export const post: BlogPost = {
       <thead><tr><th>Type</th><th>Examples</th><th>Good when</th><th>Watch out for</th></tr></thead>
       <tbody>
         <tr><td>Built into the target system</td><td>NetSuite Bill Capture, Dynamics 365 receipt capture, Salesforce Intelligent Document Reader</td><td>You use one system and want the fewest moving parts</td><td>Limits. Oracle says Bill Capture is US only, takes PDFs up to 30 pages, 8 MB per file, one bill per file, and a person clicks Create Bill. Dynamics reads three receipt fields.</td></tr>
-        <tr><td>AP or expense platform</td><td>Tools compared in our <a href="/resources/blogs/best-ocr-software-for-accounts-payable">AP software guide</a></td><td>You want intake, approval and payment in one product</td><td>Which objects and fields it writes to your ERP. Vendors advertise very high touchless rates, so test yours on your own invoices.</td></tr>
+        <tr><td>AP or expense platform</td><td>Tools compared in our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a></td><td>You want intake, approval and payment in one product</td><td>Which objects and fields it writes to your ERP. Vendors advertise very high touchless rates, so test yours on your own invoices.</td></tr>
         <tr><td>OCR or document AI API</td><td>AWS Textract, Google Document AI, DocsAPI</td><td>You have developers, unusual documents or high volume</td><td>You write validation, mapping, posting and the exception queue. Costs: <a href="/resources/blogs/invoice-ocr-pricing-models">how invoice OCR pricing models compare</a>.</td></tr>
       </tbody>
     </table>

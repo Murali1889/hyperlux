@@ -31,7 +31,7 @@ export const post: BlogPost = {
       </tbody>
     </table>
 
-    <p>When a vendor quotes one accuracy figure, ask which step it measures. Classify each file before reading it. Statements, tax forms and packing slips land in the same inbox, and treating them as invoices creates bad bills (<a href="/resources/blogs/document-classification-software">document classification software</a>). To choose a tool, our <a href="/resources/blogs/best-ocr-software-for-accounts-payable">accounts payable (AP) buyer's guide</a> compares 8 of them, and <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR</a> gives the wider overview.</p>
+    <p>When a vendor quotes one accuracy figure, ask which step it measures. Classify each file before reading it. Statements, tax forms and packing slips land in the same inbox, and treating them as invoices creates bad bills (<a href="/resources/blogs/document-classification-software">document classification software</a>). To choose a tool, our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> compares 8 of them and covers the wider AP workflow.</p>
 
     <h2>How are invoices, receipts, purchase orders and delivery notes different for OCR?</h2>
 
@@ -196,7 +196,7 @@ out_deg.txt | line rows read: 2 | ['lines sum to 416.70, subtotal says 431.70']<
     <h2>What to do next</h2>
 
     <ul>
-      <li><strong>Invoices arrive by email as PDFs:</strong> try the capture feature in your accounting or AP tool on your 20 messiest invoices, then the <a href="/resources/blogs/best-ocr-software-for-accounts-payable">AP buyer's guide</a> if it falls short. Roll out supplier by supplier, only as fast as reviewers clear exceptions.</li>
+      <li><strong>Invoices arrive by email as PDFs:</strong> try the capture feature in your accounting or AP tool on your 20 messiest invoices, then the tool comparison in our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> if it falls short. Roll out supplier by supplier, only as fast as reviewers clear exceptions.</li>
       <li><strong>You have a paper backlog:</strong> follow the checklist above, and archive paid invoices as searchable PDFs instead of extracting every line.</li>
       <li><strong>Your problem is expense receipts:</strong> trial receipt capture on real phone photos from your staff, in your languages.</li>
       <li><strong>Customers email you purchase orders:</strong> extract the must-have fields (PO number, item codes, quantities, dates), build the code mapping, and route anything unmapped to a person.</li>

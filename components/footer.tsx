@@ -69,11 +69,6 @@ export default function Footer() {
             <h3 className="text-white font-bold mb-4">Popular Guides</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="/resources/blogs/best-ocr-software-for-accounts-payable" className="text-gray-400 hover:text-white transition-colors">
-                  Best OCR software for AP
-                </Link>
-              </li>
-              <li>
                 <Link href="/resources/blogs/accounts-payable-ocr" className="text-gray-400 hover:text-white transition-colors">
                   Accounts payable OCR
                 </Link>

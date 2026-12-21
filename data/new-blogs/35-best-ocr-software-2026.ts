@@ -39,7 +39,7 @@ export const blog35: BlogPost = {
     <p>A newer option is Cohere Parse 5.1, released December 16, 2026. It turns page images into Markdown in 80 languages and can run in your own cloud or on-premises. In Cohere's own tests across 12 benchmarks it scored above Google Cloud Document AI, Azure Document Intelligence and Mistral OCR 4.1; it was not part of our benchmark. Cohere aims it at search, RAG and AI agents. Its API takes images rather than PDFs, returns Markdown rather than JSON fields, and gives no confidence scores, so pulling invoice totals or statement balances from it means adding your own extraction and checks. Our <a href="/resources/blogs/docling-vs-llamaparse-vs-docsapi">Docling vs LlamaParse comparison</a> has its price and benchmark numbers.</p>
 
     <h3>Best OCR software for a specific business function</h3>
-    <p>If your OCR need is specifically accounts payable and invoice processing, the ranking looks different again because touchless processing rate, not raw character accuracy, is the metric that matters. Our <a href="/resources/blogs/best-ocr-software-for-accounts-payable">accounts payable OCR buyer guide</a> compares eight AP tools by who they suit and how they fit your ERP.</p>
+    <p>If your OCR need is specifically accounts payable and invoice processing, the ranking looks different again because touchless processing rate, not raw character accuracy, is the metric that matters. Our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> compares eight AP tools by who they suit and how they fit your ERP.</p>
 
     <h2>Are top rated OCR tools actually the best ones?</h2>
 
@@ -99,7 +99,7 @@ export const blog35: BlogPost = {
       <li><strong>Mostly clean, typed English documents:</strong> Tesseract or PaddleOCR are free and sufficient, the accuracy difference from paid options is close to zero.</li>
       <li><strong>Financial documents (bank statements, invoices):</strong> whichever tool wins the multi-page table test, since that is where most engines lose the most ground. Check the per-category table above.</li>
       <li><strong>Academic papers and scientific PDFs:</strong> Docling, which led every parser tested on this document type.</li>
-      <li><strong>Accounts payable specifically:</strong> see the full <a href="/resources/blogs/best-ocr-software-for-accounts-payable">AP OCR buyer guide</a>, which compares tools by fit and ERP rather than accuracy alone.</li>
+      <li><strong>Accounts payable specifically:</strong> see our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a>, which compares eight tools by fit and ERP rather than accuracy alone.</li>
     </ul>
 
     <p>If none of these match your exact document mix, answer six questions in our free <a href="/tools/which-ocr">Which OCR should I use selector</a> and it maps your documents to the tools that won those categories in the benchmark, then test the shortlist on your own files before committing. Whatever you pick, treat this list as a starting shortlist rather than a final answer. OCR accuracy on your documents is the only number that should decide the purchase, and the fastest way to get it is running your own 20 to 50 document test against the two or three candidates that fit your use case, not reading one more ranked list.</p>

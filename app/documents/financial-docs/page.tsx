@@ -26,7 +26,6 @@ const GUIDE_GROUPS: GuideGroup[] = [
     intro: "Extraction, matching, and exceptions for AP teams.",
     slugs: [
       "accounts-payable-ocr",
-      "best-ocr-software-for-accounts-payable",
       "invoice-line-item-ocr",
       "3-way-match-invoice-automation",
       "partial-shipment-invoice-matching",

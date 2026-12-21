@@ -67,8 +67,7 @@ const CONTENT = {
     },
   ],
   related: [
-    { href: "/resources/blogs/accounts-payable-ocr", label: "Accounts payable OCR: how it works and what it costs" },
-    { href: "/resources/blogs/best-ocr-software-for-accounts-payable", label: "Best OCR software for accounts payable" },
+    { href: "/resources/blogs/accounts-payable-ocr", label: "Accounts payable OCR: how it works, costs and 8 tools compared" },
     { href: "/resources/blogs/smarter-invoice-processing-the-ocr-advantage-for-finance-departments", label: "OCR for invoices, receipts and purchase orders" },
     { href: "/resources/blogs/duplicate-invoice-detection", label: "Duplicate invoice detection: the checks that stop double payments" },
     { href: "/resources/blogs/3-way-match-invoice-automation", label: "3-way match automation for invoices" },

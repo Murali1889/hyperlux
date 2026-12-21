@@ -32,6 +32,14 @@ const nextConfig = {
         destination: "/resources/blogs/ocr-finance",
         permanent: true,
       },
+      {
+        // Consolidated Dec 21 2026: eight of our pages split "accounts payable ocr"; this buyer guide sat
+        // at position ~54 while the pillar sat at ~16. Its tool table, fit notes, tests and FAQs moved
+        // into accounts-payable-ocr after the December 2026 core update finished (Dec 18).
+        source: "/resources/blogs/best-ocr-software-for-accounts-payable",
+        destination: "/resources/blogs/accounts-payable-ocr",
+        permanent: true,
+      },
     ]
   },
 }

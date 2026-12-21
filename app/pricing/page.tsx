@@ -83,10 +83,9 @@ const CONTENT = {
     },
   ],
   related: [
-    { href: "/resources/blogs/accounts-payable-ocr", label: "Accounts payable OCR: how it works and what it costs" },
+    { href: "/resources/blogs/accounts-payable-ocr", label: "Accounts payable OCR: how it works, costs and 8 tools compared" },
     { href: "/resources/blogs/aws-textract-vs-docsapi", label: "AWS Textract vs DocsAPI: full price list and limits" },
     { href: "/resources/blogs/invoice-ocr-pricing-models", label: "Invoice OCR pricing models compared" },
-    { href: "/resources/blogs/best-ocr-software-for-accounts-payable", label: "Best OCR software for accounts payable" },
     { href: "/resources/blogs/ocr-accuracy-benchmark-2026", label: "OCR accuracy benchmark 2026" },
   ],
 }

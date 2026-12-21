@@ -3,13 +3,13 @@ import { nupuraUghade } from "../authors"
 
 export const blog30: BlogPost = {
   id: "new-30",
-  title: "Accounts Payable OCR: How It Works and What It Costs (2026)",
+  title: "Accounts Payable OCR: How It Works, What It Costs and 8 Tools Compared",
   slug: "accounts-payable-ocr",
   excerpt:
-    "Accounts payable OCR turns supplier invoices into data your AP system can approve and pay. How it works step by step, the checks that stop wrong payments, a cost model you can fill in, and how to choose software.",
+    "Accounts payable OCR turns supplier invoices into data your AP system can approve and pay. How it works step by step, the checks that stop wrong payments, a cost model you can fill in, and 8 AP OCR tools compared with published prices.",
   description:
-    "Accounts payable OCR explained: how it reads invoices, the 7 checks before payment, a worked cost model, real accuracy numbers and how to choose software.",
-  metaTag: "Accounts Payable OCR: How It Works and What It Costs",
+    "Accounts payable OCR explained: how it reads invoices, the 7 checks before payment, a cost model, and 8 AP OCR tools compared by ERP fit and price.",
+  metaTag: "Accounts Payable OCR: How It Works and 8 Tools Compared",
   summary:
     "Accounts payable OCR reads supplier invoices (vendor, invoice number, dates, line items, tax, total) and sends the data to your AP system for approval and payment. Reading is the cheap part; the savings come from automatic checks, PO matching and a review queue for the invoices that fail them.",
   content: `
@@ -108,7 +108,47 @@ export const blog30: BlogPost = {
         <tr><td>OCR or document API</td><td>AWS Textract AnalyzeExpense ($10 per 1,000 pages), Azure prebuilt invoice model ($10 per 1,000 pages), DocsAPI (from $0.02 per page)</td><td>Fields as JSON; you build checks, routing and posting</td><td>Engineering time for validation and the review queue</td></tr>
       </tbody>
     </table>
-    <p>If you are building on an API, our <a href="/resources/blogs/invoice-ocr-api">invoice OCR API comparison</a> maps the field names and prices of AWS, Azure, Google, Mindee and Veryfi. For a vendor-by-vendor accounts payable OCR software comparison, see our <a href="/resources/blogs/best-ocr-software-for-accounts-payable">best OCR software for accounts payable guide</a>. If you are connecting OCR to a specific system, start with our guides for <a href="/resources/blogs/invoice-ocr-quickbooks-integration">QuickBooks</a>, <a href="/resources/blogs/invoice-ocr-xero">Xero</a>, <a href="/resources/blogs/invoice-ocr-netsuite">NetSuite</a> and <a href="/resources/blogs/invoice-ocr-sap">SAP</a>.</p>
+    <h3>8 accounts payable OCR tools compared</h3>
+    <p>We compared these tools on public information: who each one is built for, which ERPs it connects to, and how you pay for it. We have not run them on a shared set of invoices, so there are no touchless rates or per-invoice costs for them here. Those depend on your vendor mix and invoice quality.</p>
+    <table>
+      <thead><tr><th>Tool</th><th>Best for</th><th>Accounting and ERP links named by the vendor</th><th>Published price (checked October 22, 2026)</th></tr></thead>
+      <tbody>
+        <tr><td>Bill.com</td><td>SMB on QuickBooks or Xero</td><td>QuickBooks Online and Xero: automatic 2-way sync on Team and Corporate, manual CSV on Essentials. NetSuite, Sage Intacct and QuickBooks Enterprise on Enterprise only</td><td>Per user per month: Essentials $49, Team $65, Corporate $89, Enterprise custom. AI bill coding on Team and above</td></tr>
+        <tr><td>Melio</td><td>US SMB with a tight budget</td><td>QuickBooks Online, QuickBooks Desktop, Xero, NetSuite</td><td>Go $0 (one user, 5 free ACH a month), Core $25, Boost $55, Unlimited $80 a month; first 90 days free</td></tr>
+        <tr><td>Tipalti</td><td>Mid-market with global suppliers</td><td>NetSuite, Sage Intacct, QuickBooks, Microsoft Dynamics, SAP</td><td>AP plans start at $99 a month, plus per-invoice and per-payment pricing that is quoted</td></tr>
+        <tr><td>AvidXchange</td><td>Mid-market real estate and HOA</td><td>Mid-market ERPs, confirm yours with the vendor</td><td>No public list price found, quote based</td></tr>
+        <tr><td>DocsAPI (builder stack)</td><td>Any volume, custom workflow</td><td>Any, because you build the posting step</td><td>From $0.02 per page, volume discounts above 100K pages a month</td></tr>
+        <tr><td>Basware</td><td>Enterprise SAP and Oracle</td><td>SAP and Oracle</td><td>Quote based, not checked here</td></tr>
+        <tr><td>Coupa</td><td>Enterprise, procurement-led</td><td>SAP, Oracle, Workday</td><td>Quote based, not checked here</td></tr>
+        <tr><td>SAP Ariba</td><td>Enterprise on SAP</td><td>SAP</td><td>Quote based, not checked here</td></tr>
+      </tbody>
+    </table>
+    <p>Prices and integrations come from each vendor's own pricing page on the date above, and we did not verify the entries marked "not checked". They change, so confirm before you buy.</p>
+    <p>The three vendors that publish prices charge for the platform, not for reading an invoice. BILL charges per user, so a three-person AP team on the Team plan pays $195 a month before payment fees. Melio's plans are priced by how many ACH payments you make. Tipalti starts at $99 a month and then adds per-invoice and per-payment pricing. None of them quotes a price per page of OCR, which is why an OCR API and a suite cannot be compared on one number. Ask every vendor for the all-in monthly cost at your invoice and payment volume. DocsAPI is our product, so weigh our entry accordingly.</p>
+
+    <h3>Where each tool fits, and where it falls short</h3>
+    <ul>
+      <li><strong>Bill.com:</strong> small teams on QuickBooks or Xero with simple AP. Invoices with unusual layouts may need manual fixing, and you get little control over the OCR layer if you want to build your own checks on top.</li>
+      <li><strong>Melio:</strong> built around payments for US small businesses, with basic invoice capture and accounting sync. Test it on scanned invoices, and check international payment fees (a $20 flat fee for global ACH to USD on its pricing page).</li>
+      <li><strong>Tipalti:</strong> AP teams with many international suppliers. W-8 and W-9 tax compliance, multi-currency payments and supplier onboarding are core features. It is heavier than many small businesses need.</li>
+      <li><strong>AvidXchange:</strong> mid-market AP in real estate, HOA management and similar verticals, with templates for property management fees, utility bills and contractor invoices. It is more than you need for standard AP, so confirm setup time and price.</li>
+      <li><strong>Basware:</strong> enterprise SAP and Oracle shops that want e-invoicing and AP OCR in one platform. Its supplier network takes e-invoices, and the OCR covers paper and PDF invoices from suppliers not on the network yet. Expect a long implementation.</li>
+      <li><strong>Coupa:</strong> enterprises where procurement drives AP. AP is one module of its source-to-pay platform, which is more than a finance-led AP team needs.</li>
+      <li><strong>SAP Ariba:</strong> mainly the right pick if you already run SAP. Native SAP integration is its strength; connecting other systems takes more work.</li>
+      <li><strong>DocsAPI:</strong> the builder option. Layout-aware OCR from $0.02 per page with tables and classification included. In our 2026 benchmark it read invoice line items at 93%, so some lines will still be wrong and need checking, and you build the validation, routing and posting yourself.</li>
+    </ul>
+
+    <h3>How do you pick AP OCR software for your volume and ERP?</h3>
+    <p>Start from how many invoices you process a month and which system you post to. Under 500 a month on QuickBooks or Xero, Bill.com or Melio is the quickest start. Between 500 and 5,000 a month, AvidXchange suits vertical layouts, Tipalti suits global suppliers, and an OCR API suits a custom workflow. Above 5,000 a month on SAP or Oracle, Basware fits when e-invoicing leads and Coupa when procurement leads. Then trial two or three finalists on your own messiest invoices, because vendor demos use clean files.</p>
+    <p>Five things to test on each finalist:</p>
+    <ol>
+      <li><strong>Touchless rate on your invoices.</strong> Screen with 20, then run 200 or more on the finalists, and set your pass bar before you start. Twenty invoices can only separate a bad tool from a good one: a result near 50% on 20 invoices could really be anywhere from 32% to 73%.</li>
+      <li><strong>PO matching on vendor plus PO number.</strong> Matching on the PO number alone lets duplicate payments through.</li>
+      <li><strong>Field-level confidence scores in the output.</strong> Without them, deciding what goes to review is guesswork.</li>
+      <li><strong>A native connector to your ERP.</strong> A nightly CSV export means someone fixes the gaps by hand.</li>
+      <li><strong>SOC 2 Type II and a no-training clause.</strong> Invoices carry bank details and prices, so ask both questions in writing.</li>
+    </ol>
+    <p>For a scored version of the first test, with seven metrics and a script, see <a href="/resources/blogs/invoice-ocr-test-accounts-payable">how to test invoice OCR for accounts payable</a>. If you are building on an API, our <a href="/resources/blogs/invoice-ocr-api">invoice OCR API comparison</a> maps the field names and prices of AWS, Azure, Google, Mindee and Veryfi. If you are connecting OCR to a specific system, start with our guides for <a href="/resources/blogs/invoice-ocr-quickbooks-integration">QuickBooks</a>, <a href="/resources/blogs/invoice-ocr-xero">Xero</a>, <a href="/resources/blogs/invoice-ocr-netsuite">NetSuite</a> and <a href="/resources/blogs/invoice-ocr-sap">SAP</a>.</p>
 
     <h2>What other accounts payable documents can OCR read?</h2>
     <p>Beyond invoices, accounts payable documents OCR commonly handles credit memos, receipts for expense reports, purchase orders, delivery notes (goods receipts) for 3-way matching, and vendor statements used to reconcile what you owe. Each has its own fields, so check that your tool supports the ones you process, not only invoices. Handwritten or faxed invoices are the hardest case; see our <a href="/resources/blogs/handwritten-faxed-invoice-ocr">handwritten and faxed invoice guide</a>.</p>
@@ -137,6 +177,7 @@ export const blog30: BlogPost = {
     <ul>
       <li>Invoice processing cost, processing time and exception rates: Ardent Partners, <a href="https://payablesplace.ardentpartners.com/2026/01/state-of-epayables-part-nine-ap-benchmarks-and-best-in-class-performance/" target="_blank" rel="noopener">State of ePayables 2025, AP benchmarks and best-in-class performance</a> (January 22, 2026).</li>
       <li>API prices: <a href="https://aws.amazon.com/textract/pricing/" target="_blank" rel="noopener">Amazon Textract pricing</a> (US West, Oregon) and Microsoft's public retail prices for Azure AI Document Intelligence (East US), checked September 28, 2026. DocsAPI's price is from our own published pricing.</li>
+      <li>AP software prices and integrations in the comparison table: <a href="https://www.bill.com/pricing" target="_blank" rel="noopener">BILL pricing</a>, <a href="https://melio.com/pricing/" target="_blank" rel="noopener">Melio pricing</a> and <a href="https://tipalti.com/pricing/" target="_blank" rel="noopener">Tipalti pricing</a>, checked October 22, 2026. AvidXchange does not publish a list price that we could find. We have not run a head-to-head trial of these tools; the fit notes reflect each vendor's public positioning.</li>
       <li>NetSuite Bill Capture limits: Oracle's <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0417034348.html" target="_blank" rel="noopener">Bill Capture considerations</a>.</li>
       <li>Accuracy numbers: our <a href="/resources/blogs/ocr-accuracy-benchmark-2026">2026 OCR accuracy benchmark</a>. The cost model uses example inputs, labeled as such; replace them with your own.</li>
     </ul>
@@ -147,9 +188,9 @@ export const blog30: BlogPost = {
   category: "AI Document Intelligence",
   date: "July 1, 2026",
   datePublished: "2026-07-01T00:00:00.000Z",
-  dateModified: "2026-12-01T00:00:00.000Z",
-  last_updated: "December 1, 2026",
-  readTime: "12 min read",
+  dateModified: "2026-12-21T00:00:00.000Z",
+  last_updated: "December 21, 2026",
+  readTime: "16 min read",
   author: nupuraUghade,
   primary_keyword: "accounts payable ocr",
   secondary_keywords: [
@@ -160,6 +201,9 @@ export const blog30: BlogPost = {
     "ocr ap automation",
     "accounts payable documents ocr",
     "accounts payable ocr software",
+    "best ocr software for accounts payable",
+    "best ocr software for invoices",
+    "ap ocr software",
     "invoice ocr",
     "accounts payable automation",
   ],
@@ -200,6 +244,16 @@ export const blog30: BlogPost = {
       question: "Do I need an AP automation suite or just an OCR API?",
       answer:
         "A suite if you want intake, approvals and payments in one product with little engineering. An OCR or document API if you have developers, want control over checks and routing, or need to fit an unusual workflow. Many mid-size teams start with the capture feature inside their accounting system.",
+    },
+    {
+      question: "What is the best OCR software for accounts payable?",
+      answer:
+        "It depends on invoice volume and your ERP. Under 500 invoices a month on QuickBooks or Xero, Bill.com or Melio is the quickest start. From 500 to 5,000 a month, AvidXchange suits vertical layouts and Tipalti suits global suppliers. Enterprise teams on SAP or Oracle usually look at Basware or Coupa. Teams with developers can build on an OCR API such as DocsAPI (from $0.02 per page) or AWS Textract AnalyzeExpense ($0.01 per page).",
+    },
+    {
+      question: "Which AP OCR software works with QuickBooks?",
+      answer:
+        "Bill.com syncs with QuickBooks Online in both directions on its Team and Corporate plans (Essentials is manual CSV). Melio connects to QuickBooks Online and QuickBooks Desktop and has a free plan for US small businesses. Tipalti also lists QuickBooks. Test each on your own invoices before you choose.",
     },
     {
       question: "Does accounts payable OCR work with QuickBooks, Xero, NetSuite and SAP?",

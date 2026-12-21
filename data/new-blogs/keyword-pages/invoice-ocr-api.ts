@@ -132,7 +132,7 @@ lines + tax + shipping - discount = 10217.13 but total is 4817.13</code></pre>
       <li>Pick two APIs from the table that fit your cloud and languages, and run the same 50 invoices through both.</li>
       <li>Map both to your own field names using the crosswalk above, and run the check code on every result.</li>
       <li>Price your real page mix, not a one-page example: per-page and per-document pricing rank differently for long invoices.</li>
-      <li>If you would rather not build the checks and routing yourself, compare AP tools in our <a href="/resources/blogs/best-ocr-software-for-accounts-payable">best OCR software for accounts payable guide</a>, or see how <a href="/use-cases/invoice-processing">DocsAPI handles invoice processing</a>.</li>
+      <li>If you would rather not build the checks and routing yourself, compare 8 AP tools in our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a>, or see how <a href="/use-cases/invoice-processing">DocsAPI handles invoice processing</a>.</li>
     </ul>
 
     <h2>Where these facts come from</h2>

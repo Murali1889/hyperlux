@@ -63,7 +63,7 @@ export const post: BlogPost = {
 
     <p>These bands come from historic newspaper scans at the National Library of Australia, not invoices, and Holley notes her group did not agree whether they meant characters or words. Its test of 45 pages found raw OCR accuracy between 71% and 98.02%. For search, a simulation study found significant retrieval impacts starting at a 5% error rate, counted on words.</p>
 
-    <p>For business fields, use one rule: send a field to review when the chance it is wrong, times the cost of fixing it later, is bigger than the cost of checking it now. A payment amount and a memo line should not share a threshold. See the <a href="/resources/blogs/best-ocr-software-for-accounts-payable">accounts payable OCR buyer guide</a> for how to measure the share of invoices that need no human review on your own files.</p>
+    <p>For business fields, use one rule: send a field to review when the chance it is wrong, times the cost of fixing it later, is bigger than the cost of checking it now. A payment amount and a memo line should not share a threshold. See our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> for how to measure the share of invoices that need no human review on your own files.</p>
 
     <h2>How to measure OCR accuracy: a Python script you can run</h2>
 

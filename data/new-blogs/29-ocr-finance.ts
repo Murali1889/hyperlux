@@ -66,7 +66,7 @@ export const blog29: BlogPost = {
 
     <p>Raw OCR APIs charge per page. AWS lists Textract AnalyzeExpense, its invoice and receipt API, at $0.01 per page for the first million pages a month in US West (Oregon), and plain text detection at $0.0015 per page, per its <a href="https://aws.amazon.com/textract/pricing/" rel="nofollow noopener" target="_blank">pricing page</a>. Tables and forms are priced separately there, so compare on the features you will switch on. Our <a href="/resources/blogs/aws-textract-vs-docsapi">Textract and DocsAPI comparison</a> lays out the full list.</p>
 
-    <p>DocsAPI starts from $0.02 per page, with classification and tables included and volume discounts above 100K pages a month. Turn-key AP suites such as Bill.com and AvidXchange charge per user, per payment or by quote instead, so they cannot be compared per page. Our <a href="/resources/blogs/best-ocr-software-for-accounts-payable">AP software guide</a> compares them with published prices.</p>
+    <p>DocsAPI starts from $0.02 per page, with classification and tables included and volume discounts above 100K pages a month. Turn-key AP suites such as Bill.com and AvidXchange charge per user, per payment or by quote instead, so they cannot be compared per page. Our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> compares eight of them with published prices.</p>
 
     <p>For lending, specialist statement processors such as Ocrolus sell by quote, so ask for a price at your volume.</p>
 

@@ -11,7 +11,7 @@ export const blogAp19: BlogPost = {
     "Invoice OCR pricing models explained with real vendor rates: why per-page pricing varies 46x depending on which API tier and feature you call.",
   metaTag: "Invoice OCR Pricing: What Per-Page Actually Means (2026)",
   content: `
-    <p>Every OCR pricing comparison you will find online says the same thing: "per-page pricing." It is technically true and almost useless as information, because the same document processed through the same vendor's platform can cost radically different amounts depending on which specific API feature you call. Our own <a href="/resources/blogs/best-ocr-software-for-accounts-payable">AP OCR buyer guide</a> covers blended vendor-tier pricing; this is the layer underneath that, why "per page" is not one number even within a single vendor.</p>
+    <p>Every OCR pricing comparison you will find online says the same thing: "per-page pricing." It is technically true and almost useless as information, because the same document processed through the same vendor's platform can cost radically different amounts depending on which specific API feature you call. Our own <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> covers published AP software prices; this is the layer underneath that, why "per page" is not one number even within a single vendor.</p>
 
     <p>This is a worked example using AWS Textract's real, current published pricing, chosen because it publishes exact rates rather than requiring a sales call, for <a href="/solutions/finance-automation">invoice automation</a> teams trying to forecast their bill.</p>
 

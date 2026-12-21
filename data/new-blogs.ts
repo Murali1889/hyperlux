@@ -28,7 +28,6 @@ import { blog26 } from "./new-blogs/26-document-classification-software"
 import { blog28 } from "./new-blogs/28-real-time-document-validation-api"
 import { blog29 } from "./new-blogs/29-ocr-finance"
 import { blog30 } from "./new-blogs/30-accounts-payable-ocr"
-import { blog31 } from "./new-blogs/31-best-ocr-software-accounts-payable"
 import { blog32 } from "./new-blogs/32-enterprise-document-ocr"
 import { blog33 } from "./new-blogs/33-contract-ocr"
 import { blog34 } from "./new-blogs/34-ocr-accuracy-benchmark-2026"
@@ -236,7 +235,6 @@ export const newBlogs: BlogPost[] = [
   blog28,
   blog29,
   blog30,
-  blog31,
   blog32,
   blog33,
   blog34,
