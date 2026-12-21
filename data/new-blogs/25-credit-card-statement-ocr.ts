@@ -45,6 +45,40 @@ export const blog25: BlogPost = {
 
     <p>Run two more checks while you are at it. Every transaction date should fall inside the statement period, and a credit or payment should carry a negative sign or sit in its own column. A lost sign is the quiet error here, because the row still looks plausible.</p>
 
+    <h2>What do CR and DR mean on a credit card statement?</h2>
+
+    <p>CR means credit: an amount that lowers what you owe, such as a payment, a refund or a reversed fee. DR means debit: an amount that adds to what you owe. When CR sits next to the balance itself, the account is in credit. You paid more than you owed, and the card issuer owes you the difference.</p>
+
+    <p>US rules do not require the letters. Regulation Z says only that a credit balance must be shown "so as to inform the consumer that it is a credit balance" (official comment 7(b)(1)-1 at the <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/7/" rel="nofollow noopener" target="_blank">CFPB</a>). So each issuer picks its own marker: CR after the amount, a minus sign, brackets, or a separate column for payments and credits.</p>
+
+    <p>A credit balance is money you can get back. Under <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/11/" rel="nofollow noopener" target="_blank">12 CFR 1026.11</a>, when a credit balance over $1 builds up, the issuer must refund it within seven business days of a written request, and must make a good faith effort to refund any credit balance still on the account after six months.</p>
+
+    <p>Bank statements use the same letters from the account holder's side. CR is money paid into the account, DR is money taken out, and a balance marked DR means the account is overdrawn. On both kinds of statement, CR is the entry in your favour: on a bank account it adds to your money, and on a card it cuts your debt.</p>
+
+    <h3>How should OCR handle CR and DR?</h3>
+
+    <p>Treat the marker as part of the number. A reader that keeps 120.00 and drops the CR beside it turns a refund into a charge, and the row still looks normal. With charges stored as positive and credits as negative, these are the forms to expect:</p>
+
+    <table>
+      <thead>
+        <tr><th>Printed on the statement</th><th>What it is</th><th>Store as</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>120.00 CR</td><td>Credit: payment, refund or reversal</td><td>-120.00</td></tr>
+        <tr><td>120.00- (trailing minus) or -120.00</td><td>Credit</td><td>-120.00</td></tr>
+        <tr><td>(120.00)</td><td>Credit</td><td>-120.00</td></tr>
+        <tr><td>120.00 in a Payments and Credits column</td><td>Credit</td><td>-120.00</td></tr>
+        <tr><td>120.00 DR, or a plain 120.00 when only credits carry a marker</td><td>Charge</td><td>120.00</td></tr>
+        <tr><td>New balance 3,140.55 CR</td><td>Credit balance: the issuer owes the cardholder</td><td>-3,140.55</td></tr>
+      </tbody>
+    </table>
+
+    <p>The last row matters most in lending. A parser that drops the CR on the balance line reports a debt the applicant does not have.</p>
+
+    <p>The totals check catches a lost CR, and the size of the gap tells you which mistake you are looking at. Take the example above and rebuild the new balance from the rows: 2,450.00, plus 3,260.55 of purchases, fees and interest, minus 2,570.00 of payments and credits, gives the printed 3,140.55. Now suppose the 120.00 credit loses its CR and is read as a charge. The rebuilt balance becomes 3,380.55, and the gap is 240.00, exactly twice the row. A gap of twice one amount points to a flipped sign. A gap equal to one amount points to a dropped or extra row.</p>
+
+    <p>Our free <a href="/tools/bank-statement-converter">bank statement converter</a> reads all of the forms in the table, including Cr and Dr printed in their own column. For card statements, which rarely have a running balance column, it compares the previous and new balance from the summary with the transactions in between, when the statement prints both.</p>
+
     <h2>Why do some statements read worse than others?</h2>
 
     <p>Difficulty tracks capture quality and layout, not the card brand. Four cases come up in practice.</p>
@@ -93,9 +127,9 @@ export const blog25: BlogPost = {
   category: "Industry Trends",
   date: "June 18, 2026",
   datePublished: "2026-06-18T00:00:00.000Z",
-  dateModified: "2026-11-30T00:00:00.000Z",
-  last_updated: "November 30, 2026",
-  readTime: "6 min read",
+  dateModified: "2026-12-21T00:00:00.000Z",
+  last_updated: "December 21, 2026",
+  readTime: "8 min read",
   author: nupuraUghade,
   primary_keyword: "credit card statement ocr",
   secondary_keywords: [
@@ -104,6 +138,8 @@ export const blog25: BlogPost = {
     "card statement extraction",
     "expense reconciliation ocr",
     "credit card statement parser",
+    "what does cr mean on a credit card statement",
+    "cr and dr in credit card statement",
   ],
   tags: ["credit card", "OCR", "expense management", "reconciliation"],
   cluster: "industry-trends",
@@ -117,6 +153,11 @@ export const blog25: BlogPost = {
       question: "How do you check credit card statement OCR is correct?",
       answer:
         "Use the totals the statement prints. Previous balance plus purchases, fees and interest, minus payments and credits, must equal the new balance, and extracted purchase rows must sum to the printed purchases total. A mismatch means a row was dropped or a number misread.",
+    },
+    {
+      question: "What does CR mean on a credit card statement?",
+      answer:
+        "CR means credit: a payment, refund or other amount that lowers what you owe. CR next to the balance means the account is in credit and the issuer owes you money. Under Regulation Z, the issuer must refund a credit balance over $1 within seven business days of a written request.",
     },
     {
       question: "Can OCR categorize credit card transactions?",
