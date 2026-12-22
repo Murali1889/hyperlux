@@ -6,7 +6,7 @@ export const blog13: BlogPost = {
   title: "VLM vs OCR: When to Use Each in Production (2026)",
   slug: "vlm-vs-ocr",
   excerpt:
-    "A vision-language model can read almost anything but costs more per page than dedicated OCR. Here is when that math works, when it does not, and the hybrid that wins for most teams.",
+    "A vision-language model can read almost anything. At December 2026 prices the small ones cost about what plain OCR does per page, and the large ones $14 to $43 per 1,000 pages. Here is the math, when each wins, and the hybrid most teams use.",
   description:
     "VLM vs OCR, when to use a vision-language model for documents, when dedicated OCR wins on cost and speed, and the hybrid pattern that handles most workloads.",
   metaTag: "VLM vs OCR: When to Use Vision-Language Models",
