@@ -41,6 +41,26 @@ export const blog35: BlogPost = {
     <h3>Best OCR software for a specific business function</h3>
     <p>If your OCR need is specifically accounts payable and invoice processing, the ranking looks different again because touchless processing rate, not raw character accuracy, is the metric that matters. Our <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR guide</a> compares eight AP tools by who they suit and how they fit your ERP.</p>
 
+    <h2>What is the best OCR SDK?</h2>
+    <p>The best OCR SDK is the one built for where your app runs. On a server, start with PaddleOCR if you read anything harder than clean English, or Tesseract if you do not; both are free under the Apache 2.0 license. In a phone app, use the recognizer the platform already gives you: Google's ML Kit on Android or Apple's Vision framework on iOS. Pay for a commercial library when you need a supported .NET or Java package and a vendor to call, and read its license terms before its price.</p>
+    <p>An SDK here means a library you build into your own software, so documents stay on your servers or on the user's device. That is the difference from the cloud APIs above, which take each file over the internet and charge per page. The table lists the main options by where they run. Licenses and prices come from each project's or vendor's own page, read on December 23, 2026, and the right-hand column says what we measured ourselves and what we did not.</p>
+    <table>
+      <thead><tr><th>SDK</th><th>Runs on</th><th>License and price</th><th>What we measured or found</th></tr></thead>
+      <tbody>
+        <tr><td>PaddleOCR</td><td>Servers (Python, CPU or GPU), with builds for mobile and edge devices and a browser SDK, PaddleOCR.js</td><td>Apache 2.0, free</td><td>Beat Tesseract in our benchmark on multilingual pages (89% vs 71%), phone photos of receipts (82% vs 58%), multi-page bank statement tables (79% vs 64%) and handwriting (73% vs 61%). Its README claims 100+ languages; the newest model, PP-OCRv6, covers 50 in one model.</td></tr>
+        <tr><td>Tesseract</td><td>Servers and desktops: Windows, Linux, Mac</td><td>Apache 2.0, free; 5.5.6 is the latest release</td><td>Tied PaddleOCR at 97 to 99% on clean typed English. In our free OCR test, the command line kept the reading order on 6 of 6 two-column pages. Claims more than 100 languages.</td></tr>
+        <tr><td>tesseract.js</td><td>Browsers and Node.js</td><td>Apache 2.0, free</td><td>The Tesseract engine compiled for JavaScript; it runs our <a href="/tools/free-ocr">free OCR tool</a>. With default settings it read straight across both columns of a two-column page (27.66% right), so switch to page segmentation mode 3 for multi-column documents.</td></tr>
+        <tr><td>Apple Vision (VNRecognizeTextRequest)</td><td>On the device: iOS 13 and later, macOS 10.15 and later, plus iPadOS, tvOS and visionOS</td><td>Ships with Apple's operating systems</td><td>The fastest engine in our free OCR test: 0.19 seconds for a 300 DPI letter on an M5 laptop after its first call, against 0.92 for the Tesseract command line. Got 94.1% of accented Spanish words right where Tesseract's default English model got 19.7%. Returns text in fragments, so group its lines before reading tables or receipts.</td></tr>
+        <tr><td>Google ML Kit Text Recognition v2</td><td>Android (API level 23 and up) and iOS; on Android the model is bundled in the app or downloaded through Google Play Services</td><td>No price on its documentation pages</td><td>Reads Latin, Chinese, Devanagari, Japanese and Korean scripts. We have not tested it.</td></tr>
+        <tr><td>IronOCR</td><td>.NET</td><td>Lite license $999 for one developer and one application, as a one-time purchase; subscriptions also offered</td><td>Built on Tesseract, with 126 languages listed. We have not tested it.</td></tr>
+        <tr><td>Aspose.OCR</td><td>.NET Standard 2.0 on Windows, macOS and Linux; Aspose also sells versions for other languages</td><td>Developer Small Business license $799 for one developer and one location, perpetual</td><td>That tier excludes use in web sites or apps and external distribution, so most products need a higher tier. We have not tested it.</td></tr>
+        <tr><td>Apryse OCR module</td><td>Windows, Linux and macOS, as an add-on to the Apryse Server SDK</td><td>Quote from Apryse</td><td>LEADTOOLS' OCR page now redirects to Apryse's. We have not tested it.</td></tr>
+        <tr><td>ABBYY FineReader Engine</td><td>Desktop or server apps on Windows, Linux or Mac; version 12.8 is current</td><td>No price on the page; it offers a demo</td><td>Covered in our <a href="/resources/blogs/abbyy-finereader-alternative">ABBYY alternatives guide</a>. We have not tested it.</td></tr>
+      </tbody>
+    </table>
+    <p>Three questions settle most choices. Where does the code run: a server, a phone or a browser? What do you read: PaddleOCR's lead in our benchmark came from multilingual pages, receipts, tables and handwriting, not from clean English, where the two tied. And what does the license let you ship: Apache 2.0 lets you build the library into a product and redistribute it, while commercial licenses are priced by developer, location or application, and the cheapest tier may not cover a web app.</p>
+    <p>None of these SDKs gives you fields or checks out of the box. Each returns text and positions, and pulling an invoice total or a statement balance and checking it against the rest of the document is your code. That is the work a document API, DocsAPI or the cloud services above, does for you. To test candidates on your own files, <a href="/resources/blogs/how-to-measure-ocr-accuracy">how to measure OCR accuracy</a> has the method.</p>
+
     <h2>Are top rated OCR tools actually the best ones?</h2>
 
     <p>Most "top rated OCR tools" lists are ranked by one of two things: a review aggregator's star average (G2, Capterra) or the list author's own opinion after trying a handful of tools. Both are useful signals but neither measures accuracy directly. A star rating captures things like ease of setup, customer support, and pricing satisfaction, which matter for a purchase decision but tell you nothing about how a tool performs on your specific documents. A tool can carry a 4.7-star rating from happy users processing clean invoices and still score 30 points lower than a competitor on scanned receipts, because the people leaving reviews were never testing that document type.</p>
@@ -106,7 +126,7 @@ export const blog35: BlogPost = {
 
     <h2>Sources and how we checked this</h2>
 
-    <p>Every accuracy number on this page comes from our own <a href="/resources/blogs/ocr-accuracy-benchmark-2026">1,700-document benchmark</a>, which explains the documents, scoring and limits. DocsAPI is our product, so we report the categories where it loses as well as where it wins. Tool descriptions come from each project's own pages, which you can check yourself: <a href="https://github.com/tesseract-ocr/tesseract">Tesseract</a>, <a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a>, <a href="https://github.com/docling-project/docling">Docling</a>, <a href="https://docs.aws.amazon.com/textract/">AWS Textract documentation</a>, <a href="https://cloud.google.com/document-ai">Google Document AI</a> and <a href="https://docs.cohere.com/v2/docs/parse">Cohere Parse</a>. We do not quote prices here because they change; check each vendor's current pricing page before you decide.</p>
+    <p>Every accuracy number on this page comes from our own <a href="/resources/blogs/ocr-accuracy-benchmark-2026">1,700-document benchmark</a>, which explains the documents, scoring and limits. DocsAPI is our product, so we report the categories where it loses as well as where it wins. Tool descriptions come from each project's own pages, which you can check yourself: <a href="https://github.com/tesseract-ocr/tesseract">Tesseract</a>, <a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a>, <a href="https://github.com/docling-project/docling">Docling</a>, <a href="https://docs.aws.amazon.com/textract/">AWS Textract documentation</a>, <a href="https://cloud.google.com/document-ai">Google Document AI</a> and <a href="https://docs.cohere.com/v2/docs/parse">Cohere Parse</a>. The SDK table draws on <a href="https://github.com/naptha/tesseract.js">tesseract.js</a>, <a href="https://developers.google.com/ml-kit/vision/text-recognition/v2">ML Kit Text Recognition v2</a>, Apple's <a href="https://developer.apple.com/documentation/vision/vnrecognizetextrequest">VNRecognizeTextRequest</a> reference, <a href="https://ironsoftware.com/csharp/ocr/licensing/">IronOCR licensing</a>, <a href="https://purchase.aspose.com/pricing/ocr/net">Aspose.OCR for .NET pricing</a>, <a href="https://apryse.com/capabilities/ocr">Apryse OCR</a> and <a href="https://www.abbyy.com/ocr-sdk/">ABBYY FineReader Engine</a>, all read on December 23, 2026. Speeds and the two-column, Spanish and table results come from our <a href="/resources/blogs/free-online-ocr-tools">free OCR test on 54 generated pages</a>. Prices change, so check each vendor's current page before you buy.</p>
 
     <p>Related guide: <a href="/resources/blogs/how-to-measure-ocr-accuracy">how to measure OCR accuracy</a>.</p>
   `,
@@ -115,9 +135,9 @@ export const blog35: BlogPost = {
   category: "AI Document Intelligence",
   date: "September 20, 2026",
   datePublished: "2026-09-20T00:00:00.000Z",
-  dateModified: "2026-11-07T00:00:00.000Z",
-  last_updated: "November 7, 2026",
-  readTime: "10 min read",
+  dateModified: "2026-12-23T00:00:00.000Z",
+  last_updated: "December 23, 2026",
+  readTime: "12 min read",
   author: nupuraUghade,
   primary_keyword: "best ocr software",
   secondary_keywords: [
@@ -130,10 +150,18 @@ export const blog35: BlogPost = {
     "best ocr reader",
     "best ocr converter",
     "highest accuracy ocr tool",
+    "best ocr sdk",
+    "ocr sdk",
+    "best ocr sdk for server-side document processing",
   ],
   tags: ["OCR", "comparison", "buyer guide", "accuracy", "software"],
   cluster: "ai-doc",
   faq: [
+    {
+      question: "What is the best OCR SDK?",
+      answer:
+        "It depends on where your app runs. On a server, PaddleOCR (free, Apache 2.0) beat Tesseract in our benchmark on multilingual pages, receipts, tables and handwriting, and the two tied on clean English. In a phone app, use Google's ML Kit on Android or Apple's Vision framework on iOS. Commercial libraries such as IronOCR (from $999) and Aspose.OCR (from $799) add a supported .NET package, but check what the cheapest tier allows.",
+    },
     {
       question: "What is the best OCR tool for businesses?",
       answer:
