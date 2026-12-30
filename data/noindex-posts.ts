@@ -5,7 +5,7 @@
 // site, exclude it from Search." Its core updates guidance says removing unhelpful content
 // "can help the good content on your site perform better".
 //
-// Every post listed here:
+// Every post in the first group:
 // - had fewer than 50 Google Search impressions from Sep 28 to Dec 27 2026 (counts below);
 // - has no original test data of our own;
 // - with two exceptions, came from the Aug 9 to Sep 20 2026 run of three posts a day.
@@ -14,6 +14,14 @@
 // The pages stay live for readers and keep their internal links, so Googlebot recrawls them and
 // sees the noindex. They are dropped from the sitemap. To bring one back, rewrite it with real
 // data, remove it from this list, then request indexing.
+//
+// Second group, added Dec 30 2026 on the owner's decision ("hide the compliance posts"): posts
+// whose main subject is healthcare, legal practice or a regulation/compliance procedure rather
+// than reading the documents DocsAPI is built for. These are "Your Money or Your Life" topics,
+// where Google says its systems "give even more weight to content that aligns with strong
+// E-E-A-T", and no named expert stands behind them. mursa.me, run the same way on low-stakes
+// topics, did not drop. Together these 25 earned 3621 impressions and 7 clicks from Sep 28
+// to Dec 27 2026. Restore one only after a qualified, named expert has reviewed and signed it.
 export const NOINDEX_POST_SLUGS = new Set<string>([
   "4506-c-tax-transcript-ocr", // 35 impressions, 0 clicks; published 2026-08-16
   "advance-beneficiary-notice-processing", // 33 impressions, 0 clicks; published 2026-09-15
@@ -89,4 +97,33 @@ export const NOINDEX_POST_SLUGS = new Set<string>([
   "w2-1099-tax-form-ocr-underwriting", // 0 impressions, 0 clicks; published 2026-08-16
   "warehouse-receipt-processing", // 40 impressions, 0 clicks; published 2026-09-13
   "watchlist-screening-automation", // 3 impressions, 0 clicks; published 2026-08-24
+  // ---- Dec 30 2026, second group: compliance, legal and healthcare guidance ----
+  // healthcare
+  "cms-1500-form-processing", // 6 impressions, 0 clicks
+  "dea-number-verification", // 345 impressions, 4 clicks
+  "hcc-risk-adjustment-coding", // 247 impressions, 0 clicks
+  "hl7-fhir-document-processing", // 53 impressions, 0 clicks
+  "insurance-card-ocr", // 147 impressions, 0 clicks
+  "medical-coding-automation", // 75 impressions, 0 clicks
+  "medical-fax-automation", // 13 impressions, 1 clicks
+  "ndc-code-extraction", // 56 impressions, 0 clicks
+  "npi-verification-api", // 58 impressions, 0 clicks
+  "ocr-for-medical-documents", // 202 impressions, 0 clicks
+  "prior-authorization-automation", // 5 impressions, 0 clicks
+  // legal practice
+  "contract-redlining-software", // 9 impressions, 0 clicks
+  "court-docket-ocr", // 51 impressions, 0 clicks
+  "deposition-transcript-ocr", // 12 impressions, 0 clicks
+  "legal-citation-checker", // 211 impressions, 1 clicks
+  "legal-document-automation-the-complete-guide-for-modern-law-firms", // 1264 impressions, 0 clicks
+  "legal-document-translation-ocr", // 52 impressions, 0 clicks
+  "remote-online-notarization-verification", // 33 impressions, 0 clicks
+  "title-document-ocr", // 44 impressions, 0 clicks
+  // compliance rules
+  "customs-entry-summary-processing", // 216 impressions, 1 clicks
+  "customs-power-of-attorney-processing", // 72 impressions, 0 clicks
+  "dti-calculation-ocr", // 4 impressions, 0 clicks
+  "kyb-verification", // 285 impressions, 0 clicks
+  "kyc-record-retention-requirements", // 103 impressions, 0 clicks
+  "letter-of-credit-document-compliance", // 58 impressions, 0 clicks
 ])
