@@ -125,14 +125,10 @@ total            = page charges + review cost + compliance cost</code></pre>
     <h3>The four documentation artifacts examiners request</h3>
     <p>Expect to be asked for evidence in four areas for OCR-driven workflows: (1) the model validation report showing extraction accuracy was tested on representative documents, (2) the exception-handling procedure showing low-confidence extractions get human review, (3) the audit trail demonstrating per-field traceability from source document to system-of-record, and (4) the vendor due-diligence file including SOC 2 Type II and the no-training-on-customer-data clause. Have all four ready before the exam, not during it.</p>
 
-    <h2>The Way I Explain Banking OCR to a Branch Manager</h2>
-    <p>Imagine you hire a careful, patient employee whose only job is to read paperwork and type the important parts into your systems. She does not make mistakes on dollar amounts. She does not get tired in the afternoon. She works for a small per-page cost. The only thing she cannot do is decide whether to approve a loan or flag a transaction as suspicious. That is your job.</p>
-    <p>OCR in banking is that employee. The bank is still the bank. The decisions are still yours. The paperwork just stops being the bottleneck.</p>
-
-    <h2>What I'd Do Today</h2>
+    <h2>Where to start</h2>
     <p>If you are at a community bank under $1B in assets: do not build your own OCR. Pick a vendor with proven banking customers, real SOC 2, and clear US data residency. Use the five tests above.</p>
     <p>If you are at a regional bank ($1-50B): you need a multi-vendor strategy. Use your core's built-in OCR for routine documents. Layer a specialty vendor for mortgage, KYC, or commercial lending packets where the core's OCR falls short.</p>
-    <p>If you are at a BaaS sponsor: your liability profile is higher than your customers expect. Require your fintech partners to use OCR vendors you have approved. Audit their extraction logs quarterly. (<a href="/author/nupura-ughade">I write about these regulated-industry tradeoffs often.</a>)</p>
+    <p>If you are at a BaaS sponsor: your liability profile is higher than your customers expect. Require your fintech partners to use OCR vendors you have approved. Audit their extraction logs quarterly.</p>
 
     <p>Related guide: <a href="/resources/blogs/transforming-financial-services-the-complete-guide-to-document-automation">Financial services document automation</a>.</p>
   `,

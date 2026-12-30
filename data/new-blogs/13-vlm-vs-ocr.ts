@@ -147,16 +147,7 @@ export const blog13: BlogPost = {
     <p>Using a vision-language model for document extraction is simpler than teams expect: you pass the document image to the model and prompt it for the fields you want in the format you want, for example "extract this invoice as JSON with vendor, total, date, and line items." The model returns structured output directly, which is why VLMs feel magical for one-off or highly varied documents where building an OCR extraction pipeline would be overkill. No templates, no training, just a prompt.</p>
     <p>The catches that matter in production are cost, latency, and determinism. Every page is a model call billed by tokens, and output is most of the bill, so asking for five fields costs far less than asking for the whole page. Response time grows with the length of the answer, which matters in real-time flows. And because the model can return slightly different output on the same input across runs, workflows with strict audit requirements need either a deterministic OCR path or careful validation on top of the VLM output. Design for these three realities and VLM extraction works well; ignore them and the bill or the audit will surprise you. If the model will be asked questions that span many documents, such as a monthly spend total, <a href="/resources/blogs/context-engineering-document-ai">context engineering for document AI</a> covers what to give it.</p>
 
-    <h2>The Way I Explain VLMs vs OCR to Non-Engineers</h2>
-    <p>Imagine you need to extract data from a stack of forms. You have two options:</p>
-    <ul>
-      <li>A fast data entry temp. Types accurately on standard forms. Gets confused by weird handwriting and unusual layouts.</li>
-      <li>An experienced analyst who costs more per hour. Can read almost anything, weird handwriting, unusual layouts, foreign languages, but takes longer on routine forms because they read each one carefully.</li>
-    </ul>
-    <p>For a thousand standard forms, hire the temp. For a hundred weird forms, hire the analyst. For a mixed stack, hire the temp for the easy ones and the analyst for the hard ones. That mixed model is the hybrid pattern.</p>
-    <p>OCR is the temp. VLMs are the analyst. Hybrid is using both wisely.</p>
-
-    <h2>What I'd Do Today</h2>
+    <h2>Where to start</h2>
     <p>If you have a high-volume workload with uniform documents: dedicated OCR, with a small VLM fallback for the trickiest documents. The cost is dominated by OCR; the accuracy is lifted by the VLM.</p>
     <p>If you have a low-volume workload with varied documents: VLM directly. The cost difference is small at low volume, and the layout flexibility saves engineering time.</p>
     <p>Whatever the volume, price a small model before you rule a VLM out on cost. At the prices in this guide, the cheapest model we priced costs less per page than plain cloud OCR.</p>

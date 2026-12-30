@@ -105,16 +105,11 @@ export const blog23: BlogPost = {
     <p>A general vision-language model can be asked whether a document looks altered, and it will point at obvious edits. The catch is speed, cost and repeatability: each page is a model call that takes seconds and costs several times what a dedicated API charges, and the answer can change between runs, which is hard to defend in an audit.</p>
     <p>Use VLMs for the few cases that pass the five-check pipeline but still feel off. Use dedicated APIs for the routine cases. Our <a href="/resources/blogs/vlm-vs-ocr">VLM vs OCR piece</a> covers the cost math in detail.</p>
 
-    <h2>The Way I Explain Document Fraud Detection to Non-Engineers</h2>
-    <p>Imagine the security guard at a bank entrance. The guard looks at every ID, knows what real IDs from your state look like, and notices when the photo seems off, when the date of birth does not fit the person standing there, or when the card feels wrong. A perfect fake still gets through now and then, but the obvious ones stop at the door.</p>
-    <p>A document fraud detection API is that guard, applied to every document your company receives. The bank is still the bank. The decisions are still yours. The obvious fraud just stops being your problem.</p>
-
     <p>For one narrow case, duplicate invoices, we measured how often each matching rule catches a re-sent invoice from OCR reads in <a href="/resources/blogs/duplicate-invoice-detection-ocr">duplicate invoice detection with OCR</a>.</p>
-
-    <h2>What I'd Do Today</h2>
+    <h2>Where to start</h2>
     <p>If you are starting a KYC workflow from scratch: pick a vendor with the five checks and proven banking customers. Do not build your own.</p>
     <p>If you have an existing KYC system with weak fraud detection: add a fraud check API in front of your existing workflow. The five checks alone will catch most of what you are missing.</p>
-    <p>If you are at a fintech with growing fraud loss: stop guessing which checks matter. Pull last quarter's actual fraud losses, categorize them by failure mode, and pick a vendor whose checks address your top three categories. (<a href="/author/nupura-ughade">I write about fraud architecture decisions often.</a>)</p>
+    <p>If you are at a fintech with growing fraud loss: stop guessing which checks matter. Pull last quarter's actual fraud losses, categorize them by failure mode, and pick a vendor whose checks address your top three categories.</p>
 
     <p>Related guides: <a href="/resources/blogs/ocr-for-kyc-verification">OCR for KYC verification</a> and <a href="/resources/blogs/real-time-document-validation-api">Real-time document validation API</a>.</p>
   `,

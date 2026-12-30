@@ -92,11 +92,6 @@ ocrmypdf --deskew --rotate-pages --remove-background input.pdf output.pdf</code>
     <p>Those three flags handle deskew, rotation, and background removal. Page boundary detection requires a few extra lines of OpenCV. Document classification requires a small model or a heuristic ruleset.</p>
     <p>If you are on a cloud OCR API, check whether detection is included. Most modern APIs (DocsAPI, AWS Textract, Google Document AI) handle the basic detection steps automatically. If yours doesn't, file a feature request, it is a baseline expectation in 2026.</p>
 
-    <h2>The Way I Explain This to Non-Tech Folks</h2>
-    <p>Imagine you ask a friend to read every label on a shelf in your basement. If you hand her a clean shelf with labels facing forward and lights on, she reads them all correctly. If you hand her a dusty shelf with some labels upside-down, some sideways, some in the shadows, she will misread some.</p>
-    <p>Document detection is the work you do before handing her the shelf. Brush off the dust. Turn the labels right-side up. Turn the lights on. The shelf is now an easy read. Your friend reads everything correctly.</p>
-    <p>The shelf is your PDF. The friend is the OCR engine. The dusting and turning is document detection. People skip it because it sounds boring. The accuracy gain from doing it is the biggest single improvement available.</p>
-
     <h2>The document detection techniques compared</h2>
     <p>Document detection is not one technique but a small set of pre-processing steps, each solving a different problem before OCR runs. Understanding which technique fixes which problem tells you what to prioritize for your document mix. The table below maps the four core detection tasks to the problem they solve and the accuracy they protect.</p>
 
@@ -114,10 +109,10 @@ ocrmypdf --deskew --rotate-pages --remove-background input.pdf output.pdf</code>
     <p>The reason document detection matters is that OCR accuracy is capped by input quality, and detection is what fixes input quality before the expensive step runs. A page captured at a 15-degree angle can lose 10 or more points of character accuracy that no amount of OCR engine quality recovers, because the engine is reading distorted text. Deskewing that page first restores the accuracy at almost no cost. The same logic applies to page boundaries: an engine that reads the desk behind a phone-photographed receipt wastes effort and introduces garbage the downstream pipeline has to filter.</p>
     <p>The compounding effect is what teams miss. Detection improvements multiply through every downstream step: cleaner input means higher OCR accuracy, which means higher extraction accuracy, which means fewer exceptions in the human review queue. A few hundred lines of detection code at the front of the pipeline often does more for end-to-end accuracy than switching to a more expensive OCR engine, which is exactly why skipping it is the most common and most costly mistake in document pipelines.</p>
 
-    <h2>What I'd Do Today</h2>
-    <p>If you have a working OCR pipeline that disappoints: add deskew and rotation correction first. Two flags in ocrmypdf or a few lines of code in your own pipeline. The accuracy lift is typically 4-8 points.</p>
+    <h2>Where to start</h2>
+    <p>If you have a working OCR pipeline that disappoints: add deskew and rotation correction first. Two flags in ocrmypdf or a few lines of code in your own pipeline.</p>
     <p>If you are starting a new pipeline: do not write the OCR step until you have written the pre-processing. The pre-processing is what makes the OCR work.</p>
-    <p>If you are evaluating a vendor: ask what document detection they do. The answer should be specific, boundary detection, rotation, deskew, classification. Not just "yes". (<a href="/author/nupura-ughade">I write about this gap a lot</a>.)</p>
+    <p>If you are evaluating a vendor: ask what document detection they do. The answer should be specific, boundary detection, rotation, deskew, classification. Not just "yes".</p>
 
     <p>Detection is the front of a longer chain. For the full sequence from capture to structured output, see <a href="/resources/blogs/how-does-ocr-work">how OCR works in six steps</a>.</p>
   `,

@@ -94,16 +94,10 @@ export const blog16: BlogPost = {
     </ul>
     <p>Modern document AI APIs handle all of this. Pre-2020 OCR usually does not. (Our <a href="/resources/blogs/data-normalization-extracted-documents">data normalization piece</a> covers the post-OCR step.)</p>
 
-    <h2>The Way I Explain Document Intake to Non-Tech People</h2>
-    <p>Imagine you run a small accounting firm. Clients drop off paperwork in an inbox by your front door. Every day at 5 PM, you take the inbox upstairs, type the information into your computer, and then start working on it.</p>
-    <p>If 10 clients drop paperwork on a Monday, you process all 10 on Tuesday. Each one waits a day in the inbox before any work happens. That delay is intake time.</p>
-    <p>Now imagine you install a scanner at the front door. Clients scan paperwork as they drop it off. Your software extracts all the data automatically. By the time you walk in Tuesday morning, the data is already in your computer. You can start working on it immediately.</p>
-    <p>The clients haven't changed. Your work hasn't changed. The only difference is intake time went from a day to a minute. The cumulative effect on your firm's cash flow is massive.</p>
-
-    <h2>What I'd Do Today</h2>
+    <h2>Where to start</h2>
     <p>If you suspect AR is stuck on intake: do the 20-transaction timeline reconstruction. Numbers will tell you whether intake is the bottleneck.</p>
     <p>If intake is the bottleneck: automate OCR and field extraction at the entry point. Even a basic Tier 1/2 pipeline cuts intake time dramatically.</p>
-    <p>If your team is already doing OCR but it's slow or inaccurate: audit which Tier 2/3 categories you're seeing most. Each category has a specific fix. (<a href="/author/nupura-ughade">I write about specific operational fixes for these</a>.)</p>
+    <p>If your team is already doing OCR but it's slow or inaccurate: audit which Tier 2/3 categories you're seeing most. Each category has a specific fix.</p>
 
     <p>Related guide: <a href="/resources/blogs/ocr-for-medical-documents">OCR for medical documents</a>.</p>
   `,

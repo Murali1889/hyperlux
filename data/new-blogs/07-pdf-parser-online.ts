@@ -103,15 +103,10 @@ export const blog07: BlogPost = {
     </ol>
     <p>If the parser does not advertise these three things, it is almost certainly not going to handle real tables well.</p>
 
-    <h2>The Way I Explain Parsers to Non-Engineers</h2>
-    <p>Imagine you hire someone to read every page of a book and tell you what is on each page. A bad reader just types out every word, line by line. You get a wall of text. You cannot tell where chapters start, where the index is, or where the recipes are.</p>
-    <p>A good reader understands the book. She tells you "Chapter 1 starts on page 7. The index is on page 240. Here is the recipe for chocolate cake, with ingredients in one column and instructions in another."</p>
-    <p>A PDF parser is the same. A bad parser gives you text. A good parser gives you structure. The difference is what your downstream systems can actually use.</p>
-
     <h2>If a Parser Asks You to Draw Boxes</h2>
     <p>Some parsers work by having you draw boxes around fields on a sample page and reusing those boxes on later files. That is zonal OCR, and it only works while every page lines up with the sample. We measured how much shift, tilt and size change it tolerates, and what happens when a table grows, in <a href="/resources/blogs/what-is-zonal-ocr">what is zonal OCR</a>.</p>
 
-    <h2>What I'd Do Today</h2>
+    <h2>Where to start</h2>
     <p>If you are parsing simple, paragraph-heavy documents: any free tool will do. SmallPDF, ILovePDF, Adobe Online. Pick one and move on.</p>
     <p>If you are parsing tables, forms, or anything structured: do not waste time on free parsers. Pay for a layout-aware engine, AWS Textract, Google Document AI, or DocsAPI. The cost is trivial compared to the cleanup time you save.</p>
     <p>If you are building something production: test 10 real documents with each candidate before paying. The marketing demos are always optimistic. Your documents are always messier.</p>

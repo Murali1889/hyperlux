@@ -91,7 +91,7 @@ export const blog04: BlogPost = {
     </ul>
     <p>Pick the employee that fits your job. Do not over-hire for simple work. Do not under-hire for messy work.</p>
 
-    <h2>What I'd Do Today</h2>
+    <h2>Where to start</h2>
     <p>Run Tesseract on a representative sample of your real documents, not the clean demo PDFs, the messy ones from your inbox. Measure accuracy honestly. If you clear 95% on the field-level data you care about, keep Tesseract and move on. If you are below 90%, the cost of fixing OCR errors downstream almost always exceeds the marginal cost of a paid API.</p>
     <p>The single most common mistake: teams use Tesseract because it is free, accept a weak accuracy on hard documents, and then build elaborate manual review workflows to catch the errors. That review workflow can cost more than an API would have. Run the math before you commit.</p>
   `,

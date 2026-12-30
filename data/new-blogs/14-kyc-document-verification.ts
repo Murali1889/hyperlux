@@ -116,15 +116,10 @@ export const blog14: BlogPost = {
     <p>Build vs buy for KYC in 2026 comes down to volume, jurisdictional complexity, and existing engineering capacity. Under 500 verifications per month across a single jurisdiction: buy a full-service platform (Jumio, Onfido, Persona). The math on DIY doesn't work below that volume, regulatory expectations are specific enough that missing one requirement is a bigger cost than the vendor fee. 500-5,000 per month with 1-2 jurisdictions: still buy the platform but negotiate volume discounts and own the exception queue and manual review workflow to avoid platform lock-in. Above 5,000 per month or across 3+ jurisdictions: the hybrid path, best-of-breed APIs (DocsAPI for OCR, iProov or Incode for liveness, Refinitiv or ComplyAdvantage for screening) integrated into a KYC orchestration layer you own, usually wins on unit economics and jurisdictional flexibility.</p>
     <p>The trap teams fall into at the 5K+ volume tier: buying a "flexible" KYC platform that promises cross-jurisdictional handling but delivers a rigid workflow with per-country add-on fees that compound. If you're at that scale, prototype the orchestration layer with 2-3 vendor APIs before signing a multi-year platform contract. Two engineering weeks of prototyping typically reveals whether the platform lock-in is worth the ergonomic gain.</p>
 
-    <h2>The Way I Explain KYC to Non-Tech People</h2>
-    <p>Imagine you run a hotel and you need to know your guests are who they say they are. When someone checks in, you do four things: look at their photo ID, check it matches their face, write down their address from a utility bill, and store the records.</p>
-    <p>If a regulator visits your hotel later, they want to see those four steps for every guest. Not just "we said they were verified". Actual evidence of each check.</p>
-    <p>KYC is the same. The customer is the guest. The photo ID is the photo ID. The proof of address is the utility bill. The audit trail is your check-in log. Auditors look at the log. If it shows the four steps, you pass. If it doesn't, you fail no matter how fancy your front desk software is.</p>
-
-    <h2>What I'd Do Today</h2>
-    <p>If you are building KYC from scratch: use a specialized vendor (Jumio, Onfido, DocsAPI). The regulatory expectations are specific enough that DIY usually misses something. The cost per verification ($1-3) is trivial compared to the cost of a failed audit.</p>
+    <h2>Where to start</h2>
+    <p>If you are building KYC from scratch: use a specialized vendor (Jumio, Onfido, DocsAPI). The regulatory expectations are specific enough that DIY usually misses something.</p>
     <p>If you have an existing KYC process that "works": run a mock audit. Pick 20 customer files at random. Can you reconstruct every verification step? If not, fix the audit trail before the real auditor finds the gaps.</p>
-    <p>If you are about to onboard a new market: research that country's specific KYC requirements. Document types, retention periods, and re-verification triggers vary significantly. (<a href="/author/nupura-ughade">I write about regulatory document patterns regularly</a>.)</p>
+    <p>If you are about to onboard a new market: research that country's specific KYC requirements. Document types, retention periods, and re-verification triggers vary significantly.</p>
 
     <p>Related guides: <a href="/resources/blogs/ocr-for-kyc-verification">OCR for KYC verification</a>, <a href="/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses">OCR for passports, ID cards and driver's licenses</a> and <a href="/resources/blogs/real-time-document-validation-api">Real-time document validation API</a>.</p>
   `,
