@@ -2,6 +2,7 @@ import type { BlogPost } from "@/types/resources"
 import { nupuraUghade } from "./authors"
 import { newBlogs } from "./new-blogs"
 import { eeatMetadataBySlug } from "./blogs-eeat"
+import { NOINDEX_POST_SLUGS } from "./noindex-posts"
 
 const existingBlogsRaw: BlogPost[] = [
   {
@@ -1092,4 +1093,6 @@ const existingBlogs: BlogPost[] = existingBlogsRaw.map((b) => {
   return { ...augment, ...b }
 })
 
-export const blogs: BlogPost[] = [...newBlogs, ...existingBlogs]
+export const blogs: BlogPost[] = [...newBlogs, ...existingBlogs].map((b) =>
+  NOINDEX_POST_SLUGS.has(b.slug) ? { ...b, noindex: true } : b,
+)
