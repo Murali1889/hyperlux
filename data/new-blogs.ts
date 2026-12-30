@@ -3,7 +3,6 @@ import { blog01 } from "./new-blogs/01-make-pdf-searchable"
 import { blog02 } from "./new-blogs/02-readable-pdf-vs-image-pdf"
 import { blog03 } from "./new-blogs/03-ocr-pdf-honest-guide"
 import { blog04 } from "./new-blogs/04-pdf-text-recognition"
-import { blog05 } from "./new-blogs/05-scanned-pdf-searchable"
 import { blog06 } from "./new-blogs/06-free-online-ocr-tools"
 import { blog07 } from "./new-blogs/07-pdf-parser-online"
 import { blog08 } from "./new-blogs/08-optical-character-reader-2026"
@@ -209,7 +208,6 @@ export const newBlogs: BlogPost[] = [
   blog02,
   blog03,
   blog04,
-  blog05,
   blog06,
   blog07,
   blog08,

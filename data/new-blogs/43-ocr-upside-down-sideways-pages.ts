@@ -77,7 +77,7 @@ export const blog43: BlogPost = {
     <p>The order matters. Apply the EXIF turn, then detect and fix the page orientation, then deskew small tilts, which is the usual order; we did not test the reverse. Our <a href="/resources/blogs/how-does-ocr-work">tests of tilt, blur and shading</a> show how quickly accuracy drops once a page is tilted, and our guide on <a href="/resources/blogs/document-detection-before-ocr">document detection before OCR</a> covers the cropping and straightening steps that come with it.</p>
 
     <h2>What is the workflow, and can I run it?</h2>
-    <p>Apply EXIF, ask the detector, turn the page by its answer, and fall back to the four-way read when it says nothing. The script below does that. It needs Pillow, Tesseract on the path, and the <code>osd</code> and language data files installed. If your pages arrive inside scanned PDFs, our guide to <a href="/resources/blogs/scanned-pdf-searchable">making scanned PDFs searchable</a> covers the file side.</p>
+    <p>Apply EXIF, ask the detector, turn the page by its answer, and fall back to the four-way read when it says nothing. The script below does that. It needs Pillow, Tesseract on the path, and the <code>osd</code> and language data files installed. If your pages arrive inside scanned PDFs, our guide to <a href="/resources/blogs/make-pdf-searchable">making scanned PDFs searchable</a> covers the file side.</p>
     <pre><code>#!/usr/bin/env python3
 """Straighten a page that was scanned sideways or upside down before OCR.
 

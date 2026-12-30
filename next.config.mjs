@@ -47,6 +47,14 @@ const nextConfig = {
         destination: "/resources/blogs/accounts-payable-ocr",
         permanent: true,
       },
+      {
+        // Merged Dec 30 2026: both posts answered "how to make a PDF searchable" and Google indexed
+        // neither. The OCRmyPDF install steps, folder loop and parallel timings moved into
+        // make-pdf-searchable.
+        source: "/resources/blogs/scanned-pdf-searchable",
+        destination: "/resources/blogs/make-pdf-searchable",
+        permanent: true,
+      },
     ]
   },
 }

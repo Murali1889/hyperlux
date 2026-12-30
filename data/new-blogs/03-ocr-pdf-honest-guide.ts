@@ -13,7 +13,7 @@ export const blog03: BlogPost = {
   content: `
 <p>When OCR on a PDF goes wrong, the output usually tells you which problem you have. Gibberish on a few pages points to rotation. Low confidence everywhere points to small text. Zero words from a page that looks fine points to faded text with speckle. All the right words in the wrong order points to layout. This post shows how to read those signs, with tests on generated pages.</p>
 
-<p>It is a diagnosis guide. For the fixes, see <a href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable</a>, the <a href="/resources/blogs/scanned-pdf-searchable">Mac, Windows and Linux steps</a>, and <a href="/resources/blogs/ocr-upside-down-sideways-pages">OCR on sideways pages</a>.</p>
+<p>It is a diagnosis guide. For the fixes, see <a href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable on Mac, Windows and Linux</a> and <a href="/resources/blogs/ocr-upside-down-sideways-pages">OCR on sideways pages</a>.</p>
 
 <h2>How do you tell which failure you have?</h2>
 
@@ -39,7 +39,7 @@ export const blog03: BlogPost = {
 def triage(png):
     osd = subprocess.run(["tesseract", png, "-", "--psm", "0"],
                          capture_output=True, text=True)
-    rot = re.search(r"Rotate: (\d+)", osd.stdout)
+    rot = re.search(r"Rotate: (\\d+)", osd.stdout)
     tsv = subprocess.run(["tesseract", png, "-", "tsv"],
                          capture_output=True, text=True).stdout
     confs = []

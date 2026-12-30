@@ -249,7 +249,7 @@ local_bw = cv2.adaptiveThreshold(
 
     <ul>
       <li><strong>Plain text:</strong> good for search and copy-paste, and the layout is gone.</li>
-      <li><strong>Searchable PDF:</strong> the original image with an invisible text layer. It looks identical but can be searched. See <a href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable</a> and <a href="/resources/blogs/scanned-pdf-searchable">making a scanned PDF searchable</a>.</li>
+      <li><strong>Searchable PDF:</strong> the original image with an invisible text layer. It looks identical but can be searched. See <a href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable</a>.</li>
       <li><strong>Structured data:</strong> fields, tables, positions and confidence as JSON or CSV. This is what a business system needs, and it depends on steps 3 and 5, not only recognition.</li>
     </ul>
 

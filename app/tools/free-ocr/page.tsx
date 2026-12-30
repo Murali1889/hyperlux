@@ -169,8 +169,8 @@ export default function FreeOcrPage() {
             <p>
               Yes. For a scanned PDF, the tool draws each page as an image and reads it, so a free OCR for PDF job works
               for up to 20 pages per file. The output is plain text, not a searchable PDF. If you need the original PDF
-              to become searchable, read <Link href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable</Link> or
-              the cross-platform guide to <Link href="/resources/blogs/scanned-pdf-searchable">making a scanned PDF searchable</Link>.
+              to become searchable, read <Link href="/resources/blogs/make-pdf-searchable">how to make a PDF searchable</Link>, which
+              covers Mac, Windows and Linux.
               If you are not sure whether your PDF is scanned at all, the <Link href="/resources/blogs/readable-pdf-vs-image-pdf">two second test</Link> tells you.
             </p>
 
