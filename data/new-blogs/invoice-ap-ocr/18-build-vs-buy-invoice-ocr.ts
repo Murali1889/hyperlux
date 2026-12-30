@@ -66,7 +66,7 @@ export const blogAp18: BlogPost = {
 
     <p>This hybrid pattern also gives you an exit ramp that a full-build decision does not. If a managed API's extraction quality or pricing changes, or a better vendor emerges, swapping the extraction layer behind a validation and workflow system you already own is a contained migration. Unwinding a fully in-house extraction stack you have invested a year of engineering into, because a better option appeared, is a much harder decision to make objectively, since sunk cost pulls hard against admitting the build decision should be revisited.</p>
 
-    <h2>What I would actually calculate before deciding</h2>
+    <h2>What to calculate before deciding</h2>
 
     <p>Do not stop the comparison at GPU pricing versus per-page API cost. Add a realistic first-year engineering cost (1 to 2 engineers for several months, fully loaded, not just salary), then add an ongoing maintenance estimate (at minimum a quarter of one engineer's time indefinitely, more if your vendor base grows quickly), then compare that total against a managed API's per-page pricing at your actual volume, not a vendor's best-case demo volume. For most teams under the 50,000-page-a-month range, this total, honestly calculated, favors buying by a wider margin than the infrastructure-only comparison suggests.</p>
 

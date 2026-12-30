@@ -68,7 +68,7 @@ export const blogAp17: BlogPost = {
 
     <p>What should never happen: presenting a plausible-sounding number with no stated source, hoping nobody asks where it came from. A CFO who catches one unsourced number in a pitch will discount every other number in the same document, whether or not those other figures were well-researched, because the unsourced one signals the whole document was built the same way, and that impression is very hard to walk back once it forms.</p>
 
-    <h2>What I would put in the pitch deck that most business cases leave out</h2>
+    <h2>What to put in the pitch deck that most business cases leave out</h2>
 
     <p>One slide, explicitly labeled, showing the expected-value risk-reduction calculation with your stated assumptions visible, not buried in an appendix. One slide showing the conservative-case model clearing approval thresholds, not just the best case. One paragraph, direct and specific, answering the opportunity-cost question rather than assuming the CFO will infer your relative priority on their own. These three additions are not complicated to build, and they are the specific things missing from almost every AP automation business case template circulating publicly right now, which is exactly why including them differentiates a pitch that gets a close look from one that gets a polite pass.</p>
 

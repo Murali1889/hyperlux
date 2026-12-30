@@ -58,8 +58,7 @@ export const blog07: BlogPost = {
     <h3>Pattern 4: Multi-Page Tables</h3>
     <p>A bank statement table that runs across 12 pages, with headers repeated on each page. A good parser recognizes that the row structure continues across pages. A bad one treats each page as a separate table and breaks the row continuity. About 5% of real tables, but they include the highest-stakes documents.</p>
 
-    <h2>The Online PDF Parsers I Have Tested</h2>
-    <p>Honest, brief verdicts:</p>
+    <h2>Common online PDF parsers and how they handle tables</h2>
 
     <h3>Adobe Acrobat Online</h3>
     <p>Decent on simple tables, struggles on borderless and merged-cell tables. Layout preservation is the best in class. Expensive after the free trial. Best for one-off small jobs.</p>

@@ -80,17 +80,6 @@ export const blog04: BlogPost = {
     <p>Add the engineer hours at $100-200 each and the analyst time at $30 each. The "free" pipeline runs $2,000-4,000 a month in hidden cost. The API at $200 is the cheaper option by a factor of ten.</p>
     <p>This calculation flips somewhere around 100K-500K pages per month, when API costs grow linearly but engineering effort stays constant. Past that scale, owning the pipeline starts paying off. Below it, "free" Tesseract is usually the more expensive option. Run your own numbers honestly.</p>
 
-    <h2>The Simple Way to Explain OCR Engines to Non-Tech People</h2>
-    <p>Imagine OCR engines are different employees who can all read a stack of mail and type it into a computer:</p>
-    <ul>
-      <li><strong>Tesseract</strong> is the volunteer intern. Free. Works hard. Great with neat, typed letters. Confused by messy handwriting, foreign languages, and tables. Doesn't complain when you give him junk.</li>
-      <li><strong>Textract</strong> is the office veteran who has typed thousands of forms. Charges by the form. Excellent with tables and forms. Gets stuck on weird letters.</li>
-      <li><strong>Google Document AI</strong> is the IT-savvy intern who reads forms and IDs fast. Charges similar to Textract. Tied into the Google ecosystem.</li>
-      <li><strong>Vision-language models (Claude, GPT)</strong> are the brilliant analysts you hire by the hour. They can read anything, understand context, and explain what they read. Expensive. Slow. Wonderful for the trickiest 5% of your documents.</li>
-      <li><strong>DocsAPI</strong> is the full-service back office. Reads everything, organizes it into structured output, sends it to your systems. Per-page price. Less work for you.</li>
-    </ul>
-    <p>Pick the employee that fits your job. Do not over-hire for simple work. Do not under-hire for messy work.</p>
-
     <h2>Where to start</h2>
     <p>Run Tesseract on a representative sample of your real documents, not the clean demo PDFs, the messy ones from your inbox. Measure accuracy honestly. If you clear 95% on the field-level data you care about, keep Tesseract and move on. If you are below 90%, the cost of fixing OCR errors downstream almost always exceeds the marginal cost of a paid API.</p>
     <p>The single most common mistake: teams use Tesseract because it is free, accept a weak accuracy on hard documents, and then build elaborate manual review workflows to catch the errors. That review workflow can cost more than an API would have. Run the math before you commit.</p>
