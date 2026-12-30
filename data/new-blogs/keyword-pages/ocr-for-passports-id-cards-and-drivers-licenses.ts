@@ -9,7 +9,7 @@ export const post: BlogPost = {
     "How OCR reads a passport, an ID card or a driver's license, what data each one gives you, and how far you can trust it. Includes the ICAO and AAMVA format tables and a worked check-digit example we recomputed.",
   description:
     "Passports and most ID cards carry an MRZ that OCR reads and checks with check digits. US licenses carry a PDF417 barcode. Formats, a worked example, limits.",
-  metaTag: "OCR for Passports, ID Cards and Licenses (2026 Guide)",
+  metaTag: "OCR for Passports, ID Cards and Driver's Licenses",
   summary:
     "OCR reads a passport or most ID cards from the machine readable zone (MRZ), 2 or 3 lines of text it can verify with check digits. US driver's licenses carry a PDF417 barcode. Everything else falls back to printed text, which has no built-in check.",
   content: `

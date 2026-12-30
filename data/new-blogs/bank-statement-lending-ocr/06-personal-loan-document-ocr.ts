@@ -9,7 +9,7 @@ export const blogBl06: BlogPost = {
     "Loan stacking, several loans taken out at once, can stay invisible to a credit pull for up to 45 days. How document checks catch it sooner.",
   description:
     "Personal loan document OCR: why credit pulls miss recent loan stacking, and how bank statement deposit patterns catch it before a credit report can.",
-  metaTag: "Personal Loan OCR: Catching Stacking Credit Misses (2026)",
+  metaTag: "Personal Loan OCR: Catching Stacking Credit Misses",
   content: `
     <p>Document fraud detection content for personal loans is thorough on one specific problem: altered documents, a doctored pay stub, a bank statement with reconciliation errors between transactions and the stated balance, fonts that do not quite match across a page. What that content consistently does not cover is a different fraud pattern entirely, one that involves no altered document at all: loan stacking, where an applicant takes out several unsecured personal loans across multiple lenders within days of each other, faster than any single lender's credit pull can see the others.</p>
 

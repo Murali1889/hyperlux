@@ -3,7 +3,7 @@ import { nupuraUghade } from "../authors"
 
 export const blog56: BlogPost = {
   id: "new-56",
-  title: "Do Invoice Math Checks Catch OCR Errors? (2026)",
+  title: "Do Invoice Math Checks Catch OCR Errors?",
   slug: "ocr-validation-rules-invoice-math-checks",
   excerpt:
     "Nine format and arithmetic checks caught 97.4% and 98.6% of wrong invoice values in two seeds, and flagged 3.0% and 3.1% of right ones. A confidence cutoff of 90 caught 88.4% and 88.7% and flagged 13.8% and 14.1% of right values. Method, data and script.",

@@ -9,7 +9,7 @@ export const blogAp20: BlogPost = {
     "Every comparison says AI beats rules, then skips the architecture. Here is exactly when a deterministic rule outperforms a model, and how to combine both.",
   description:
     "Rules-based vs AI invoice extraction: the specific fields where deterministic rules genuinely beat ML, and how to architect confidence-based fallback.",
-  metaTag: "Rules vs AI Invoice Extraction: The Real Tradeoff (2026)",
+  metaTag: "Rules vs AI Invoice Extraction: The Real Tradeoff",
   content: `
     <p>Every comparison of rule-based versus AI invoice extraction you will find online reaches the same tidy conclusion: templates break on new vendors, AI generalizes, therefore AI wins. True as far as it goes, and it skips the more useful question entirely, which specific fields on an invoice a deterministic rule genuinely outperforms a statistical model on, and how to architect a pipeline that uses each where it is actually stronger, rather than treating this as an all-or-nothing choice.</p>
 

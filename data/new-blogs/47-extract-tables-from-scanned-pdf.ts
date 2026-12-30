@@ -9,7 +9,7 @@ export const blog47: BlogPost = {
     "Erasing ruled lines before OCR was the difference between 99.7% and 0.0%. We scanned 300 tables and scored 34,680 cells to see which extraction methods hold up.",
   description:
     "How to extract a table from a scanned PDF: we tested 300 tables and 34,680 cells. Table tools on the OCR layer failed. Word positions and a sum check worked.",
-  metaTag: "How to Extract Tables From a Scanned PDF, Tested (2026)",
+  metaTag: "How to Extract Tables From a Scanned PDF, Tested",
   summary:
     "In Tesseract 5.5.2, PyMuPDF 1.26.5 and OpenCV tests on 300 generated tables (6,936 rows, 34,680 cells; ruled, plain, merged header and multi-page; native, scan and phone photo), a word position script read 99.9% of cells on native files, 99.6% on scans and 97.5% on phone photos. PyMuPDF's table finder on a Tesseract text layer read 14.3% of scan cells and 5.8% of phone cells. Erasing ruled lines before OCR was worth 99.7% versus 0.0% on ruled scans. A quantity times price and total check flagged tables holding 118 of the 120 wrong numbers, and could not see wrong item codes or descriptions.",
   content: `

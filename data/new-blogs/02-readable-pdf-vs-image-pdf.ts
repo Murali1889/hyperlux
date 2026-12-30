@@ -9,7 +9,7 @@ export const blog02: BlogPost = {
     "A search that finds a word on page one passed all 50 two-page files whose page two was a plain scan. We tested 390 PDFs to see what each check can and cannot tell you.",
   description:
     "A readable PDF has text, an image PDF has a picture, and one file can be both. We tested 390 PDFs for per-page checks and ways to catch wrong OCR text.",
-  metaTag: "Readable PDF vs Image PDF: A Page-by-Page Test (2026)",
+  metaTag: "Readable PDF vs Image PDF: A Page-by-Page Test",
   content: `
 <p>A readable PDF stores its text as characters, so you can search, select and copy it. An image PDF stores each page as a picture, so you cannot. The catch is that one file can be both: text on page one, a plain scan on page two, or a picture with an invisible OCR text layer that may be right or may be wrong. In our test of 390 generated PDFs, a search that found a word on page one passed all 50 two-page files whose second page was a plain scan.</p>
 <p>This guide gives the two-second check, then the numbers behind what each check can and cannot tell you: 440 pages across nine kinds of PDF, a short script that labels every page, and a second check for text layers that exist but are wrong. We ran everything with PyMuPDF 1.26.5 and Tesseract 5.5.2. The test pages are synthetic, and the limits are listed near the end.</p>

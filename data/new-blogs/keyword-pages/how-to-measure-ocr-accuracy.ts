@@ -3,7 +3,7 @@ import { nupuraUghade } from "../../authors"
 
 export const post: BlogPost = {
   id: "kg-5",
-  title: "How to Measure OCR Accuracy: CER, WER and Field Scores (2026)",
+  title: "How to Measure OCR Accuracy: CER, WER and Field Scores",
   slug: "how-to-measure-ocr-accuracy",
   excerpt:
     "Plain definitions of character error rate, word error rate and field level accuracy, a Python script with real output, what score counts as good, and how to test on your own documents.",

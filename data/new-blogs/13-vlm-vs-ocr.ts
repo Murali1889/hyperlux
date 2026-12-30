@@ -3,7 +3,7 @@ import { nupuraUghade } from "../authors"
 
 export const blog13: BlogPost = {
   id: "new-13",
-  title: "VLM vs OCR: When to Use Each in Production (2026)",
+  title: "VLM vs OCR: When to Use Each in Production",
   slug: "vlm-vs-ocr",
   excerpt:
     "A vision-language model can read almost anything. At December 2026 prices the small ones cost about what plain OCR does per page, and the large ones $14 to $43 per 1,000 pages. Here is the math, when each wins, and the hybrid most teams use.",

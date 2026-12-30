@@ -9,7 +9,7 @@ export const blogKa03: BlogPost = {
     "A certificate of good standing shows the state considers the entity current on its filings and taxes. It says nothing about owners, operations or intent.",
   description:
     "What a certificate of good standing proves in KYB, what it misses, and how clustered formation dates and repeated officers point to shell entities.",
-  metaTag: "KYB Verification: Good Standing Explained (2026)",
+  metaTag: "KYB Verification: Good Standing Explained",
   content: `
 <p>A certificate of good standing tells you one thing: the state that formed the entity says it is current on its own filing and tax obligations. It does not tell you who owns the company, whether it trades, or whether the people behind it are who they say they are. In a KYB check it answers "does this entity legally exist right now?" and nothing more.</p>
 

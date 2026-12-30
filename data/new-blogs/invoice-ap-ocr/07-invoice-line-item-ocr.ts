@@ -9,7 +9,7 @@ export const blogAp07: BlogPost = {
     "Vendors claim 99% invoice OCR accuracy without saying on what. Here is real line-item extraction accuracy data and where multi-page tables break it.",
   description:
     "Real invoice line-item extraction accuracy data across engines, why multi-page tables are where OCR accuracy claims fall apart, and how to test it yourself.",
-  metaTag: "Invoice Line-Item Extraction: Real Accuracy Data (2026)",
+  metaTag: "Invoice Line-Item Extraction: Real Accuracy Data",
   content: `
     <p>Every invoice OCR vendor's landing page says "99% accuracy" somewhere above the fold. I have yet to find one that says 99% accuracy on what document set, measured how. Character-level accuracy on a clean single-page typed invoice is a genuinely easy number to hit, most engines clear 97% or better on that case. Line-item extraction on a multi-page invoice with a table that wraps across a page break is a different problem entirely, and it is where the real accuracy gap between engines shows up, not in the header fields every vendor demos.</p>
 

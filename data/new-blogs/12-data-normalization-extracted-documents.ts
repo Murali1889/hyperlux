@@ -9,7 +9,7 @@ export const blog12: BlogPost = {
     "OCR can read a date correctly and still hand you three formats in one column. Normalization turns extracted text into one consistent form your systems can use. Here are the eight field types, the rules, and a working date example.",
   description:
     "Data normalization turns extracted document text into one consistent format. Eight field types, the rules for each, a working date parser and the checks to run after.",
-  metaTag: "Data Normalization for Extracted Documents (2026)",
+  metaTag: "Data Normalization for Extracted Documents",
   content: `
     <p>Data normalization for extracted documents means converting each extracted value into one consistent, machine-readable form: dates as ISO 8601, amounts as a number plus a currency code, phone numbers in E.164, and so on. OCR can read every character correctly and still leave you with "May 12, 2025", "05/12/2025" and "2025-05-12" in the same column. Normalization is the step that turns that column into data a system can sort, match and sum.</p>
     <p>This guide covers the eight field types that need it, the rule for each, a working date parser, and the checks to run afterwards. If you are new to document AI, start with the <a href="/resources/blogs/optical-character-reader-2026">optical character reader guide</a> and come back when downstream systems start rejecting your OCR output.</p>

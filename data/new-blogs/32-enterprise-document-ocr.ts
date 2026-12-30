@@ -3,13 +3,13 @@ import { nupuraUghade } from "../authors"
 
 export const blog32: BlogPost = {
   id: "new-32",
-  title: "Enterprise Document OCR: The 2026 Buyer & Build Guide",
+  title: "Enterprise Document OCR: The Buyer & Build Guide",
   slug: "enterprise-document-ocr",
   excerpt:
     "Enterprise document OCR is a different problem than SMB OCR. Volume, compliance, integration, and governance change everything. The honest guide to buying or building an enterprise document processor in 2026.",
   description:
     "Enterprise document OCR in 2026: volume tiers, compliance needs, integration patterns and build vs buy, plus the governance layer SMB OCR skips.",
-  metaTag: "Enterprise Document OCR: 2026 Buyer & Build Guide",
+  metaTag: "Enterprise Document OCR: Buyer & Build Guide",
   summary:
     "Enterprise document OCR is document processing built for millions of pages, audit trails, data governance and integration with systems such as SAP, Oracle and Salesforce. At that scale, choosing a tool is mostly about compliance and integration, because accuracy alone does not survive an audit.",
   content: `

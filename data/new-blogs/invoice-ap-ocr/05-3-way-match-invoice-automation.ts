@@ -9,7 +9,7 @@ export const blogAp05: BlogPost = {
     "Before chasing a 3-way match exception, check that quantity times price equals the line total on the invoice itself. If it does not, the number was misread, not mismatched.",
   description:
     "Many 3-way match exceptions are OCR misreads. How the match works, how tolerances hide errors, and the one arithmetic check that separates the two.",
-  metaTag: "3-Way Match Invoice Automation: Why It Breaks (2026)",
+  metaTag: "3-Way Match Invoice Automation: Why It Breaks",
   content: `
     <p>Before you chase a 3-way match exception, check whether the invoice was read correctly. If quantity times unit price does not equal the line total on the invoice itself, the fault is in the reading, and no vendor call will fix it. Only exceptions that pass that check are worth sending to receiving or procurement.</p>
 

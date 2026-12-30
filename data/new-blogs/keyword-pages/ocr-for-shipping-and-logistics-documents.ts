@@ -3,7 +3,7 @@ import { nupuraUghade } from "../../authors"
 
 export const post: BlogPost = {
   id: "kg-24",
-  title: "OCR for Logistics: What It Reads and Where It Fails (2026)",
+  title: "OCR for Logistics: What It Reads and Where It Fails",
   slug: "ocr-for-shipping-and-logistics-documents",
   excerpt:
     "OCR reads bills of lading, air waybills, customs forms, labels and delivery receipts well. What breaks is look-alike digits, handwriting and legal meaning, and this guide shows the check that catches each one.",

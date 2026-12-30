@@ -3,7 +3,7 @@ import { nupuraUghade } from "../authors"
 
 export const blog54: BlogPost = {
   id: "new-54",
-  title: "How to Test Document Classification Accuracy (2026)",
+  title: "How to Test Document Classification Accuracy",
   slug: "document-classification-accuracy-test",
   excerpt:
     "A baseline classifier read 95.0% of 480 generated loan packet pages right, but the number that mattered was errors among pages accepted without review: none of 441 at a 0.50 confidence cutoff. Here is the method, the data and the full script.",

@@ -9,7 +9,7 @@ export const blogKa13: BlogPost = {
     "ID OCR vendors market huge template counts. For the largest single US ID category, a barcode standard makes most of those templates unnecessary.",
   description:
     "National ID verification OCR: why AAMVA barcode standardization beats template matching for US driver's licenses, and when templates still matter.",
-  metaTag: "National ID Verification OCR: Beyond Templates (2026)",
+  metaTag: "National ID Verification OCR: Beyond Templates",
   content: `
     <p>National ID OCR vendors compete heavily on template counts: sixteen thousand document templates, ten thousand supported ID card types, coverage across two hundred and fifty countries and territories. Those numbers are real and the underlying problem is real too, national identity documents genuinely do vary enormously, a Swiss card carries fields in five languages, Singapore's indicates race, Mexico's includes a home address, South Africa's states residence status. What that marketing rarely explains is that for the single largest ID category by verification volume in the US market, state-issued driver's licenses and ID cards, the right architecture barely needs templates at all, because a machine-readable standard already solves the hard part underneath the visual chaos.</p>
 

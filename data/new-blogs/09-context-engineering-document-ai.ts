@@ -3,7 +3,7 @@ import { nupuraUghade } from "../authors"
 
 export const blog09: BlogPost = {
   id: "new-09",
-  title: "Context Engineering for Document AI (Beyond RAG, 2026)",
+  title: "Context Engineering for Document AI (Beyond RAG)",
   slug: "context-engineering-document-ai",
   excerpt:
     "For questions that sum or list across many documents, extract fields into a table and query it. In a synthetic test, top-k chunk retrieval recovered 18 of 66 matching invoices at k=20.",

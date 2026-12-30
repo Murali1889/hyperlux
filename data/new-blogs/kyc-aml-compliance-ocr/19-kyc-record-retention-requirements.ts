@@ -9,7 +9,7 @@ export const blogKa19: BlogPost = {
     "Keeping KYC records five years is only part of it. Identity, transaction and SAR records each run on their own retention clock.",
   description:
     "KYC record retention requirements: why identity records, transaction records, and SAR documentation each start their five-year clock from a different event.",
-  metaTag: "KYC Record Retention: Three Separate Clocks (2026)",
+  metaTag: "KYC Record Retention: Three Separate Clocks",
   content: `
     <p>KYC record retention content reliably lands on the same headline number, five years, and stops there, treating retention as a single rule applied uniformly across a customer's file. In practice, a five-year retention period is not one clock, it is at least three separate clocks, each starting from a different triggering event, and a compliance program that treats them as interchangeable either destroys records it was legally required to keep or holds onto records past the point it should have stopped, both of which are findings an examiner will catch.</p>
 

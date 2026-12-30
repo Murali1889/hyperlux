@@ -3,13 +3,13 @@ import { nupuraUghade } from "../authors"
 
 export const blog22: BlogPost = {
   id: "new-22",
-  title: "OCR Technology in Banking, What Actually Works (2026)",
+  title: "OCR Technology in Banking: What Actually Works",
   slug: "ocr-technology-in-banking",
   excerpt:
     "What OCR does in banking, the five workflows it helps, five tests to run on your own documents, and what examiners ask for. Vendor claims rarely survive a real document set.",
   description:
     "OCR technology in banking, what actually works in production, where vendor demos lie, and the patterns that pass regulator audits.",
-  metaTag: "OCR Banking, What Actually Works in 2026",
+  metaTag: "OCR in Banking: What Actually Works",
   summary:
     "OCR in banking reads loan applications, KYC IDs, checks, wire instructions and mortgage packets into data for core banking and compliance systems. Vendor accuracy claims usually come from clean demo files, so test on your own worst documents and keep human review for extractions that fail validation.",
   content: `

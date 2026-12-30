@@ -3,13 +3,13 @@ import { nupuraUghade } from "../authors"
 
 export const blog53: BlogPost = {
   id: "new-53",
-  title: "How to Test Invoice OCR for Accounts Payable (2026)",
+  title: "How to Test Invoice OCR for Accounts Payable",
   slug: "invoice-ocr-test-accounts-payable",
   excerpt:
     "A baseline run on 304 generated invoices read 97.2% of header fields right, but only 52.0% of invoices were right throughout and 40.2% of clean ones went straight through. Here are the seven metrics, the scoring rules and the full script.",
   description:
     "Test invoice OCR for accounts payable: seven metrics, a Python script and a baseline run on 304 generated invoices. 97% of fields right, 40% straight through.",
-  metaTag: "Invoice OCR Test for AP: Method, Script and Results (2026)",
+  metaTag: "Invoice OCR Test for AP: Method, Script and Results",
   summary:
     "A Python harness generated 304 invoices with known ground truth (4 templates, 4 quality tiers, 48 seeded defects: wrong total, tax error, missing PO, duplicate) and scored a baseline built for this test, regex and word positions on Tesseract 5.5.2 and PyMuPDF text layers, on seven metrics plus time. Plain Tesseract read 97.2% of header fields, 73.3% of line item rows and 52.0% of whole invoices correctly, and 103 of 256 clean invoices (40.2%) went through with no flag and correct data. After enlarging, straightening and removing ruled lines, those figures were 98.4%, 87.4%, 64.8% and 118 of 256 (46.1%). A bordered template read 95.2% of header fields but 24.1% of rows until ruled lines were removed. The independence model predicted 8.6% document accuracy against 52.0% measured, because errors cluster by layout. Exception rules flagged 47 of 48 seeded defects, but also stopped 58.2% (plain) and 49.2% (cleaned) of clean invoices, and 46 of 48 were caught for the right reason. A Tesseract confidence rule at 75 removed 6 of 18 leaks at the price of 44 needless stops. A hypothetical cost model (4 minutes of review per flagged invoice, 15 minutes of rework per leak, $30 per hour, $0.02 per page placeholder) gave $1.31 and $1.36 per clean invoice. These are generated invoices and a baseline extractor, not a vendor benchmark and not DocsAPI results.",
   content: `

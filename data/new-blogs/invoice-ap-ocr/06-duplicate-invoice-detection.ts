@@ -9,7 +9,7 @@ export const blogAp06: BlogPost = {
     "Most duplicate-invoice guides say fuzzy matching and stop there. Here is the actual scoring logic, which fields, which thresholds, why single fields fail.",
   description:
     "Duplicate invoice detection explained with real matching logic: vendor, amount, date, and invoice-number scoring thresholds, not a black-box AI claim.",
-  metaTag: "Duplicate Invoice Detection: Real Matching Logic (2026)",
+  metaTag: "Duplicate Invoice Detection: Real Matching Logic",
   content: `
     <p>Almost every vendor selling duplicate-payment prevention describes their approach the same way: "AI-powered fuzzy matching." I have read a lot of AP automation marketing pages while researching this cluster, and not one of the ones ranking for "duplicate invoice detection" actually explains what that phrase means in practice. What fields get compared. What counts as similar enough to flag. Why matching one field exactly and ignoring the rest produces both false positives and false negatives at the same time. This is the actual logic, the fields, the thresholds, and the specific failure mode single-field matching creates.</p>
 

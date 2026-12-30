@@ -9,7 +9,7 @@ export const blogBl18: BlogPost = {
     "Real-time underwriting needs training data that is correct as of each decision date, not just fast decisions. What that means for bank statement data.",
   description:
     "Real-time bank statement processing: why a model can pass every live-decision speed test and still be trained on data it should never have had access to.",
-  metaTag: "Real-Time Bank Statement Processing: The Trap (2026)",
+  metaTag: "Real-Time Bank Statement Processing: The Trap",
   content: `
     <p>Real-time underwriting architecture content has gotten sophisticated: precomputed features maintained incrementally as transactions arrive, sub-100ms model response times, streaming materialized views that update within seconds of a source event rather than overnight. What that content consistently does not address is a subtler, more consequential problem sitting one layer upstream of live decisioning speed: whether the historical data used to train the underwriting model itself was assembled with point-in-time correctness, using only what would have been known at each historical decision moment, or whether it was quietly assembled using data that had not arrived yet when those historical decisions were made.</p>
 

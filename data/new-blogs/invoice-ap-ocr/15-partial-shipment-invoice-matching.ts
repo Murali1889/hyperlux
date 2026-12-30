@@ -9,7 +9,7 @@ export const blogAp15: BlogPost = {
     "Split deliveries against one PO need cumulative tracking, not per-invoice matching. Here is the mechanics, and why OCR errors compound across invoices.",
   description:
     "Partial shipment invoice matching explained: cumulative quantity and amount tracking against one PO, with a real worked example and OCR error compounding.",
-  metaTag: "Partial Shipment Invoice Matching: Real Logic (2026)",
+  metaTag: "Partial Shipment Invoice Matching: Real Logic",
   content: `
     <p>A single <a href="/documents/financial-docs/purchase-orders">purchase order</a> for 1,000 units rarely arrives, and gets invoiced, all at once, especially on larger orders where a vendor's own production or logistics constraints make one clean shipment impractical. A vendor ships 800 units this week, 100 next week, and 200 the week after, invoicing each shipment separately against the same PO line. Every guide to <a href="/resources/blogs/3-way-match-invoice-automation">invoice matching</a> mentions "partial matching" as a feature that exists. Almost none explain the mechanic that actually matters: partial invoices need to be tracked cumulatively against the PO line, not evaluated one at a time in isolation, and a matching system that checks each partial invoice independently against the full PO quantity will pass invoices it should not.</p>
 

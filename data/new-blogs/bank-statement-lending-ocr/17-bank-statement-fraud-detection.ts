@@ -9,7 +9,7 @@ export const blogBl17: BlogPost = {
     "Metadata and reconciliation checks catch many edited bank statements. The internal structure of the PDF catches more, because a forger cannot scrub it clean.",
   description:
     "Bank statement fraud detection: why PDF metadata is a weak, spoofable signal, and how xref table structure reveals edits that survive a metadata scrub.",
-  metaTag: "Bank Statement Fraud Detection: The PDF Structure (2026)",
+  metaTag: "Bank Statement Fraud Detection: The PDF Structure",
   content: `
     <p>Bank statement fraud detection content generally covers two layers well: reconciliation checks, does the sum of transactions match the stated balance, and basic metadata inspection, what software created the file and when. Both are useful and limited, since metadata in particular is a field anyone can overwrite with a text editor the moment they think to check for it, which is exactly why it catches opportunistic fraud and not much else. What almost none of that content explains is a deeper layer, the PDF file's own internal structure, that survives a metadata scrub precisely because it cannot be cleanly rewritten without leaving its own, harder-to-erase trace.</p>
 

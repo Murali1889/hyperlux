@@ -9,7 +9,7 @@ export const blogAp14: BlogPost = {
     "Vendors call handwriting accuracy 'reasonable.' Here is what we actually measured across engines on real handwritten and faxed invoices.",
   description:
     "Real, named-engine accuracy data for handwritten and faxed invoices from small vendors, not vague 'reasonable accuracy' marketing claims from vendors.",
-  metaTag: "Handwritten Invoice OCR: Real Accuracy Data (2026)",
+  metaTag: "Handwritten Invoice OCR: Real Accuracy Data",
   content: `
     <p>Every enterprise AP automation demo runs on clean, typed, digitally-generated PDF invoices, because that is what makes a demo look good. It is also not what a lot of real AP volume actually looks like. Small vendors, a local electrician, an HVAC repair shop, an independent contractor, still routinely send handwritten invoices, and older-relationship vendors still fax them in exactly the same format they have used for a decade. "Handwriting accuracy is reasonable" is the most specific claim most OCR vendors will actually commit to in writing, which tells you almost nothing about whether it will work on your specific long tail of small vendors sending exactly this kind of document every week.</p>
 

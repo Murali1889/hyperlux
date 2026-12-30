@@ -9,7 +9,7 @@ export const blogKa01: BlogPost = {
     "KYC vendor pages explain why MRZ checksums matter in general terms. Almost none walk through the algorithm itself or show a fully worked example.",
   description:
     "Passport MRZ verification: the actual ICAO 9303 checksum algorithm, a fully computed worked example, and why it also catches OCR errors, not just fraud.",
-  metaTag: "Passport MRZ Verification: The Real Algorithm (2026)",
+  metaTag: "Passport MRZ Verification: The Real Algorithm",
   summary:
     "A passport's machine-readable zone (MRZ) protects the document number, birth date and expiry date with check digits: convert each character to a number, multiply by the repeating weights 7, 3, 1, add the results and keep the remainder after dividing by 10. A mismatch means a misread or an altered field.",
   content: `

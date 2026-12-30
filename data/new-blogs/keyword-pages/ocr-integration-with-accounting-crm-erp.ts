@@ -9,7 +9,7 @@ export const post: BlogPost = {
     "OCR only reads the document. Getting the data into QuickBooks, Xero, NetSuite, SAP, Salesforce or an expense tool takes five steps, and most failures happen in mapping and validation. Here are the field maps and the error table.",
   description:
     "How to connect OCR to QuickBooks, Xero, NetSuite, SAP, Salesforce and expense tools: 5 steps, checked field maps, and fixes for rejected posts.",
-  metaTag: "OCR Integration with Accounting, CRM and ERP (2026)",
+  metaTag: "OCR Integration with Accounting, CRM and ERP",
   summary:
     "To connect OCR to QuickBooks, Salesforce, SAP or an expense tool, use the same five steps: capture the document, extract fields, validate them, map them to the target's fields, then post and confirm. Most failures come from mapping and validation, not from reading the page.",
   content: `

@@ -9,7 +9,7 @@ export const blog03: BlogPost = {
     "When OCR on a PDF fails, the output shows which problem you have: gibberish means rotation, low confidence means small text, zero words means faint speckled pages, and jumbled rows mean layout.",
   description:
     "Gibberish, empty pages or jumbled rows? Tests on generated pages show how to tell rotation, small text, faded scans and layout failures apart.",
-  metaTag: "Why OCR on a PDF Fails: How to Tell the Cause (2026)",
+  metaTag: "Why OCR on a PDF Fails: How to Tell the Cause",
   content: `
 <p>When OCR on a PDF goes wrong, the output usually tells you which problem you have. Gibberish on a few pages points to rotation. Low confidence everywhere points to small text. Zero words from a page that looks fine points to faded text with speckle. All the right words in the wrong order points to layout. This post shows how to read those signs, with tests on generated pages.</p>
 

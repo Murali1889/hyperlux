@@ -3,13 +3,13 @@ import { nupuraUghade } from "../../authors"
 
 export const blogAp03: BlogPost = {
   id: "ap-03",
-  title: "Invoice OCR to SAP: The Real BAPI Field Mapping (2026)",
+  title: "Invoice OCR to SAP: The Real BAPI Field Mapping",
   slug: "invoice-ocr-sap",
   excerpt:
     "How OCR-read invoices post into SAP through BAPI_INCOMINGINVOICE_CREATE, the field map, and where MM and FI invoices diverge.",
   description:
     "The real SAP BAPI_INCOMINGINVOICE_CREATE field mapping for invoice OCR, why MM and FI invoices post through different paths, and where automation breaks.",
-  metaTag: "Invoice OCR to SAP MM/FI: Real BAPI Field Map (2026)",
+  metaTag: "Invoice OCR to SAP MM/FI: Real BAPI Field Map",
   content: `
     <p>An SAP-side integration engineer told me in 2025 that his company had spent four months building an OCR-to-SAP pipeline before anyone asked whether the invoices they were posting had purchase order references. Half did, half did not. The half with PO references needed MM's invoice verification path, matched against goods receipt. The half without needed to post straight to FI. Nobody had designed for two paths, so every FI-only invoice (utilities, subscriptions, professional services) failed validation against a purchase order that never existed. This is the single most common architectural mistake in SAP invoice automation, and almost nothing written about "OCR for SAP" mentions it, because it requires understanding SAP's posting logic rather than just describing OCR in general terms with SAP's name attached.</p>
 

@@ -9,7 +9,7 @@ export const blogBl13: BlogPost = {
     "DTI calculators explain the formula clearly. Almost none cover the debt-inclusion rules, like the student loan default that can overstate a payment by 3x.",
   description:
     "DTI calculation OCR: the student loan 1% default versus the actual documented payment, and the 12-month proof needed to exclude a debt someone else pays.",
-  metaTag: "DTI Calculation OCR: What Counts as Debt (2026)",
+  metaTag: "DTI Calculation OCR: What Counts as Debt",
   content: `
     <p>Debt-to-income calculators are everywhere, and the formula itself is simple: total monthly debt divided by gross monthly income. What almost none of that content covers is the harder, upstream question the formula depends on entirely, which debts actually belong in that numerator, and under what specific documented conditions a debt that technically exists can be legitimately excluded. Getting the formula right on the wrong set of inputs produces a precise, confidently wrong DTI.</p>
 

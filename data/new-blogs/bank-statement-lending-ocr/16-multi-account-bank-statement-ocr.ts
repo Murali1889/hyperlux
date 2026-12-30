@@ -9,7 +9,7 @@ export const blogBl16: BlogPost = {
     "Aggregation vendors describe deduplication and merged reporting well. Almost none distinguish a true duplicate from an internal transfer that looks identical.",
   description:
     "Multi-account bank statement OCR: why a same-day, same-amount transaction pair can be a duplicate or a real transfer, and treating both the same way is wrong.",
-  metaTag: "Multi-Account Bank Statement OCR: Two Problems (2026)",
+  metaTag: "Multi-Account Bank Statement OCR: Two Problems",
   content: `
     <p>Multi-account aggregation content describes the mechanics well: deduplicate overlapping transactions across submitted statements, verify balance continuity, produce one merged report so every downstream calculation reflects each transaction exactly once. What that content consistently blurs together is that "duplicate" and "internal transfer" are two genuinely different problems that happen to look identical on the surface, a same-date, same-amount transaction appearing on two different account records, and treating both problems with the same deduplication logic produces two different, equally wrong outcomes.</p>
 

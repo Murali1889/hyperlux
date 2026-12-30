@@ -9,7 +9,7 @@ export const blogBl01: BlogPost = {
     "Verification guides say cross-check pay stubs against bank deposits without saying how. Here is the actual frequency and amount matching methodology.",
   description:
     "Pay stub income verification OCR: the real methodology for cross-matching net pay against bank statement deposits, frequency, amount, and pattern checks.",
-  metaTag: "Pay Stub Income Verification: Real Matching Logic (2026)",
+  metaTag: "Pay Stub Income Verification: Real Matching Logic",
   content: `
     <p>Every income verification guide worth reading agrees on the general principle: do not trust a pay stub in isolation, cross-check it against bank statement deposits. Almost none of them explain what that cross-check actually consists of beyond the general idea. "Check whether deposit amounts are consistent with net pay" is true and not remotely specific enough to build, since a stated $2,400 biweekly net pay and a $2,380 deposit two weeks later could be a genuine match with a small payroll adjustment, or could be nothing related at all, depending on what other signals confirm the pattern.</p>
 

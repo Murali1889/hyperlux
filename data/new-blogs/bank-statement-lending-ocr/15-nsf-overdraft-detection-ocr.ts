@@ -9,7 +9,7 @@ export const blogBl15: BlogPost = {
     "Bank statement analysis counts NSF and overdraft fees as one metric. Almost none explain how a protection transfer hides a shortfall with no fee at all.",
   description:
     "NSF overdraft detection OCR: why counting fee line items misses shortfalls covered by linked-account transfers, and the pattern that actually reveals them.",
-  metaTag: "NSF Overdraft Detection OCR: The Hidden Count (2026)",
+  metaTag: "NSF Overdraft Detection OCR: The Hidden Count",
   content: `
     <p>Bank statement analysis content treats NSF and overdraft detection as a solved, simple counting problem: tally the fee line items, apply a frequency threshold, commonly two or more instances within 90 days as a strong decline signal for unsecured lending. What that content does not address is that fee counting alone systematically undercounts an applicant's true frequency of running short on funds, because a meaningful share of would-be shortfalls never generate a visible fee at all, they get quietly covered by an overdraft protection transfer from a linked account instead.</p>
 

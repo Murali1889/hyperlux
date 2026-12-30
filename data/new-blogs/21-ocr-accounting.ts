@@ -9,7 +9,7 @@ export const blog21: BlogPost = {
     "Start with vendor invoices, then receipts and bank statements, and check every extracted total before it posts. In a 2026 benchmark of 1,700 real documents, accuracy ran from 76% on phone receipts to 97 to 99% on clean typed pages.",
   description:
     "OCR for accounting: automate invoices first, then receipts and statements. 2026 accuracy on 1,700 real documents, a cost example and the checks to add.",
-  metaTag: "OCR Accounting: Which Documents to Automate First 2026",
+  metaTag: "OCR Accounting: Which Documents to Automate First",
   summary:
     "OCR accounting means software that reads invoices, receipts, bank statements, purchase orders and tax forms and returns the data for your bookkeeping system instead of someone typing it. Start with invoices, validate totals against the printed figures, and keep a review queue for anything that fails.",
   content: `

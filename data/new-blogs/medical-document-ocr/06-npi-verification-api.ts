@@ -9,7 +9,7 @@ export const blogMd06: BlogPost = {
     "The NPI check digit uses a Luhn formula with an 80840 prefix. A valid checksum confirms formatting only, not that a provider can actually bill.",
   description:
     "How NPI verification APIs validate the Luhn-based check digit, a full worked example, and why a valid NPI does not confirm billing authorization.",
-  metaTag: "NPI Verification API: Luhn Check Digit Explained (2026)",
+  metaTag: "NPI Verification API: Luhn Check Digit Explained",
   content: `
     <p>A valid NPI check digit tells you exactly one thing: the ten digits were typed or generated correctly. It does not tell you the provider is licensed, credentialed with the payer, enrolled in Medicare, or even alive. Treating "the checksum passed" as "the provider is billable" is a mistake that shows up in claim denials weeks after the fact, and it is worth understanding why the math and the authorization are two completely separate questions.</p>
     <p>This post covers the actual algorithm CMS specifies for validating a National Provider Identifier, a full worked example you can reproduce by hand, and the layers of verification that sit above the checksum in a real revenue cycle workflow. If you are building intake or claims tooling around provider identifiers, our <a href="/documents/medical-docs">medical document processing platform</a> handles the extraction side of this problem, pulling NPIs, taxonomy codes, and provider names off scanned claim forms and referral letters before validation ever runs.</p>

@@ -9,7 +9,7 @@ export const post: BlogPost = {
     "OCR reads a KYC document. Verification is the set of checks you run on what it read. Here are the nine layers, what each catches and misses, a checksum you can verify by hand, and what to keep for auditors.",
   description:
     "OCR for KYC verification only reads the document. See the 9 checks that verify it, what each catches and misses, a worked MRZ checksum and what auditors keep.",
-  metaTag: "OCR for KYC Verification: What It Proves (2026)",
+  metaTag: "OCR for KYC Verification: What It Proves",
   summary:
     "OCR only reads a KYC document: it turns the image into text. Verification is the checks you run on that text, such as checksums, expiry rules, cross-document matching, face match and screening. OCR proves what a document says, not that it is genuine or that the applicant is its owner.",
   content: `

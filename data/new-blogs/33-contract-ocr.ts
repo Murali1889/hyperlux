@@ -3,13 +3,13 @@ import { nupuraUghade } from "../authors"
 
 export const blog33: BlogPost = {
   id: "new-33",
-  title: "Contract OCR: Extract Clauses, Dates & Obligations (2026)",
+  title: "Contract OCR: Extract Clauses, Dates & Obligations",
   slug: "contract-ocr",
   excerpt:
     "Contract OCR is not invoice OCR. Clauses wrap across pages, obligations hide in dense legal prose, and a missed renewal date costs real money. The 2026 guide to contract data extraction that actually works.",
   description:
     "Contract OCR in 2026: how to extract clauses, renewal dates, obligations and parties from legal documents, with accuracy, tools and CLM integration.",
-  metaTag: "Contract OCR: Extract Clauses & Dates (2026 Guide)",
+  metaTag: "Contract OCR: How to Extract Clauses & Dates",
   summary:
     "Contract OCR reads contracts and pulls out the terms that matter: parties, effective and renewal dates, notice deadlines, payment terms, obligations and liability caps. Unlike invoices, contracts are free-form legal text, so extraction needs language understanding and a person to confirm high-stakes clauses.",
   content: `

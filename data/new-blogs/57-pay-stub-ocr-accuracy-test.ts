@@ -3,7 +3,7 @@ import { nupuraUghade } from "../authors"
 
 export const blog57: BlogPost = {
   id: "new-57",
-  title: "Pay Stub OCR Accuracy: 960 Stubs Tested (2026)",
+  title: "Pay Stub OCR Accuracy: 960 Stubs Tested",
   slug: "pay-stub-ocr-accuracy-test",
   excerpt:
     "Tesseract read every field on clean generated pay stubs and got 4.7% and 5.4% of the values it read wrong on scanned ones. Ten checks caught 93.4% and 93.8% of the wrong values. The year to date check flagged 95% of correct mid-year hires. Method, data and script.",

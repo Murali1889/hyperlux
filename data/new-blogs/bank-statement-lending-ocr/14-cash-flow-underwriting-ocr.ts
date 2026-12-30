@@ -9,7 +9,7 @@ export const blogBl14: BlogPost = {
     "Cash flow underwriting content explains the concept well. Almost none define the volatility formula that separates two applicants with identical averages.",
   description:
     "Cash flow underwriting OCR: the coefficient of variation formula for deposit volatility, cash-flow DTI, and the runway metric vendor content skips defining.",
-  metaTag: "Cash Flow Underwriting OCR: The Real Metrics (2026)",
+  metaTag: "Cash Flow Underwriting OCR: The Real Metrics",
   content: `
     <p>Cash flow underwriting content is thorough on the concept: use a borrower's actual bank transaction data, income, balances, spending patterns, instead of or alongside a traditional credit score, to assess real repayment capacity more directly and more currently than a credit report that lags weeks or months behind. What that content consistently does not do is define the actual metrics this analysis produces, the specific formulas that turn a pile of transactions into a number an underwriter can act on.</p>
 

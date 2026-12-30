@@ -3,7 +3,7 @@ import { nupuraUghade } from "../authors"
 
 export const blog55: BlogPost = {
   id: "new-55",
-  title: "OCR Confidence Scores: How Reliable Are They? (2026)",
+  title: "OCR Confidence Scores: How Reliable Are They?",
   slug: "ocr-confidence-score-accuracy",
   excerpt:
     "Tesseract's word confidence ranked wrong items well (AUC 0.921 and 0.921), but 12.8% and 14.1% of wrong items still scored 90 or more. A cutoff of 90 caught about 87.2% and reviewed 20.8%. Method, data and script.",
