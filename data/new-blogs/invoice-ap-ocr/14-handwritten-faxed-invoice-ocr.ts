@@ -69,7 +69,7 @@ export const blogAp14: BlogPost = {
     <h2>If you read faxed invoices with fixed boxes</h2>
     <p>Fixed-box reading is fragile on faxes because pages arrive tilted or at a different size. In a Tesseract test on 640 invoices, a 2 degree tilt took padded zones to 68.8% and a 5% size change took every zone to 0% or close. See <a href="/resources/blogs/what-is-zonal-ocr">what is zonal OCR</a>.</p>
 
-    <h2>What I would check before trusting a vendor's handwriting claim</h2>
+    <h2>What to check before trusting a vendor's handwriting claim</h2>
 
     <p>Ask for the actual accuracy number on handwriting specifically, not a qualitative claim like "reasonable" or "good," and ask whether that number is character-level or field-level, the same distinction that matters for <a href="/resources/blogs/invoice-line-item-ocr">line-item extraction generally</a>. Then pull 15 real handwritten and faxed invoices from your own worst vendors and test directly, since this is exactly the category where a vendor's clean-demo number and your real-world number are most likely to diverge sharply.</p>
 

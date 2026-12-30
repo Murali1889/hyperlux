@@ -68,7 +68,7 @@ export const blogAp04: BlogPost = {
 
     <p>LineItems is where accuracy matters most, because Xero validates that line amounts reconcile with the invoice total before AUTHORISED status can apply, similar in spirit to QuickBooks and NetSuite's total validation. Our own <a href="/resources/blogs/ocr-accuracy-benchmark-2026">accuracy benchmark</a> measured layout-aware line-item extraction at 93% versus 81 to 87% for engines with weaker multi-page table handling, and on Xero specifically, a dropped or duplicated line item does not just create a reconciliation nuisance, it blocks the AUTHORISED transition entirely until someone manually corrects the line items. We built <a href="/products">DocsAPI</a> to handle multi-page table stitching for exactly this reason: a bookkeeping firm managing dozens of client organizations cannot afford a line-item error rate that creates a manual-fix queue at every single client.</p>
 
-    <h2>What I would check before scaling Xero invoice automation</h2>
+    <h2>What to check before scaling Xero invoice automation</h2>
 
     <p>First, confirm what Status your current integration defaults to and whether that matches your actual risk tolerance, not just what was easiest to build. Second, if you manage more than one Xero organization, test explicitly that a batch run cannot cross-post between tenants under load, not just in a single-client demo. Third, pull 15 real invoices and check whether vendor matching resolves to ContactID correctly rather than creating near-duplicate contacts, the same failure pattern that shows up across every accounting platform we have covered in this <a href="/resources/blogs/accounts-payable-ocr">accounts payable OCR series</a>.</p>
 

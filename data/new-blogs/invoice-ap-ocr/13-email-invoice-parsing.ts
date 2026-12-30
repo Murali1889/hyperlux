@@ -67,7 +67,7 @@ export const blogAp13: BlogPost = {
 
     <p>The practical fix: archive the complete original email, headers included, to a system with a retention policy set deliberately for audit purposes, not whatever your email provider defaults to, at the same time extraction happens, not as an afterthought. This is a small addition to build once and easy to forget entirely if nobody explicitly owns the retention decision, and it costs almost nothing compared to the cost of not having the record when it is needed.</p>
 
-    <h2>What I would check in your current email intake pipeline</h2>
+    <h2>What to check in your current email intake pipeline</h2>
 
     <p>Pull a sample of your last 50 processed invoices specifically from your AP intake inbox and check how many arrived as a forward rather than a direct vendor email. If it is a meaningful share, manually verify that extraction correctly identified the actual invoice content rather than pulling data from quoted reply text or signature blocks in any of them. Then check whether your pipeline verifies sending domain against a known vendor list at all, since this is the cheapest and most commonly skipped fraud check specific to email-based intake, distinct from the document-level checks that apply regardless of intake channel.</p>
 

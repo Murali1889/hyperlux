@@ -72,7 +72,7 @@ export const blogAp08: BlogPost = {
 
     <p>In practice this means the extraction step needs to specifically look for and structure discount-term language, not just the header fields (vendor, total, due date) that most invoice OCR treats as the complete extraction target. A discount term buried in a payment-terms line is easy for extraction to miss entirely if it was never treated as a field worth capturing in the first place, which is the same underlying lesson as the <a href="/resources/blogs/invoice-line-item-ocr">line-item extraction accuracy</a> problem: a field nobody explicitly asked the model to capture is a field that quietly never shows up in the output.</p>
 
-    <h2>What I would check in your current AP process</h2>
+    <h2>What to check in your current AP process</h2>
 
     <p>Pull your last quarter of vendor invoices and check what share carried an early payment discount term, then check what share of those you captured versus let lapse. If your capture rate is low, diagnose whether it is a timing problem (invoices are not cleared for payment before the window closes) or a visibility problem (discount terms are not being tracked as structured data at all). The fix is different for each: timing problems need faster intake-to-approval processing, visibility problems need the discount terms extracted and surfaced explicitly rather than buried in invoice text nobody reads closely.</p>
 

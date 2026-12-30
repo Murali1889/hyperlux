@@ -63,7 +63,7 @@ export const blogKa02: BlogPost = {
 
     <p>The practical shift is from point-in-time verification, extract and confirm ownership once per account opening, to a persistent, monitored ownership record that gets checked against new information continuously rather than re-verified wholesale on a fixed schedule. A pipeline built entirely around the old model, triggering a full document-collection-and-verification cycle at every new account, is now doing meaningfully more work than the current rule requires, while a pipeline that never revisits ownership data at all between the three defined triggers risks missing a genuine reliability concern that a more actively monitored system would have caught, the same shift from point-in-time to ongoing monitoring covered from a different mechanism in our <a href="/resources/blogs/aml-document-checks">AML document checks guide</a>.</p>
 
-    <h2>What I would check in your current beneficial ownership pipeline</h2>
+    <h2>What to check in your current beneficial ownership pipeline</h2>
 
     <p>Beneficial owner identity itself still needs the same document-level verification rigor as any individual KYC applicant, the <a href="/resources/blogs/mrz-passport-verification">passport MRZ checksum discipline</a> covered elsewhere in this series applies just as directly to a beneficial owner's own ID document as to a direct retail customer's.</p>
 

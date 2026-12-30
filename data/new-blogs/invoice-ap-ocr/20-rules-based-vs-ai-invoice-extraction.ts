@@ -70,7 +70,7 @@ export const blogAp20: BlogPost = {
     <h2>How far can a template move before it fails?</h2>
     <p>Fixed-position templates are the simplest rule-based method, so we measured where they stop working. On 640 test invoices read with Tesseract, template zones were 97.2% right when the page matched, 0% after a 1.7 millimetre shift with tight zones, and wrong on the subtotal, tax and total whenever the table had a different number of rows. The tests and a small label-based script are in <a href="/resources/blogs/what-is-zonal-ocr">what is zonal OCR</a>.</p>
 
-    <h2>What I would check in your current extraction pipeline</h2>
+    <h2>What to check in your current extraction pipeline</h2>
 
     <p>Ask whether your pipeline runs any deterministic validation at all beyond the model's own confidence scores, specifically arithmetic reconciliation and checksum checks on the fields where these apply. If the answer is no, you are relying entirely on a model's self-reported confidence for problems that have a definite, verifiable right answer, which is strictly weaker than actually checking. Then ask whether your highest-volume repeat vendors get any positional-rule fast path at all, or whether every single invoice, including the ten-thousandth invoice from a vendor whose layout has not changed in two years, runs through the full general-purpose model regardless.</p>
 

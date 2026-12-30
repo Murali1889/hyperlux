@@ -62,7 +62,7 @@ export const blogAp15: BlogPost = {
 
     <p>The practical failure mode when cumulative tracking is missing or broken: over-payment on the final partial invoice in a series, since it is the one most likely to push a cumulative total over tolerance, but the one least likely to get scrutinized carefully if the matching system only checks it in isolation and it looks unremarkable on its own. This connects to the same underlying risk covered in our <a href="/resources/blogs/duplicate-invoice-detection">duplicate detection</a> piece, a real dollar loss that never triggers an obvious single-document red flag, only visible when you look at the pattern across multiple related documents rather than any one of them alone. Neither a duplicate check nor a per-invoice matching check catches this pattern, because both are designed to evaluate one document, not a series.</p>
 
-    <h2>What I would check in your current matching setup</h2>
+    <h2>What to check in your current matching setup</h2>
 
     <p>Confirm explicitly whether your matching logic checks each invoice against the original PO total or against the PO total minus everything already invoiced. If you cannot get a clear answer, test it directly: submit two invoices against the same PO line where neither individually exceeds the PO amount but the combined total does, and see whether the second one gets flagged. Then check whether your extraction confidence scoring treats the first invoice in a split-delivery series with any additional scrutiny, since an error there has outsized downstream consequences compared to an error on a standalone invoice.</p>
 

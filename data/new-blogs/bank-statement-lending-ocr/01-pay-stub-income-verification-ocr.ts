@@ -64,7 +64,7 @@ export const blogBl01: BlogPost = {
 
     <p>A failed cross-check is always a reason for human review, never an automatic denial on its own. Legitimate explanations for a mismatch are genuinely common: a recent job change where the most recent stub does not yet have three full cycles of deposit history behind it, a raise that changed per-period pay mid-year in a way that superficially looks like a YTD inconsistency but is not, or a bank account the applicant simply does not use for direct deposit at all despite submitting statements from it. The check exists to route ambiguous cases to a human who can ask the applicant a direct question, not to replace that judgment with an automatic rejection based on a mismatch that could have an entirely innocent explanation.</p>
 
-    <h2>What I would check in your current income verification process</h2>
+    <h2>What to check in your current income verification process</h2>
 
     <p>Ask specifically which of the three matching checks (amount, frequency, pattern consistency across multiple cycles) your current process actually runs, versus which ones are implied by "we cross-check against bank statements" without being explicitly implemented. A process running only amount matching on a single most-recent deposit is missing the two checks that catch the harder, more deliberate forgery cases. Then confirm your OCR extraction on bank statement transaction descriptions specifically, not just amounts and dates, since the matching logic above cannot function if the description field that identifies a deposit as payroll is unreliable.</p>
 

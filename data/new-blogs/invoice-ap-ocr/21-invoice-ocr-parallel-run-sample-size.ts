@@ -72,7 +72,7 @@ export const blogAp21: BlogPost = {
 
     <p>This is also a reasonable way to communicate the decision to stakeholders who are not going to sit through a confidence-interval explanation in a status meeting: frame the parallel-run length as directly tied to the cost of being wrong, not as an arbitrary calendar commitment inherited from a template. A finance leader who understands "we are testing longer because a wrong payment here has real audit exposure" accepts a longer timeline far more readily than one told simply "the plan says 30 days," because the first framing gives them a real reason tied to actual risk rather than a schedule nobody chose deliberately.</p>
 
-    <h2>What I would check before setting your own cutover criteria</h2>
+    <h2>What to check before setting your own cutover criteria</h2>
 
     <p>Calculate your actual monthly invoice volume, then work out how many calendar weeks it takes to accumulate a sample size appropriate to your risk tolerance (400+ for most practical go-live decisions, more if the cost of a wrong decision is high). Set your parallel-run length around that number, not a generic 30-day default borrowed from a different team's volume and risk profile. If your volume is low enough that reaching a meaningful sample would take months, accept a shorter screening-only period and lean more heavily on the production-monitoring phase to catch what the shorter test could not.</p>
     <p>The underlying lesson is the same one that shows up everywhere in AP automation: real numbers, checked against your own data, beat comfortable defaults borrowed from somewhere else. Written by <a href="/author/nupura-ughade">Nupura Ughade</a>.</p>

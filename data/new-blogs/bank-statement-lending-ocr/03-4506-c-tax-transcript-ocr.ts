@@ -62,7 +62,7 @@ export const blogBl03: BlogPost = {
 
     <p>The practical fix is a composite match rather than a single-field lookup: partial SSN plus full legal name plus tax year plus the address on file, evaluated together, with anything short of a full match on all four routed to manual confirmation rather than auto-filed against a loan record. A pipeline that matches on partial SSN alone, treating a partial match as equivalent to a full one, risks filing a transcript against the wrong applicant entirely in a high-volume shop processing many similarly-named borrowers in the same processing window, a low-probability but high-consequence failure mode that a composite match closes off almost entirely.</p>
 
-    <h2>What I would check in your current 4506-C pipeline</h2>
+    <h2>What to check in your current 4506-C pipeline</h2>
 
     <p>Self-employed applicants are exactly the population where this reconciliation step earns its keep most often, since their qualifying income already depends on a separate net-profit calculation covered in our <a href="/resources/blogs/mortgage-ocr">mortgage document OCR guide</a>, and a transcript mismatch on that same income is a materially bigger red flag for this group than for a stable W-2 earner with a single, simple income source.</p>
 

@@ -62,7 +62,7 @@ export const blogAp10: BlogPost = {
 
     <p>No single signal above is proof of fraud on its own; scanned documents legitimately vary in font rendering, and metadata can be innocuous. The pattern that matters is convergence: a bank-detail change (the classic red flag every other guide covers) that also shows font inconsistency on the changed field, or a new vendor whose logo does not pixel-match its own website. One flagged signal deserves a second look. Two or more converging on the same invoice deserves a hold before payment, not just a note in the file, and that hold should happen before the payment run, not as a post-payment audit finding.</p>
 
-    <h2>What I would check in your current fraud detection process</h2>
+    <h2>What to check in your current fraud detection process</h2>
 
     <p>Ask directly whether your current AP fraud controls operate at the document level or only at the data level, comparing extracted fields against a master vendor file after the fact. If it is data-level only, a sufficiently careful fraudster who steals or reconstructs a real invoice template and changes only the bank details will pass every check you have. Building a reference set of genuine invoices per repeat vendor, even a simple stored copy of the last few verified invoices, is the prerequisite for running any of the comparative checks above, and it costs almost nothing to start collecting even before the comparison logic is built.</p>
 

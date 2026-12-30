@@ -70,7 +70,7 @@ export const blogAp19: BlogPost = {
 
     <p>A practical way to get both numbers quickly: pull 50 real invoices from your actual vendor mix, count pages and identify which fields you need from each, and use that sample as your forecasting baseline rather than any vendor's published example. Fifty invoices takes an afternoon to review manually and produces a forecast meaningfully more accurate than any generic per-page number a sales conversation will offer, because it reflects your actual documents rather than an idealized example built to make the pricing look as favorable as possible.</p>
 
-    <h2>What I would check before signing any OCR pricing agreement</h2>
+    <h2>What to check before signing any OCR pricing agreement</h2>
 
     <p>Ask specifically which API endpoint or feature tier the quoted rate applies to, not just the generic question "what's your per-page price." Then calculate your actual expected bill using your own average pages-per-invoice and required field set, not the vendor's example document. Finally, ask what happens above your committed volume, whether overage is billed at the same rate, a penalty rate, or requires a contract renegotiation, since this is where surprise bills most commonly originate after the pricing conversation is long over.</p>
 

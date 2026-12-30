@@ -66,7 +66,7 @@ export const blogAp11: BlogPost = {
 
     <p>A practical structure that works across most close cycles: days 1 through 3 before close, freeze new vendor onboarding changes so master-data-driven exceptions do not spike right before you need clean numbers. Day of close minus 1, pull the RNI report from open POs with receipts, and pull the recurring-vendor carryforward list. Day of close, calculate statistical-lag accruals for remaining categories and post all three accrual types together. Days 1 through 5 after close, reconcile actual invoices as they arrive against the prior month's accruals and true up the variance, which is also your feedback loop for refining next month's lag estimates. Documenting this calendar once and following it consistently, rather than reinventing the sequence under deadline pressure every month, is itself one of the highest-leverage changes a team can make without buying anything new.</p>
 
-    <h2>What I would check in your current close process</h2>
+    <h2>What to check in your current close process</h2>
 
     <p>Ask whoever owns the AP accrual line item to explain, specifically, how this period's number was derived. If the honest answer is "similar to last month" without a documented method behind it, you have no real estimation process, just an informal habit that happens to produce a plausible-looking number. Build the three-method structure above even in a spreadsheet before investing in tooling to automate it, since the methodology matters more than the automation and a good spreadsheet process beats a fast, undocumented guess.</p>
 

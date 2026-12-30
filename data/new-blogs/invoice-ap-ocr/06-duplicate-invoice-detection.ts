@@ -62,7 +62,7 @@ export const blogAp06: BlogPost = {
 
     <p>Recovering a duplicate payment after the fact also has a real cost most teams underestimate until they have done it once: the vendor relationship overhead of asking a supplier to send money back, the internal time spent documenting and requesting the refund, and the accounting cleanup once the refund actually lands, which can take a full billing cycle or longer for a vendor who is not set up to process outbound refunds quickly. None of that overhead exists if the duplicate never gets paid in the first place, which is the entire argument for intake-time detection over after-the-fact reconciliation.</p>
 
-    <h2>What I would check in your current duplicate detection</h2>
+    <h2>What to check in your current duplicate detection</h2>
 
     <p>Pull your last 90 days of flagged duplicates and check what field combination each one matched on. If the overwhelming majority matched on exact invoice number alone, your system is only catching the simplest case and likely missing the reformatted-resubmission and second-channel patterns entirely. Then pull a sample of paid invoices from your highest-volume repeat vendors and manually check for near-duplicates the automated system did not flag, comparing normalized vendor name, amount, and date within a two-week window by hand. If you find real duplicates your system missed, the fix is almost always widening the matching logic beyond exact-field comparison, not buying a different tool with the same underlying single-field check.</p>
 

@@ -69,7 +69,7 @@ export const blogAp09: BlogPost = {
 
     <p>Now change one detail: the same invoice arrives, but this time for $41,000, an order of magnitude larger than Meridian's typical invoice. The vendor-history match on category still holds, but the amount is a clear departure from the established pattern, which should trigger a flag regardless of how confident the coding match is, since a legitimate scope change and a fraudulent invoice using a known vendor name look identical on the coding dimension alone. This is why auto-coding confidence and amount-anomaly detection need to work as two separate checks rather than one combined score, a high-confidence code should still route to review if the amount breaks the vendor's established pattern.</p>
 
-    <h2>What I would check in your current non-PO process</h2>
+    <h2>What to check in your current non-PO process</h2>
 
     <p>Pull a sample of invoices your system classified as non-PO and manually check whether any of them reference a PO number somewhere in the document that extraction missed. If you find even a handful, your false-negative rate on PO detection is higher than your team probably assumes, and those invoices are running through weaker controls than they should. Then check whether your GL coding for repeat non-PO vendors is using vendor-specific historical mapping or defaulting to a generic catch-all account, since the second pattern quietly accumulates miscoded spend that surfaces as a mess at month-end close.</p>
 
