@@ -9,7 +9,7 @@
 // - had fewer than 50 Google Search impressions from Sep 28 to Dec 27 2026 (counts below);
 // - has no original test data of our own;
 // - with two exceptions, came from the Aug 9 to Sep 20 2026 run of three posts a day.
-// Together they earned 988 impressions and 5 clicks in those three months.
+// Together they earned 981 impressions and 5 clicks in those three months.
 //
 // The pages stay live for readers and keep their internal links, so Googlebot recrawls them and
 // sees the noindex. They are dropped from the sitemap. To bring one back, rewrite it with real
@@ -19,7 +19,6 @@ export const NOINDEX_POST_SLUGS = new Set<string>([
   "advance-beneficiary-notice-processing", // 33 impressions, 0 clicks; published 2026-09-15
   "adverse-media-screening", // 4 impressions, 0 clicks; published 2026-08-25
   "aml-document-checks", // 3 impressions, 0 clicks; published 2026-06-17
-  "ap-clerk-day-before-after-ocr", // 7 impressions, 0 clicks; published 2026-08-14
   "arbitration-clause-extraction", // 3 impressions, 0 clicks; published 2026-09-13
   "auto-loan-document-ocr", // 1 impressions, 0 clicks; published 2026-08-17
   "bank-statement-ocr-pricing", // 7 impressions, 0 clicks; published 2026-08-22

@@ -40,6 +40,13 @@ const nextConfig = {
         destination: "/resources/blogs/accounts-payable-ocr",
         permanent: true,
       },
+      {
+        // Removed Dec 30 2026: the post presented an invented day with an AP clerk ("I sat with an AP
+        // clerk ... the numbers and the day itself are real") written in the Aug 2026 batch.
+        source: "/resources/blogs/ap-clerk-day-before-after-ocr",
+        destination: "/resources/blogs/accounts-payable-ocr",
+        permanent: true,
+      },
     ]
   },
 }

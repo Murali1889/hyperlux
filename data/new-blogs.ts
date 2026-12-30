@@ -77,7 +77,6 @@ import { blogAp12 } from "./new-blogs/invoice-ap-ocr/12-multi-currency-invoice-o
 import { blogAp13 } from "./new-blogs/invoice-ap-ocr/13-email-invoice-parsing"
 import { blogAp14 } from "./new-blogs/invoice-ap-ocr/14-handwritten-faxed-invoice-ocr"
 import { blogAp15 } from "./new-blogs/invoice-ap-ocr/15-partial-shipment-invoice-matching"
-import { blogAp16 } from "./new-blogs/invoice-ap-ocr/16-ap-clerk-day-before-after-ocr"
 import { blogAp17 } from "./new-blogs/invoice-ap-ocr/17-invoice-ocr-cfo-business-case"
 import { blogAp18 } from "./new-blogs/invoice-ap-ocr/18-build-vs-buy-invoice-ocr"
 import { blogAp19 } from "./new-blogs/invoice-ap-ocr/19-invoice-ocr-pricing-models"
@@ -280,7 +279,6 @@ export const newBlogs: BlogPost[] = [
   blogAp13,
   blogAp14,
   blogAp15,
-  blogAp16,
   blogAp17,
   blogAp18,
   blogAp19,

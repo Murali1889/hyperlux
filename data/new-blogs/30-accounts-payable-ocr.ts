@@ -79,7 +79,6 @@ export const blog30: BlogPost = {
       <li><strong>Difference:</strong> $10,000 minus $1,920 = <strong>$8,080 a month</strong>, and 205 hours freed for exceptions, vendor questions and close.</li>
     </ul>
 
-    <p>For what those hours look like at the desk, see <a href="/resources/blogs/ap-clerk-day-before-after-ocr">one AP clerk's day, hour by hour</a>.</p>
     <p>Two things move this number most: the review share (30% in the example; Ardent reports an average exception rate of 18.4% across AP teams) and whether you pay a subscription or implementation fee on top. Our <a href="/resources/blogs/invoice-ocr-cfo-business-case">invoice OCR business case guide</a> covers how to present this to finance leadership, and our <a href="/resources/blogs/build-vs-buy-invoice-ocr">build vs buy guide</a> covers the engineering cost if you assemble it yourself.</p>
 
     <h2>How accurate is OCR for accounts payable?</h2>

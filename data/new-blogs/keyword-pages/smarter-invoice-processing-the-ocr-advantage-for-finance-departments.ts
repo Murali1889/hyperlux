@@ -148,7 +148,7 @@ out_deg.txt | line rows read: 2 | ['lines sum to 416.70, subtotal says 431.70']<
 
     <p>Exceptions are the reason. These are invoices flagged for coding errors, missing information, approval bottlenecks or missing PO data, and Ardent lists them (53% of respondents) as the top AP challenge. OCR reads what is on the page, and a missing PO number stays missing. It also cannot tell whether an invoice is real: it reads a forged one as accurately as a genuine one, and 29% of Ardent's respondents named fraud a top threat (<a href="/resources/blogs/invoice-fraud-detection">invoice fraud detection</a>).</p>
 
-    <p>Some invoices will keep needing people: handwritten or faxed ones (<a href="/resources/blogs/handwritten-faxed-invoice-ocr">handwritten and faxed invoice OCR</a>), multi-currency ones (<a href="/resources/blogs/multi-currency-invoice-ocr">multi-currency invoice OCR</a>), invoices with no PO, and possible duplicates or fakes. The work shifts from typing to reviewing (<a href="/resources/blogs/ap-clerk-day-before-after-ocr">an AP clerk's day before and after invoice OCR</a>).</p>
+    <p>Some invoices will keep needing people: handwritten or faxed ones (<a href="/resources/blogs/handwritten-faxed-invoice-ocr">handwritten and faxed invoice OCR</a>), multi-currency ones (<a href="/resources/blogs/multi-currency-invoice-ocr">multi-currency invoice OCR</a>), invoices with no PO, and possible duplicates or fakes. The work shifts from typing to reviewing.</p>
 
     <h2>How much does it cost, and how do you work out your own savings?</h2>
 

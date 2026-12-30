@@ -54,7 +54,6 @@ const GUIDE_GROUPS: GuideGroup[] = [
       "build-vs-buy-invoice-ocr",
       "rules-based-vs-ai-invoice-extraction",
       "invoice-ocr-parallel-run-sample-size",
-      "ap-clerk-day-before-after-ocr",
     ],
   },
   {

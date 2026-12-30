@@ -11,7 +11,7 @@ export const blogAp08: BlogPost = {
     "The real annualized-return formula behind early payment discounts, worked across 5 common terms (2/10 net 30 and others), not just the headline 36% number.",
   metaTag: "Early Payment Discount ROI: The Real Formula (2026)",
   content: `
-    <p>A controller told me her AP team had "always known" 2/10 net 30 discounts were good deals but had never run the math on whether it beat their revolving credit line rate, so nobody had ever formally pushed to capture more of them. When I asked her what the annualized return on a 2/10 net 30 discount was, she said "pretty good, I think," which is roughly what most finance teams know, a headline number without the formula behind it. That gap between "sounds good" and "here is the exact math" is why discount capture programs stay informal instead of becoming a real cash-management priority, and it is a gap that costs real money every single month it goes unmeasured.</p>
+    <p>A 2/10 net 30 discount sounds small. Worked out as an annualized return it is about 36%, which is why it is worth comparing against what your revolving credit line costs before deciding which discounts to chase.</p>
 
     <p>This is the actual formula, worked across the discount terms real vendors offer, for teams building <a href="/solutions/finance-automation">invoice automation</a> that needs to prioritize which discounts are worth chasing.</p>
 
