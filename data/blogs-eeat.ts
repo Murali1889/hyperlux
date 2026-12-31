@@ -236,42 +236,6 @@ export const eeatMetadataBySlug: Record<string, Partial<BlogPost>> = {
     ],
   },
 
-  "passport-ocr-revolutionizing-identity-verification-with-automated-data-extraction": {
-    summary:
-      "Passport OCR reads a passport's data page: the printed visual zone and the machine-readable zone (MRZ) defined by ICAO Document 9303. Because MRZ fields carry check digits, a correct read can be verified mathematically, which makes passport data easier to trust than most other ID documents.",
-    description:
-      "How passport OCR works, the MRZ checks behind it, how accuracy differs between the MRZ and the printed page, and the failure modes to fix.",
-    primary_keyword: "passport ocr",
-    secondary_keywords: [
-      "passport ocr api",
-      "passport scanner",
-      "mrz reader",
-      "identity verification",
-      "kyc passport",
-      "id document ocr",
-    ],
-    datePublished: "2025-05-28T00:00:00.000Z",
-    dateModified: "2026-10-22T00:00:00.000Z",
-    last_updated: "October 22, 2026",
-    tags: ["passport OCR", "KYC", "identity", "MRZ"],
-    cluster: "compliance",
-    faq: [
-      {
-        question: "What is MRZ on a passport?",
-        answer:
-          "The Machine Readable Zone is the two lines of OCR-friendly text at the bottom of the passport bio page. It contains the holder's name, document number, nationality, date of birth, and a checksum, designed specifically for fast, accurate machine reading.",
-      },
-      {
-        question: "What does a passport OCR API return?",
-        answer:
-          "Typically the data-page fields (name, nationality, date of birth, sex, document number, expiry date, issuing country) plus the two MRZ lines and whether their check digits pass. Choose a passport OCR API that returns the check-digit results, because a failed check is the fastest sign of a misread or altered passport.",
-      },
-    ],
-  },
-
-
-
-  
   "legal-document-automation-the-complete-guide-for-modern-law-firms": {
     summary:
       "Legal document automation drafts a document from a template the firm has approved, filled from intake answers, with conditions that include or drop clauses. It suits documents drafted often from a few variations, such as engagement letters and NDAs, and it does not replace a lawyer's review. A worked engagement letter shows which clauses fire under California Business and Professions Code sections 6146 to 6148 and New York's Part 1215, followed by where templates break, the review side (extraction, redlining, discovery) and questions for vendors.",

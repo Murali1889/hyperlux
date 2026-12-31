@@ -14,8 +14,9 @@ const nextConfig = {
       {
         // Consolidated: removed duplicate passport blog (id 9) into id 7.
         // Both targeted primary keyword "passport ocr" — split rankings pos 43 + 67.
+        // Dec 31 2026: id 7 was removed too, so this points straight at its replacement (no chain).
         source: "/resources/blogs/passport-ocr-revolutionizing-document-processing-with-intelligent-solutions",
-        destination: "/resources/blogs/passport-ocr-revolutionizing-identity-verification-with-automated-data-extraction",
+        destination: "/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses",
         permanent: true,
       },
       {
@@ -53,6 +54,14 @@ const nextConfig = {
         // make-pdf-searchable.
         source: "/resources/blogs/scanned-pdf-searchable",
         destination: "/resources/blogs/make-pdf-searchable",
+        permanent: true,
+      },
+      {
+        // Removed Dec 31 2026: a May 2025 post that covered the same questions as
+        // ocr-for-passports-id-cards-and-drivers-licenses with unsourced accuracy figures (99.5-99.9% MRZ,
+        // "8-15 points" by country). Google dropped it from the index on Dec 26.
+        source: "/resources/blogs/passport-ocr-revolutionizing-identity-verification-with-automated-data-extraction",
+        destination: "/resources/blogs/ocr-for-passports-id-cards-and-drivers-licenses",
         permanent: true,
       },
     ]

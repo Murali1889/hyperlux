@@ -28,7 +28,7 @@ const IDENTITY_DOCS_SLUGS = [
   "biometric-face-match-kyc",
   "kyc-document-verification",
   "know-your-customer-documents",
-  "passport-ocr-revolutionizing-identity-verification-with-automated-data-extraction",
+  "ocr-for-passports-id-cards-and-drivers-licenses",
 ]
 
 export const metadata: Metadata = buildPageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH })

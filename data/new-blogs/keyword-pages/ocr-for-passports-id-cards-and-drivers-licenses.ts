@@ -187,7 +187,7 @@ print(check_digit("G12345678"), check_digit("612345678"))  # G and 6 look the sa
 
     <h3>What is the best OCR for verifying passports?</h3>
 
-    <p>There is no single best one. Look for a tool that classifies TD1 versus TD3 first, reads the MRZ, validates every check digit, reports which field failed and compares with the printed page. Then run 3 or 4 candidates on 20 to 50 of your own worst captures and compare MRZ pass rate and field errors. Our <a href="/resources/blogs/passport-ocr-revolutionizing-identity-verification-with-automated-data-extraction">passport OCR guide</a> covers testing vendors on your own applicant mix.</p>
+    <p>There is no single best one. Look for a tool that classifies TD1 versus TD3 first, reads the MRZ, validates every check digit, reports which field failed and compares with the printed page. Then run 3 or 4 candidates on 20 to 50 of your own worst captures and compare MRZ pass rate and field errors.</p>
 
     <h3>What tool can extract data from ID cards automatically?</h3>
 
