@@ -1,5 +1,5 @@
 # DocsAPI robots.txt
-# Last updated: 2026-10-08
+# Last updated: 2026-12-31
 
 User-agent: *
 Allow: /
@@ -45,3 +45,5 @@ User-agent: Bytespider
 Allow: /
 
 Sitemap: https://docsapi.co/sitemap.xml
+# Temporary (Dec 31 2026): URLs removed from Search, listed so Google recrawls them sooner
+Sitemap: https://docsapi.co/sitemap-removed.xml
